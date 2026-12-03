@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "hour": "05",
+  "total": 13,
+  "fetched_at": "2026-12-04T05:00:57.694622+08:00",
+  "news": [
+    {
+      "source": "东方财富",
+      "title": "美国证券交易委员会（SEC）警告称：财务报告领域过度依赖人工智能存在风险 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE56TnAtZkk5Q3RKQVBVc3VtT2pSUEQzMGpYNHRKVERDcDF3cVJlQXItYVkxWVl1MmRJWlpHaTEzYzRWdExZV3cyTGdwNnBWR1RUcnNlU21KQ0NiQ1M1ZklHZG5GZnExUXdhVHRvZA?oc=5\" target=\"_blank\">美国证券交易委员会（SEC）警告称：财务报告领域过度依赖人工智能存在风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56TnAtZkk5Q3RKQVBVc3VtT2pSUEQzMGpYNHRKVERDcDF3cVJlQXItYVkxWVl1MmRJWlpHaTEzYzRWdExZV3cyTGdwNnBWR1RUcnNlU21KQ0NiQ1M1ZklHZG5GZnExUXdhVHRvZA?oc=5",
+      "published": "Thu, 03 Dec 2026 20:45:59 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股收评：美股三大指数收盘涨跌不一",
+      "summary": "美股三大指数收盘涨跌不一，标普500指数涨0.06%，道指跌0.2%，纳指涨0.34%。大型科技股方面，超威半导体涨7.15%，美光科技涨5.78%，阿斯麦涨4.33%，英特尔涨4.23%，高通涨2.02%，苹果跌1.17%，亚马逊跌1.41%，微软跌1.98%，Meta跌2.91%。中概股方面，京东跌1.06%，小鹏集团跌1.08%，阿里巴巴跌1.09%，拼多多跌1.78%，哔哩哔哩跌1.82%，携程跌4.49%。",
+      "link": "https://news.10jqka.com.cn/20261204/c682524458.shtml",
+      "published": "Thu, 03 Dec 2026 21:01:06 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "特朗普签署能源审批改革法案",
+      "summary": "美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署《两党美国可负担性与就业法案》(BAAJA)，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。（财联社）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524456.shtml",
+      "published": "Thu, 03 Dec 2026 20:59:17 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "阿联酋迪拜航空恢复迪拜直飞特拉维夫航班",
+      "summary": "当地时间12月3日，阿联酋迪拜航空公司发言人表示，在获得相关部门批准后，迪拜航空于12月3日起恢复迪拜与特拉维夫之间的直飞航班。今年9月30日，载有以色列乘客的迪拜航空FZ1073航班从阿联酋迪拜飞往以色列特拉维夫途中发生安全事件。迪拜航空自当天起暂停飞往以色列的航班。阿联酋检察机关10月9日公布的调查结果显示，迪拜航空FZ1073航班涉事阿曼籍副驾驶企图劫持飞机，并利用飞机对本-古里安国际机场航站楼发动自杀式袭击。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524454.shtml",
+      "published": "Thu, 03 Dec 2026 20:49:17 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "国际油价3日显著下跌",
+      "summary": "截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌2.63美元，收于每桶84.36美元，跌幅为3.02%；2月交货的伦敦布伦特原油期货价格下跌2.39美元，收于每桶92.94美元，跌幅为2.51%。",
+      "link": "https://news.10jqka.com.cn/20261204/c682524447.shtml",
+      "published": "Thu, 03 Dec 2026 20:31:02 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "AI巨头研究成果引发美安全局的加密警告 但未攻破RSA-2048",
+      "summary": "本周，OpenAI和Anthropic披露的技术突破促使美国国家安全局（NSA）及科技行业发出警告，强调企业亟须采用更先进的加密技术。多名知情人士表示，相关发现表明，现行加密标准面临人工智能威胁的时间可能早于预期。知情人士称，OpenAI、Anthropic已与美国政府共同协作，应对这些发现带来的影响。两名了解相关披露情况的人士表示，此次研究发现并未攻破RSA-2048加密技术。RSA-2048是目前广泛使用的主要加密标准，用于保护网站、网上银行、电子邮件以及安全访问互联网的工具。一名知情人士补充称，尽管美国国家安全局提供了详细指导，说明各组织应采取哪些措施加强防护，但公开具体漏洞信息可能为不法分子提供可乘之机。一名知情人士表示：“（Anthropic）那项研究并不是什么大事，却被人们与那些更严重的信息披露混为一谈了。” （新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524446.shtml",
+      "published": "Thu, 03 Dec 2026 20:30:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "特朗普：美联储应该降低利率",
+      "summary": "美国总统特朗普称，今早接到美联储主席沃什的电话。并表示，美联储应该降低利率。（财联社）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524428.shtml",
+      "published": "Thu, 03 Dec 2026 20:07:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类",
+      "summary": "Pixelwerks选择AWS作为Pixelwerks One的云基础设施提供商；Pixelwerks One平台采用AWS物联网、边缘计算、分析及人工智能服务。（财联社）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524409.shtml",
+      "published": "Thu, 03 Dec 2026 19:44:43 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "国际原油期货结算价收跌",
+      "summary": "国际原油期货结算价收跌，WTI原油期货1月合约结算价报84.36美元/桶，跌幅3.02%。",
+      "link": "https://news.10jqka.com.cn/20261204/c682524395.shtml",
+      "published": "Thu, 03 Dec 2026 19:33:04 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易",
+      "summary": "特斯拉与SpaceX之间的合并谈判正显著提速。据媒体援引知情人士消息报道，马斯克旗下这两家公司正加紧敲定合并条款，目标是在圣诞节前宣布交易。（财联社）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524348.shtml",
+      "published": "Thu, 03 Dec 2026 19:22:22 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美银：尽管铜价遭遇暴跌，但需求依然坚挺",
+      "summary": "美国银行表示，尽管市场对人工智能（AI）支出的前景产生了越来越多的疑虑，该行依然对铜金属保持建设性看法。该机构认为，近期铜价的抛售风险，掩盖了由全球经济电气化所驱动的更广泛的需求激增。美银金属研究主管迈克尔·维德默（Michael Widmer）在周四该行的2027年展望发布会上表示，随着投资者重新评估数据中心的前景，科技股的暴跌已拖累铜价走低；但来自电网、电动汽车（EV）以及工业电气化的需求，应将继续支撑铜的消费。（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524345.shtml",
+      "published": "Thu, 03 Dec 2026 19:19:05 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "俄国防部称打击乌数据中心、无人机工厂及船只",
+      "summary": "俄罗斯国防部3日发布通报说，俄武装部队当天下午使用无人机打击为乌克兰武装部队服务的数据中心、能源基础设施、无人机生产车间、无人艇储存点及船只。（财联社）",
+      "link": "https://news.10jqka.com.cn/20261204/c682524340.shtml",
+      "published": "Thu, 03 Dec 2026 19:15:42 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "恒指期货夜盘收跌0.41%",
+      "summary": "恒指期货夜盘收跌0.41%，报22418.95点，低水117.67点。",
+      "link": "https://news.10jqka.com.cn/20261204/c682524330.shtml",
+      "published": "Thu, 03 Dec 2026 19:05:35 GMT"
+    }
+  ]
+}
