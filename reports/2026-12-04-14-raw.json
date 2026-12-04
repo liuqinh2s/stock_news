@@ -1,57 +1,169 @@
 {
   "date": "2026-12-04",
   "hour": "14",
-  "total": 14,
-  "fetched_at": "2026-12-04T14:00:59.654843+08:00",
+  "total": 28,
+  "fetched_at": "2026-12-04T14:31:40.167290+08:00",
   "news": [
     {
       "source": "同花顺",
-      "title": "上海环境：12月2日接受机构调研，国泰海通证券、华源证券等多家机构参与 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQ01rWks4b2hlaEF4b2dhLTFvQVVDcnlPVE5hbmxPMTMtMVFwZ0hScGxZbW5BdGIzdmZyeFBMTWJTVE5Ud29EZEY2VFlZYUdMb2NGanBJRVhsMGdxMXNlTHd3?oc=5\" target=\"_blank\">上海环境：12月2日接受机构调研，国泰海通证券、华源证券等多家机构参与</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HQ01rWks4b2hlaEF4b2dhLTFvQVVDcnlPVE5hbmxPMTMtMVFwZ0hScGxZbW5BdGIzdmZyeFBMTWJTVE5Ud29EZEY2VFlZYUdMb2NGanBJRVhsMGdxMXNlTHd3?oc=5",
-      "published": "Fri, 04 Dec 2026 05:18:18 GMT"
+      "title": "日韩股市集体收跌",
+      "summary": "日经225指数收跌2.70%，报59944.73点。韩国综指收跌5.02%，报5241.51点。",
+      "link": "https://news.10jqka.com.cn/20261204/c682547231.shtml",
+      "published": "Fri, 04 Dec 2026 06:31:37 GMT"
     },
     {
       "source": "同花顺",
-      "title": "“券商界奥斯卡”爆大乌龙！方正证券澄清：未参加新财富最佳分析师评选 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wYzhCZFJnWWF2WXg5MWhyYnpFZDRXNEdyNndsZTBBTFNjNjRsOFJnSTRpSGtueXpkcUdySlJwNjdLUldNVEZYWmlRNTI4RVZLNlhHSF94VndTRXJGaFJuQ05B?oc=5\" target=\"_blank\">“券商界奥斯卡”爆大乌龙！方正证券澄清：未参加新财富最佳分析师评选</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wYzhCZFJnWWF2WXg5MWhyYnpFZDRXNEdyNndsZTBBTFNjNjRsOFJnSTRpSGtueXpkcUdySlJwNjdLUldNVEZYWmlRNTI4RVZLNlhHSF94VndTRXJGaFJuQ05B?oc=5",
-      "published": "Fri, 04 Dec 2026 04:23:30 GMT"
+      "title": "联合国称仍未收到G20峰会参会邀请",
+      "summary": "联合国秘书长发言人迪雅里克当地时间12月3日在例行记者会上证实，联合国方面目前仍未从美国方面收到二十国集团（G20）迈阿密峰会的邀请。G20迈阿密峰会计划于12月14日至15日举行。白宫方面近日曾表示，此次峰会“未向任何国际组织领导人发出邀请”。在以往的G20峰会中，联合国方面通常会被邀请参会。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547228.shtml",
+      "published": "Fri, 04 Dec 2026 06:31:30 GMT"
     },
     {
       "source": "同花顺",
-      "title": "太平洋证券：非银板块周期切换 寻找修复新坐标 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJSThIMlJuajgxV2NkQXpuWkJuczg3UWJ4TEVuZjA2OVZ1TGkzbTJFTy1mbkgwdEUyMm13UEpkV2MxTTBQbmlHYU9BdFUwXzlaMmx0MUNCUGxHX3ZJdDZ0bkt3?oc=5\" target=\"_blank\">太平洋证券：非银板块周期切换 寻找修复新坐标</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJSThIMlJuajgxV2NkQXpuWkJuczg3UWJ4TEVuZjA2OVZ1TGkzbTJFTy1mbkgwdEUyMm13UEpkV2MxTTBQbmlHYU9BdFUwXzlaMmx0MUNCUGxHX3ZJdDZ0bkt3?oc=5",
-      "published": "Fri, 04 Dec 2026 04:03:23 GMT"
+      "title": "杭州11月成交二手房7239套",
+      "summary": "12月4日，据杭州贝壳研究院统计，11月杭州市区（含富阳、临安）二手房共成交7239套，环比增长3.5%，同比增长10.3%，成交量连续第三个月增长。成交量虽涨，价格却仍在下行。11月杭州二手住宅成交均价为2.27万元/平方米，环比下跌1.7%，同比下跌13.2%。（财闻）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547221.shtml",
+      "published": "Fri, 04 Dec 2026 06:31:09 GMT"
     },
     {
       "source": "同花顺",
-      "title": "国元证券、工银投资等在安徽成立未来产业基金 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUlRTDRiWnBYc2d3R0dndnoybFJvWjRzM3VNa1NDTkNqQkp4SGpCNkFOTk1hQk1ZZjlRU3FaZ1gyRm0yeDhDOWlyc1Znb21MOGVPd3FaZVNlSk53YUFIOUlB?oc=5\" target=\"_blank\">国元证券、工银投资等在安徽成立未来产业基金</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUlRTDRiWnBYc2d3R0dndnoybFJvWjRzM3VNa1NDTkNqQkp4SGpCNkFOTk1hQk1ZZjlRU3FaZ1gyRm0yeDhDOWlyc1Znb21MOGVPd3FaZVNlSk53YUFIOUlB?oc=5",
-      "published": "Fri, 04 Dec 2026 05:33:19 GMT"
+      "title": "我国牵头制定！核电安全仪控领域又一国际标准正式发布",
+      "summary": "记者今天了解到，国际电工委员会（IEC）正式发布由我国牵头制定的《核电厂安全重要仪表和控制系统冷却剂系统泄漏探测》国际标准。该国际标准由我国专家担任项目负责人，联合法国、美国、德国、俄罗斯、韩国等多个国家的核电专家共同完成制定，是我国在核电安全仪控国际标准化领域取得的又一项重要成果。反应堆冷却剂泄漏监测是核电厂纵深防御安全体系的关键环节，直接关系反应堆运行安全。随着光纤传感、超声传感等新一代泄漏探测技术逐步投入工程应用，全球不同堆型的监测方案持续丰富，技术水平大幅提升，原有版本标准已难以适配行业发展需求。该标准围绕“泄漏如何分类、如何灵敏探测、如何验证性能、如何预警处置”四个核心问题，系统梳理泄漏探测技术路线，明确灵敏度、响应时间等关键安全指标，规范设备鉴定、报警逻辑、人机接口等设计要求，覆盖压水堆、重水堆等主流堆型，为全球核电厂冷却剂泄漏监测系统设计、设备选型、试验验证提供统一技术标尺。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547209.shtml",
+      "published": "Fri, 04 Dec 2026 06:30:48 GMT"
     },
     {
       "source": "同花顺",
-      "title": "香港券商盈立证券遭安全事件，部分用户电话号码及邮件信息外泄 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE81Q2p5akFtRGFNckVIeHFkQ0UyMmlHeEhyMFVoYkVibC1ZOENFNmVIRF8ydVhCVS1fVW1kSGJwRzhJcFNDMkhCNmNZb0sxY2dLZlZmbEJlS1RneTlvVkkxZlVR?oc=5\" target=\"_blank\">香港券商盈立证券遭安全事件，部分用户电话号码及邮件信息外泄</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81Q2p5akFtRGFNckVIeHFkQ0UyMmlHeEhyMFVoYkVibC1ZOENFNmVIRF8ydVhCVS1fVW1kSGJwRzhJcFNDMkhCNmNZb0sxY2dLZlZmbEJlS1RneTlvVkkxZlVR?oc=5",
-      "published": "Fri, 04 Dec 2026 05:08:03 GMT"
+      "title": "LME锡主力合约大跌6%",
+      "summary": "LME锡主力合约大跌6%，现报39865.0美元/吨。",
+      "link": "https://news.10jqka.com.cn/20261204/c682547156.shtml",
+      "published": "Fri, 04 Dec 2026 06:28:56 GMT"
     },
     {
       "source": "同花顺",
-      "title": "国金证券：维奈克拉验证赛道价值 国产BCL~2突围在即 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LSEtLdUJQdExUQ0dSUmwydk5kblk2a0JFV3ZHZ09iOGhaSkJEdVV1V2tFSWRTYl9SOE5hS3R6bDZrQmVxTHVnTXlQZHFtRlhzSHRIc3M5TzhwczB3Y0VSZjlB?oc=5\" target=\"_blank\">国金证券：维奈克拉验证赛道价值 国产BCL~2突围在即</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LSEtLdUJQdExUQ0dSUmwydk5kblk2a0JFV3ZHZ09iOGhaSkJEdVV1V2tFSWRTYl9SOE5hS3R6bDZrQmVxTHVnTXlQZHFtRlhzSHRIc3M5TzhwczB3Y0VSZjlB?oc=5",
-      "published": "Fri, 04 Dec 2026 04:04:36 GMT"
+      "title": "泰坦科技：自主品牌仪器在公司收入中整体占比较低",
+      "summary": "泰坦科技在2026年第三季度业绩说明会上表示，公司自主品牌仪器以实验室常规和基础仪器为主，目前在公司收入中整体占比较低；公司将持续强化自主品牌的产品力，提升细分市场份额，提升自主仪器的收入占比。(第一财经)",
+      "link": "https://news.10jqka.com.cn/20261204/c682547111.shtml",
+      "published": "Fri, 04 Dec 2026 06:27:46 GMT"
     },
     {
       "source": "同花顺",
-      "title": "长江证券等在宜昌成立数据产投基金 - 同花顺爱基金",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FVFpxQUFBLVBVcTNZbEZlLWlHVXBMMWNGa2xhUlJQVjhPZGhidEMzYkFfeTBtOVZ0TS1EUkxuS0xDUFpybjllcmhfcGJzMlBZcmpjQnNwS0ltZGJyMVNhTQ?oc=5\" target=\"_blank\">长江证券等在宜昌成立数据产投基金</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺爱基金</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FVFpxQUFBLVBVcTNZbEZlLWlHVXBMMWNGa2xhUlJQVjhPZGhidEMzYkFfeTBtOVZ0TS1EUkxuS0xDUFpybjllcmhfcGJzMlBZcmpjQnNwS0ltZGJyMVNhTQ?oc=5",
-      "published": "Fri, 04 Dec 2026 05:55:31 GMT"
+      "title": "TCL华星1000Hz LCD面板量产交付",
+      "summary": "据TCL华星消息，LG电子推出的全球首款量产原生1000Hz FHD电竞显示器UltraGear 25G590B，采用了TCL华星供应的24.5英寸IPS液晶面板。这款产品面向专业电竞市场，支持1920×1080分辨率和1000Hz原生刷新率，面板由TCL华星广州t9产线生产。这是TCL华星首次实现1000Hz LCD面板量产交付。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547048.shtml",
+      "published": "Fri, 04 Dec 2026 06:25:44 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "2026年国家先进制造业集群名单公布 16个集群上榜",
+      "summary": "工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。明确省级工业和信息化主管部门要将国家级集群培育提升作为推动制造业高质量发展的重要任务，加强规划统筹和政策支持；国家级集群要切实组织实施好培育提升行动方案，在强化协同创新、提升先进制造能力、培育优质企业、优化产业生态、完善治理体系等方面细化举措、深入推进；集群发展促进组织要发挥专业优势和桥梁纽带作用，完善运行和服务模式。工业和信息化部将开展国家级集群发展水平跟踪评估，建立集群综合竞争力评价和动态调整机制，支持优势领域率先打造一批有国际影响力的先进制造业集群，支撑建设以先进制造业为骨干的现代化产业体系。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547023.shtml",
+      "published": "Fri, 04 Dec 2026 06:24:30 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+      "summary": "在2026数智科技生态大会主论坛上，中国电信董事长柯瑞文表示，截至10月，公司智能服务收入突破80亿元，同比增长70%以上；10月当月Token调用规模超过120万亿，较年初增长15倍。中国电信始终坚持“国芯训国模”，基于万卡集群和框架，训练打造Xing-4.1模型。下一步，中国电信将超前布局6G关键技术，围绕星地融合、频谱融合、智能内生加快技术创新。中国电信还将适度超前算力建设，围绕国家枢纽节点优化算力布局，目前在全国拥有6个万卡级国产智算集群，未来将采用多样化方式，继续打造多元异构的超级节点集群和分布式边缘节点，满足基础大模型的训练和Token推理需求。（科创板日报）",
+      "link": "https://news.10jqka.com.cn/20261204/c682547018.shtml",
+      "published": "Fri, 04 Dec 2026 06:24:16 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "冰雪产业板块走低，冰山冷热触及跌停",
+      "summary": "冰雪产业板块走低，冰山冷热触及跌停，晶雪节能、龙江交通、大丰实业、奥雅股份、雪人集团跟跌。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546920.shtml",
+      "published": "Fri, 04 Dec 2026 06:19:21 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "汇成股份等成立安徽产投新一代股权投资企业",
+      "summary": "企查查APP显示，近日，安徽产投新一代股权投资合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由汇成股份等共同出资。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261204/c682546746.shtml",
+      "published": "Fri, 04 Dec 2026 06:12:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中汽协：10月汽车整车出口110.8万辆，同比增长33.8%",
+      "summary": "据中国汽车工业协会整理的海关总署数据显示，10月，汽车整车出口110.8万辆，环比下降6.2%，同比增长33.8%，出口金额达196.9亿美元，环比下降5.1%，同比增长37.6%。2026年1-10月，汽车整车出口973.6万辆，同比增长49.6%；出口金额达1695.4亿美元，同比增长52.1%。（界面）",
+      "link": "https://news.10jqka.com.cn/20261204/c682546718.shtml",
+      "published": "Fri, 04 Dec 2026 06:11:26 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "化学原料板块重挫，振华股份跌停",
+      "summary": "化学原料板块重挫，振华股份跌停，善水科技、滨化股份、红星发展、新金路、中毅达等跟跌。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546330.shtml",
+      "published": "Fri, 04 Dec 2026 06:01:26 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "广期所氢氧化锂主力合约大跌6% 上期所沪镍主力合约跌超2%",
+      "summary": "广期所氢氧化锂主力合约大跌6%，报73780元/吨。上期所沪镍主力合约跌超2%，报117560元/吨。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546275.shtml",
+      "published": "Fri, 04 Dec 2026 05:59:50 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "日经225指数跌幅扩大至3%",
+      "summary": "日经225指数跌幅扩大至3%，现报59765.75点。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546241.shtml",
+      "published": "Fri, 04 Dec 2026 05:58:46 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "上期所沪锡主力合约大跌6%",
+      "summary": "上期所沪锡主力合约大跌6%，报306200元/吨。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546183.shtml",
+      "published": "Fri, 04 Dec 2026 05:56:13 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "银行板块逆市走高，建设银行、中信银行涨超2%",
+      "summary": "银行板块逆市走高，建设银行、中信银行涨超2%，邮储银行、南京银行、农业银行跟涨。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546125.shtml",
+      "published": "Fri, 04 Dec 2026 05:53:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "小家电板块局部走高，小熊电器涨停",
+      "summary": "小家电板块局部走高，小熊电器涨停，苏泊尔、九阳股份、奥佳华、科沃斯、石头科技跟涨。相关ETF方面，家电ETF易方达（159328）涨0.68%，成交额817.74万元，家电ETF国泰（159996）成交额3356.53万元。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546100.shtml",
+      "published": "Fri, 04 Dec 2026 05:52:21 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "现货白银大跌5%",
+      "summary": "现货白银大跌5%，现报43.36美元/盎司。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546084.shtml",
+      "published": "Fri, 04 Dec 2026 05:51:30 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "COMEX白银期货大跌6%",
+      "summary": "COMEX白银期货大跌6%，现报43.58美元/盎司。",
+      "link": "https://news.10jqka.com.cn/20261204/c682546042.shtml",
+      "published": "Fri, 04 Dec 2026 05:49:41 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "企业混合销售适用增值税税率有三大误区",
+      "summary": "<figure><img alt=\"企业混合销售适用增值税税率有三大误区\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/4e0c233d2465e0bec427fe311292293e.jpg\" /></figure><p>混合销售判定适用增值税税率核心看实质主要业务</p><p>目前中国增值税税率有13%、9%和6%三档，不少企业混合销售业务会涉及多档税率。随着今年增值税法及相关法规实施，混合销售业务如何确定具体适用税率也有了新变化，实践中一些企业面临三大误区，容易导致税率适用错误等涉税风险。</p>\n\n<p><strong>误区一：仅按合同分项计税</strong></p>\n\n<p>目前增值税一般纳税人销售货物等适用13%税率，销售交通运输、建筑等适用9%税率，销售服务、无形资产适用6%税率，出口货物等适用零税率。另外，增值税小规模纳税人适用3%征收率。实践中，不少企业经常提供“货物+服务”等混合销售业务场景，增值税法明确这类混合销售需要按照应税交易的主要业务适用税率来计税。</p>\n\n<p>宁波大学法学院教授张亮表示，实",
+      "link": "https://www.yicai.com/news/103468043.html",
+      "published": "Fri, 04 Dec 2026 06:12:06 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "离子温度超亿度！新奥聚变“玄龙 50U”实验再获新突破",
+      "summary": "<p style=\"text-align: justify;\">近日，新奥聚变“玄龙-50U”球形环装置实验再获新突破：弦平均离子温度测量值达到9.4keV(＞1亿度)，标志着我国球形环氢硼聚变研究迈入亿度热离子模运行新阶段。</p>\n\n<p style=\"text-align: justify;\">高离子温度是磁约束聚变实现热核反应的前置必要条件之一。在“玄龙-50U”的热离子模实验中，团队攻克高功率多模式耦合加热、等离子体不稳定性抑制、极端条件高精度诊断等技术难题，在低约束模式（L模）和高约束模式（H模）放电中均实现可重复的亿度芯部离子温度，且离子温度与电子温度比值可控制在2～5。</p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/106befec25b46846a959183915bb94b2.jpg\" style=\"width: 812px; height: 493px;\" /></p>\n\n<p><strong>新奥“玄龙-50U",
+      "link": "https://www.yicai.com/news/103468169.html",
+      "published": "Fri, 04 Dec 2026 06:08:11 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "湖北“十五五”交通规划：依旧维持较大投资，但不再追求单纯规模扩张",
+      "summary": "<figure><img alt=\"湖北“十五五”交通规划：依旧维持较大投资，但不再追求单纯规模扩张\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/942d9d552f78f249704bf4605543c0a4.jpg\" /></figure><p>交通投资从规模扩张转向补网强链。</p><p>近日，湖北省现代综合交通运输体系发展“十五五”规划（下称“规划”）正式发布。湖北省交通运输厅厅长钟芝清在4日召开的相关主题新闻发布会上介绍，“十五五”时期，湖北要推进交通运输一体化融合、安全化提升、数智化升级、绿色化转型，到2030年基本建成现代化综合交通运输体系。</p>\n\n<p>钟芝清表示，“十四五”时期，湖北全省完成综合交通固定资产投资10255亿元，是“十三五”的1.5倍。去年全省社会物流总费用占GDP的比重达到12.82%，比全国平均水平低1.08个百分点。</p>\n\n<p class=\"image-blot\" style=\"text-align: center;\"><img alt=\"\" src=\"https://imgc",
+      "link": "https://www.yicai.com/news/103468016.html",
+      "published": "Fri, 04 Dec 2026 06:04:06 GMT"
     },
     {
       "source": "第一财经",
@@ -68,27 +180,6 @@
       "published": "Fri, 04 Dec 2026 04:33:27 GMT"
     },
     {
-      "source": "第一财经",
-      "title": "在保加利亚教汉语，她重新感受到汉字之美",
-      "summary": "<figure><img alt=\"在保加利亚教汉语，她重新感受到汉字之美\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/95c74406bb2f1d27d7c3bbdfc0d1dfee.jpg\" /></figure><p>张家梅在接近退休的年龄，选择成为一名国家公派对外汉语教师。2023~2024年，她被派往保加利亚索非亚大学东方语言学院任教。</p><p>在全球化的浪潮中，学汉语、说汉语的外国人越来越多了。有人向往中国文化，有人想找一份与中国有关的工作，有人爱上了中国人。</p><p>几十年来，对外汉语教育逐渐成了一项规模宏大的事业。2026世界中文大会公布的数据称，截至今年10月31日，全球已有164个国家和地区建有500多所孔子学院和700多个孔子课堂。面向外国人的中文水平考试（HSK）今年考生人数首破百万人次，在全球169个国家设立了1522个考点。</p><p>要学汉语，得有人教。据人民网报道，至2025年6月，教育部中外语言交流合作中心累计派出国际中文教育志愿者7.3万人次。该中心还每年定期招募和选派国家公派出",
-      "link": "https://www.yicai.com/news/103467854.html",
-      "published": "Fri, 04 Dec 2026 04:02:59 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "在上海重新理解孙中山和他的革命",
-      "summary": "<figure><img alt=\"在上海重新理解孙中山和他的革命\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/7cc83fae9c6fa8dbc77262d5c47d3f93.jpg\" /></figure><p>上海是辛亥革命之后，孙中山生活时间最长的城市，堪称其“第二故乡”。在徐涛看来，城市是理解孙中山的一个重要的视角。</p><p>上海是辛亥革命之后，孙中山生活时间最长的城市。中山公园、与内环高架半程并行的中山路、中山医院、学校以及名为中山广场的楼宇……“中山”之名早已化为地标，深深地印在公众的日常生活和城市记忆中。</p><p>上海社会科学院研究员徐涛说，世界上以人名命名最多的城市道路就是“中山路”，而“中山公园”在全球多达几百个，雕塑更多到无法统计。纪念设施和地名，形塑着后人对孙中山的理解。</p><p>在徐涛看来，城市是理解孙中山的一个重要的视角。在《城市革命：孙中山与上海》一书中，他依历史记录，编订了“孙中山寓沪史迹简表”，从1885年4月至1924年11月22日，以首次到访时间为序，列出了孙中山在上海都去过",
-      "link": "https://www.yicai.com/news/103467847.html",
-      "published": "Fri, 04 Dec 2026 04:02:45 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "信仰呼吸的人：纪念赫尔曼·布洛赫诞辰140周年",
-      "summary": "<figure><img alt=\"信仰呼吸的人：纪念赫尔曼·布洛赫诞辰140周年\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/2b493e2d9fbfd9a89db773f5600a56cd.jpg\" /></figure><p>卡内蒂画下的布洛赫肖像是最珍贵的：一个以呼吸为信仰的人，一个执着地书写“氛围”的作家。</p><p>写点关于赫尔曼·布洛赫的文字是很难的。一般讲到小说家，人们总归能谈谈他们写过的某一情节，某个人物，谈谈他们本人的轶事：他们如何写作，怎样成名，获得了怎样的赞美和反对。在他们身上总能指认出一些标志性的东西，从一个书名，到一些特殊的趣味和内心倾向。</p>\n\n<p>但对布洛赫，却很难做到。</p>\n\n<p>1886年出生的他，11月1日迎来了140周年诞辰。他算是个奥地利小说家，在维也纳度过大半人生，是两部厚重的小说（《梦游人》和《维吉尔之死》）的作者，找到对这两部书的赞词不难，可是简短地谈论它们是不明智的，因为书中的任何一句话，都在提醒人们：相对于“写了什么”，这位作家对“怎样写”倾注了更多的精力和更",
-      "link": "https://www.yicai.com/news/103467821.html",
-      "published": "Fri, 04 Dec 2026 04:02:13 GMT"
-    },
-    {
       "source": "证券时报",
       "title": "AI预期生变？亚太市场突现大调整！临近午盘，A股再有护盘资金出现 - 证券时报网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IeE1Pd3dlRzNkT2hEMU1zYXl2NHlxbVlaeFlidE1HbWVidGVKRFJodnZWX2ZiVjlsVlkxM1BhaDliQ1YzNzNWT2RJOUc2amR0amc1TXVIRTlJWHZL?oc=5\" target=\"_blank\">AI预期生变？亚太市场突现大调整！临近午盘，A股再有护盘资金出现</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
@@ -101,6 +192,13 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5\" target=\"_blank\">China Tries to Build a Floor Under Its Sliding Stock Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
       "published": "Fri, 04 Dec 2026 04:33:47 GMT"
+    },
+    {
+      "source": "Bloomberg China",
+      "title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1R2RUdMM1ZkT19nRWlucnBKZFJfdF83bE5KOEVpSmpFSGl0d3l1aVlCS3kzUmxkeWdDVTllRWJINlg1bU9NRkVJRW04dlVtN0Z4Zm1wVlFvakptTGVjeHVKTlFKbXh4ZGhqZ2lkbjFPTVBIWTBFd0NDbUJQMlVpRnpBQ2M3X3VxYU95ejlfLWpEdkMzUVk2b19YQzlRS2o0R1NDamhycXNkZHdtb2pfTDJnZzE?oc=5\" target=\"_blank\">China Set to Map Out 2027 Economic Plans Under US Tech Pressure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1R2RUdMM1ZkT19nRWlucnBKZFJfdF83bE5KOEVpSmpFSGl0d3l1aVlCS3kzUmxkeWdDVTllRWJINlg1bU9NRkVJRW04dlVtN0Z4Zm1wVlFvakptTGVjeHVKTlFKbXh4ZGhqZ2lkbjFPTVBIWTBFd0NDbUJQMlVpRnpBQ2M3X3VxYU95ejlfLWpEdkMzUVk2b19YQzlRS2o0R1NDamhycXNkZHdtb2pfTDJnZzE?oc=5",
+      "published": "Fri, 04 Dec 2026 05:37:00 GMT"
     }
   ]
 }
