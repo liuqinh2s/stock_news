@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
   "hour": "10",
-  "total": 11,
-  "fetched_at": "2026-12-06T10:00:57.472783+08:00",
+  "total": 17,
+  "fetched_at": "2026-12-06T10:07:41.540015+08:00",
   "news": [
     {
       "source": "东方财富",
@@ -10,6 +10,13 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdWJwcVFiRFZORnppbl80WDhxdk9rTG5sQkUyWE9mRGhHWVNWX2plLUJvWlluakJvMDM0ZTRpM0hGdlFQRmd5d3R2ajJsVzlSdUN6cWhiMnNmQmk2UkQtRQ?oc=5\" target=\"_blank\">华泰证券12月FOMC前瞻：预计将加息25bp</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdWJwcVFiRFZORnppbl80WDhxdk9rTG5sQkUyWE9mRGhHWVNWX2plLUJvWlluakJvMDM0ZTRpM0hGdlFQRmd5d3R2ajJsVzlSdUN6cWhiMnNmQmk2UkQtRQ?oc=5",
       "published": "Sun, 06 Dec 2026 01:54:02 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户” - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xRVJseWNjdk5JdHhjWWd3a3V4Y1VVVjhqQ2JnbVJMOFBMX3NyVXF4MFNTLXN1bnBXQ1ltelN0YlJBanJ4T0hjb1ZyT1dFQWdnal83bTJUR0MtTXJWcThvR3R1VQ?oc=5\" target=\"_blank\">国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xRVJseWNjdk5JdHhjWWd3a3V4Y1VVVjhqQ2JnbVJMOFBMX3NyVXF4MFNTLXN1bnBXQ1ltelN0YlJBanJ4T0hjb1ZyT1dFQWdnal83bTJUR0MtTXJWcThvR3R1VQ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:50:51 GMT"
     },
     {
       "source": "东方财富",
@@ -80,6 +87,41 @@
       "summary": "武汉禾元生物科技股份有限公司年产120吨重组人白蛋白产业化基地12月5日投产。这是全球首座百吨级植物源重组人白蛋白智能工厂，达产后年产创新药奥福民约1200万支，预计可替代我国约五分之一的人血白蛋白进口量。当天，禾元生物还与浙江贝达等经销商签订合作协议，加快建成覆盖全国的销售网络。随着产能扩充、医保准入及临床应用范围拓展，更多患者有望用得上、用得起这一国产创新药。 (湖北日报)",
       "link": "https://news.10jqka.com.cn/20261206/c682580180.shtml",
       "published": "Sun, 06 Dec 2026 00:13:07 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
+      "summary": "<figure><img alt=\"下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/9650cc0faf106fee7b8a5e7a9bcea666.jpg\" /></figure><p>美国联邦政府是否会关门？</p><p>本周国际市场风云变幻，AI技术引发加密系统安全性担忧。</p>\n\n<p>市场方面，美股涨跌互现，道指周跌0.01%，纳指周涨0.24%，标普500指数周涨0.02%。欧洲三大股指表现不俗，英国富时100指数周涨2.59%，德国DAX 30指数周涨1.87%，法国CAC 40指数周涨2.35%。</p>\n\n<p><strong>下周看点颇多，美联储将于9日公布政策决定，市场已完全消化其将再次加息。此外，加拿大、巴西、瑞士和土耳其也将公布利率决定。美国11月通胀数据同样将是未来一周的焦点。此外，美国政府将再次迎来关乎是否停摆的最后期限，美股将迎来全天23小时交易。</strong></p>\n\n<p><strong>美联储公布决议</s",
+      "link": "https://www.yicai.com/news/103469574.html",
+      "published": "Sun, 06 Dec 2026 02:02:50 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "字节跳动回应国产芯片采用进度:未来将支撑大规模训练",
+      "summary": "<figure><img alt=\"字节跳动回应国产芯片采用进度:未来将支撑大规模训练\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/fc717da3-73ef-4758-91ac-cecff4d35912.jpg\" /></figure><p>芯模协同将成为下一阶段国产AI产业链竞争的重要变量。</p><p>字节跳动Seed团队近日对外分享了模型研发路线：不依赖蒸馏快速追赶，而是坚持自研、扩大预训练规模，并通过数据和训练效率提升模型能力。</p>\n\n<p>Seed管理层认为，蒸馏不仅难以长期持续，还可能掩盖模型研发中的真实反馈，让团队难以形成完整的方法论。</p>\n\n<p>同时，国产大模型与国产芯片的适配正在从能运行走向深度协同。厂商动作方面，字节跳动已在国产卡上完整跑通了预训练，DeepSeek与昇腾推进底层算子优化，MiniMax新模型也已在昇腾和国产芯片平台完成部署，行业模型竞争正从短期能力追赶转向数据、算法、算力和工程体系的长期积累。</p>\n\n<p><strong>短期追赶让位于长期自研</strong",
+      "link": "https://www.yicai.com/news/103469572.html",
+      "published": "Sun, 06 Dec 2026 02:02:12 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "下周关注丨纳斯达克交易所将延长交易时间，这些投资机会最靠谱",
+      "summary": "<figure><img alt=\"下周关注丨纳斯达克交易所将延长交易时间，这些投资机会最靠谱\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/e3f6fd67ea0956db1c621ae67dfea19e.jpg\" /></figure><p>纳斯达克交易所将延长交易时间；11月CPI、PPI数据将公布；美联储将公布利率决议……</p><p><span style=\"font-size: 16px;\"><span style=\"color: #FFFFFF;\"><strong><span style=\"background-color: #006699;\">【重磅新闻】</span></strong></span></span></p>\n\n<p><strong>纳斯达克交易所将延长交易时间</strong></p>\n\n<p>纳斯达克交易所此前宣布，自美东时间12月6日(周日)晚上9时起，纳斯达克将把股票及相关交易产品的交易时长从每天16小时延长至23小时，每周仍保持5个交易日。具体来说，每周交易将从美东时间周日晚上9时开始，",
+      "link": "https://www.yicai.com/news/103469563.html",
+      "published": "Sun, 06 Dec 2026 01:25:36 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "腾讯为何致歉？",
+      "summary": "<figure><img alt=\"腾讯为何致歉？\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/3d711346-c39c-46b1-aaca-31f85b412df8.jpg\" /></figure><p>腾讯仍鼓励员工在内部优先使用混元。</p><p>围绕是否要求员工使用自研模型混元，腾讯近期进行了策略调整，并于12月4日向员工道歉。</p><p>事件起因是腾讯11月底向员工释放了关于外部和自研模型使用的初步规划。12月2日，第一财经记者了解到，腾讯要求部分员工使用腾讯自研模型混元，腾讯非技术岗12月起外部模型额度降至10%。</p><p>当时接近腾讯的知情人士告诉记者，这是公司内部AI生产资源配置的进一步优化，随着混元模型能力提升，同样的投入可以支持员工用AI完成更多工作和任务。不过，针对2027年起腾讯要求全体员工默认使用混元的市场传言，知情人士表示，腾讯未要求T族（技术岗）员工统一在2027年开始以混元模型为主。</p><p>对模型使用作出新要求背后，腾讯的模型能力已有提升。</p><p>混元最新一代大",
+      "link": "https://www.yicai.com/news/103469544.html",
+      "published": "Sun, 06 Dec 2026 00:38:33 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "AI周报|DeepSeek发布AI风险管理政策；预测市场平台显示黄仁勋离职概率走高",
+      "summary": "<figure><img alt=\"AI周报|DeepSeek发布AI风险管理政策；预测市场平台显示黄仁勋离职概率走高\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/b6bf5d31-333b-41f2-b310-35132dbaa8fa.jpg\" /></figure><p>未来如果模型未达到安全标准，DeepSeek内部会暂缓开源发布并进行调整。</p><p><strong>DeepSeek发布AI风险管理政策，最强模型开源将面临更严审核</strong></p><p>12月3日，DeepSeek在官网的透明度中心发布了一份名为《DeepSeek&nbsp;AI系统性风险管理政策摘要》的文档，系统梳理了模型未来可能面临的四大重点风险，并规划了相应的风险评估、缓解及发布审批机制。DeepSeek同时披露，公司已设立人工智能科技伦理委员会，负责监督并实施风险管理政策，达到L2及以上风险管理档位的模型，其开源权重发布须经委员会批准。也就是说，未来如果模型未达到安全标准，内部会暂缓开源发布并进行调整。</p><p>【点",
+      "link": "https://www.yicai.com/news/103469541.html",
+      "published": "Sun, 06 Dec 2026 00:37:25 GMT"
     }
   ]
 }
