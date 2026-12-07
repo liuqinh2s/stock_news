@@ -1,141 +1,183 @@
 {
   "date": "2026-12-07",
   "hour": "18",
-  "total": 35,
-  "fetched_at": "2026-12-07T18:00:59.322437+08:00",
+  "total": 39,
+  "fetched_at": "2026-12-07T18:41:37.394621+08:00",
   "news": [
     {
-      "source": "同花顺",
-      "title": "基础设施领域不动产投资信托基金、上市公司优先股，合计不得高于40% - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fOXFOZUJIWlhMaWxCTW9KR2s3aVVnbGNDZy1WU21ZLTlDUkxHVVdUbENwTTVBdmFGcWxJc05qT0VVNDhZS0RuZlg4RGp6OGhoTWUzcDFRSlQzLVNlMEE?oc=5\" target=\"_blank\">基础设施领域不动产投资信托基金、上市公司优先股，合计不得高于40%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fOXFOZUJIWlhMaWxCTW9KR2s3aVVnbGNDZy1WU21ZLTlDUkxHVVdUbENwTTVBdmFGcWxJc05qT0VVNDhZS0RuZlg4RGp6OGhoTWUzcDFRSlQzLVNlMEE?oc=5",
-      "published": "Mon, 07 Dec 2026 09:46:26 GMT"
+      "source": "东方财富",
+      "title": "【调研快报】信胜科技接待华源证券等3家机构调研 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVmhhdGI3RVpSYmluNExyQmVaWERKclltMkYzTkE2VzNrSy1Uc0tPTEJBN29yNm1NR0dJazBzRU5aYktMNGtkNnNOTFpscmczNUlkYWtGZkRJVjBfVEplMA?oc=5\" target=\"_blank\">【调研快报】信胜科技接待华源证券等3家机构调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVmhhdGI3RVpSYmluNExyQmVaWERKclltMkYzTkE2VzNrSy1Uc0tPTEJBN29yNm1NR0dJazBzRU5aYktMNGtkNnNOTFpscmczNUlkYWtGZkRJVjBfVEplMA?oc=5",
+      "published": "Mon, 07 Dec 2026 10:09:10 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "【调研快报】兴业证券接待在线参与的投资者调研 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBVenR2OFd0X3lMMW9WR0VnWkxfOWNfd0RuSmpvZ01JOVpYYm5HNDQ1bzdCWWZKdTA1ekswQjVxc3YyZkdXcUpqTFI3NzE2ZlFYZ1ZNMkZmUVBXb2dJdDZiTzd1UWx5bFRMSXlaSg?oc=5\" target=\"_blank\">【调研快报】兴业证券接待在线参与的投资者调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVenR2OFd0X3lMMW9WR0VnWkxfOWNfd0RuSmpvZ01JOVpYYm5HNDQ1bzdCWWZKdTA1ekswQjVxc3YyZkdXcUpqTFI3NzE2ZlFYZ1ZNMkZmUVBXb2dJdDZiTzd1UWx5bFRMSXlaSg?oc=5",
+      "published": "Mon, 07 Dec 2026 10:23:19 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "【调研快报】亚普股份接待中信证券等2家机构调研 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE02Z1dleDMySkMzYklaZi0zYS1IZ0JJckxWSlJWQWk3ZWNBbDZxdEdQblQyUUVsRDFJVWxHbEZMTzNjMTZWSC00WUpSMkRUOTVoVWhfbTR4VGVnX3dCNnAzM3Z5SQ?oc=5\" target=\"_blank\">【调研快报】亚普股份接待中信证券等2家机构调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02Z1dleDMySkMzYklaZi0zYS1IZ0JJckxWSlJWQWk3ZWNBbDZxdEdQblQyUUVsRDFJVWxHbEZMTzNjMTZWSC00WUpSMkRUOTVoVWhfbTR4VGVnX3dCNnAzM3Z5SQ?oc=5",
+      "published": "Mon, 07 Dec 2026 10:19:52 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "华宝股份12月7日龙虎榜数据 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE04a20yQk1OV2JuTUI4Wk5jU2ZORFAzVURhRDV6cUYyVGxaZU1PN2lSWmhsazNhN29zNGJZS2hpUFhMM0ExTjc5eVVrWU1MM0REWmtOVDBVR0c3MlMtUTdmb2FRcGJvQQ?oc=5\" target=\"_blank\">华宝股份12月7日龙虎榜数据</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04a20yQk1OV2JuTUI4Wk5jU2ZORFAzVURhRDV6cUYyVGxaZU1PN2lSWmhsazNhN29zNGJZS2hpUFhMM0ExTjc5eVVrWU1MM0REWmtOVDBVR0c3MlMtUTdmb2FRcGJvQQ?oc=5",
+      "published": "Mon, 07 Dec 2026 09:10:54 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "【调研快报】京东方A接待长城证券股份有限公司等5家机构调研 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1EX2dNSXFlbWkxLUg4MGJnTkZNOFR5dHd2SGs1U0FfdG9rRzI5bFRPbGhVYmQ5ZnVkX3EzeWFjNWJFbWtTelJudEJHZnJLTm0wRDNsMzZ2T25lWEdGOTJvdnhXZWdqVnA0MlctaQ?oc=5\" target=\"_blank\">【调研快报】京东方A接待长城证券股份有限公司等5家机构调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EX2dNSXFlbWkxLUg4MGJnTkZNOFR5dHd2SGs1U0FfdG9rRzI5bFRPbGhVYmQ5ZnVkX3EzeWFjNWJFbWtTelJudEJHZnJLTm0wRDNsMzZ2T25lWEdGOTJvdnhXZWdqVnA0MlctaQ?oc=5",
+      "published": "Mon, 07 Dec 2026 10:27:40 GMT"
     },
     {
       "source": "同花顺",
-      "title": "机构评级|开源证券给予潍柴动力“买入”评级 未给出目标价 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE54WmdfNWhrWld2ZmFrYzVYRG85VDlraXA1elNaZms0QktIbWJwTDZiSHNUdHZqZDhabTFwb0gyanhXR1FOeXFLZmgyY3hyUkNFY3g5a1RVV1JFelNzTjN5cUt3?oc=5\" target=\"_blank\">机构评级|开源证券给予潍柴动力“买入”评级 未给出目标价</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54WmdfNWhrWld2ZmFrYzVYRG85VDlraXA1elNaZms0QktIbWJwTDZiSHNUdHZqZDhabTFwb0gyanhXR1FOeXFLZmgyY3hyUkNFY3g5a1RVV1JFelNzTjN5cUt3?oc=5",
-      "published": "Mon, 07 Dec 2026 08:35:17 GMT"
+      "title": "伊朗称美方缺乏通过外交途径解决争端的意愿",
+      "summary": "伊朗外交部发言人巴加埃7日说，伊朗此前在联合国大会期间提出的谈判方案依然有效，巴基斯坦、卡塔尔等国仍在积极开展斡旋，但美方尚未表现出通过外交途径解决争端的意愿和诚意。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261207/c682619356.shtml",
+      "published": "Mon, 07 Dec 2026 10:40:16 GMT"
     },
     {
       "source": "同花顺",
-      "title": "破发股*ST航图跌11.29% 国信证券保荐上市7年共募24亿 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTERtVFlCTl9WZlI4SzlmMVRNSG5HbjdXUTJtcHE3OHhmME5Tc3BsMWtvNTZzbDNMdE5lMDRoOUlTRlB6VEJUNGt3Y1JEUnlHWGxRazhLYWRQUzZ4Mk9YbkJR?oc=5\" target=\"_blank\">破发股*ST航图跌11.29% 国信证券保荐上市7年共募24亿</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTERtVFlCTl9WZlI4SzlmMVRNSG5HbjdXUTJtcHE3OHhmME5Tc3BsMWtvNTZzbDNMdE5lMDRoOUlTRlB6VEJUNGt3Y1JEUnlHWGxRazhLYWRQUzZ4Mk9YbkJR?oc=5",
-      "published": "Mon, 07 Dec 2026 08:46:15 GMT"
+      "title": "快舟系列运载火箭首次以梯队阵容亮相珠海航展",
+      "summary": "第十六届中国国际航空航天博览会在珠海开幕。本届航展上，快舟火箭在航天科工集团展区集中亮相，快舟航天首次以梯队阵容完整展示快舟一号甲、快舟十一号、快舟十二号、快舟六号系列产品。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261207/c682619344.shtml",
+      "published": "Mon, 07 Dec 2026 10:39:53 GMT"
     },
     {
       "source": "同花顺",
-      "title": "浙商证券首席经济学家李超：我国经济的产业升级和出口竞争力仍有较强支撑 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tNllGdUpoZW81SWNWOHI4YURRTUd3Wnh2ZnNGaHB0aEFVYXNraWRyM3U4eV91Y2FGbmRkUjBFYU9WVWIzNjB2bWFMRzdWR2cydDBiVm1WMzhGQ1pzMGFZdw?oc=5\" target=\"_blank\">浙商证券首席经济学家李超：我国经济的产业升级和出口竞争力仍有较强支撑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tNllGdUpoZW81SWNWOHI4YURRTUd3Wnh2ZnNGaHB0aEFVYXNraWRyM3U4eV91Y2FGbmRkUjBFYU9WVWIzNjB2bWFMRzdWR2cydDBiVm1WMzhGQ1pzMGFZdw?oc=5",
-      "published": "Mon, 07 Dec 2026 09:30:43 GMT"
+      "title": "以色列议会最迟14日对新政府进行信任投票",
+      "summary": "记者12月7日自以色列方面获悉，以色列正直党领导人埃森科特已正式致函议长马坦·卡哈纳，告知他已成功组阁，并将提请议会批准新政府。埃森科特已于6日晚将组阁结果告知以色列总统赫尔佐格。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261207/c682619303.shtml",
+      "published": "Mon, 07 Dec 2026 10:38:38 GMT"
     },
     {
       "source": "同花顺",
-      "title": "华致酒行自历史高点跌77.3% 光大证券长城证券高位喊买 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haVJiT093WGxkSU92MExwN1gwa3hJbmVQUHhxZ182dGxBYmM5aUJoc0p1S2NNMHEyelF5QXJoV3ZoQVZyT0xMd0l6RTN2ei12eW9NT0NfTDU2QmY4dkFJTjl3?oc=5\" target=\"_blank\">华致酒行自历史高点跌77.3% 光大证券长城证券高位喊买</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haVJiT093WGxkSU92MExwN1gwa3hJbmVQUHhxZ182dGxBYmM5aUJoc0p1S2NNMHEyelF5QXJoV3ZoQVZyT0xMd0l6RTN2ei12eW9NT0NfTDU2QmY4dkFJTjl3?oc=5",
-      "published": "Mon, 07 Dec 2026 09:00:40 GMT"
+      "title": "浙江东方：连续三日收盘涨幅偏离值累计达20%，生产经营正常",
+      "summary": "浙江东方公告，公司股票于2026年12月3日、12月4日、12月7日连续三个交易日内收盘价格涨幅偏离值累计达到20%，属于股票交易异常波动情形。经自查并向控股股东核实，公司目前生产经营正常，未发生重大变化，市场环境、行业政策未发生重大调整；截至公告披露日，不存在应披露而未披露的重大信息。公司控股股东及董事、高级管理人员在本次股票交易异常波动期间不存在买卖公司股票的情况。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619294.shtml",
+      "published": "Mon, 07 Dec 2026 10:38:15 GMT"
     },
     {
       "source": "同花顺",
-      "title": "上海实业控股：附属根据机构房地产投资信托证券化认购资产支持证券及建议出售上海城泷置业有限公司100%股权 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VVZpN3lsNGFtUlRqcGZHRm91aTZIZjFfaHRtbWkxUktZbll4SVpTSl8wYjlBTkZIWFBoajFCd253cWdHZlRKVVV4OS1PUW9PSGQzV0lYdmY5SWtJaVZfOFd3?oc=5\" target=\"_blank\">上海实业控股：附属根据机构房地产投资信托证券化认购资产支持证券及建议出售上海城泷置业有限公司100%股权</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50VVZpN3lsNGFtUlRqcGZHRm91aTZIZjFfaHRtbWkxUktZbll4SVpTSl8wYjlBTkZIWFBoajFCd253cWdHZlRKVVV4OS1PUW9PSGQzV0lYdmY5SWtJaVZfOFd3?oc=5",
-      "published": "Mon, 07 Dec 2026 09:31:37 GMT"
+      "title": "永福股份：拟回购股份不低于人民币 5,000 万元且不超过人民币10,000万元公司股份",
+      "summary": "永福股份公告，公司拟回购股份不低于人民币 5,000 万元（含）且不超过人民币10,000万元（含），具体回购资金总额以实际使用的资金总额为准。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619244.shtml",
+      "published": "Mon, 07 Dec 2026 10:36:46 GMT"
     },
     {
       "source": "同花顺",
-      "title": "*ST东珠：股票交易异常波动 存在终止上市风险 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BQ2ExMktteHF5XzZZQW1aVzRTd0FiZVFuNFVqZUFMeDhEdWNwTVV0ejItY0k5Yi05bjhmc3A4X2NuZ1h4cmR6aHBkdU9JVWlfaDREQ3RTN2ZldFlKRVdFVVJB?oc=5\" target=\"_blank\">*ST东珠：股票交易异常波动 存在终止上市风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BQ2ExMktteHF5XzZZQW1aVzRTd0FiZVFuNFVqZUFMeDhEdWNwTVV0ejItY0k5Yi05bjhmc3A4X2NuZ1h4cmR6aHBkdU9JVWlfaDREQ3RTN2ZldFlKRVdFVVJB?oc=5",
-      "published": "Mon, 07 Dec 2026 09:10:40 GMT"
+      "title": "英伟达美股盘前跌超4%",
+      "summary": "英伟达美股盘前跌超4%，现报133.195美元。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619212.shtml",
+      "published": "Mon, 07 Dec 2026 10:35:23 GMT"
     },
     {
       "source": "同花顺",
-      "title": "建投能源：目前相关股票尚在限售期内 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRW9PTjBYU1Vrc05Za004cHlvWWVCYjd2WlV0azRUWG5QanZZc0JkcGJoN1FoeXBSWnBGWmVxS3hOcnVOaGNtLVdDaDcxdG9oa1VmUWRHOUZQMHlQMWpOWmVwSEkyTWtv?oc=5\" target=\"_blank\">建投能源：目前相关股票尚在限售期内</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRW9PTjBYU1Vrc05Za004cHlvWWVCYjd2WlV0azRUWG5QanZZc0JkcGJoN1FoeXBSWnBGWmVxS3hOcnVOaGNtLVdDaDcxdG9oa1VmUWRHOUZQMHlQMWpOWmVwSEkyTWtv?oc=5",
-      "published": "Mon, 07 Dec 2026 08:05:15 GMT"
+      "title": "贝索斯旗下商业航天公司蓝色起源A轮融资筹集逾100亿美元，估值达1400亿美元",
+      "summary": "贝索斯旗下商业航天公司蓝色起源A轮融资筹集逾100亿美元，估值达1400亿美元。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619198.shtml",
+      "published": "Mon, 07 Dec 2026 10:34:51 GMT"
     },
     {
       "source": "同花顺",
-      "title": "天顺风能严俊旭被留置股价跌停 国信证券汇丰晋信持股 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnQUE0ZkpoR05jUV82WWF2MXN5YVJiaXU5cDM3SlFfdlloVHRLdnRuQWJURHg3ZXJ3WWtDMVVQVExOYXhDM2dCV3VuZU9EWl9NSnhYVVNGbEx0eDZWTFhnaXNR?oc=5\" target=\"_blank\">天顺风能严俊旭被留置股价跌停 国信证券汇丰晋信持股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnQUE0ZkpoR05jUV82WWF2MXN5YVJiaXU5cDM3SlFfdlloVHRLdnRuQWJURHg3ZXJ3WWtDMVVQVExOYXhDM2dCV3VuZU9EWl9NSnhYVVNGbEx0eDZWTFhnaXNR?oc=5",
-      "published": "Mon, 07 Dec 2026 08:45:45 GMT"
+      "title": "东阳光：拟以6亿元-12亿元回购公司股份",
+      "summary": "东阳光公告，拟以集中竞价交易方式回购公司股份，回购资金总额不低于人民币6亿元（含）且不超过人民币12亿元（含），回购价格不超过33.68元/股（含），回购股份将用于注销并减少注册资本。本次回购尚需公司股东会审议通过后实施，实施期限为自股东会审议通过之日起6个月内。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619088.shtml",
+      "published": "Mon, 07 Dec 2026 10:30:49 GMT"
     },
     {
       "source": "同花顺",
-      "title": "新华传媒：股票交易异常波动 重大资产重组尚存不确定性 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UXNxVnlOUHoySlRVWFVzNW41N28waTl6MHl3emxud3pRemtZY0ZRNDh6aFNLb2lsNmczNXpKUDZ3S1k1VWtUdDVpUUlFUFV4VkZ1Y0hiSWtnVkJKOUVyS3Nn?oc=5\" target=\"_blank\">新华传媒：股票交易异常波动 重大资产重组尚存不确定性</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UXNxVnlOUHoySlRVWFVzNW41N28waTl6MHl3emxud3pRemtZY0ZRNDh6aFNLb2lsNmczNXpKUDZ3S1k1VWtUdDVpUUlFUFV4VkZ1Y0hiSWtnVkJKOUVyS3Nn?oc=5",
-      "published": "Mon, 07 Dec 2026 09:10:40 GMT"
+      "title": "财富趋势：授权总经理对外投资额度不超过20亿元",
+      "summary": "财富趋势公告，公司2026年12月7日召开第六届董事会第十一次会议，审议通过《关于授权总经理对外投资额度的议案》，同意公司（包括下属全资、控股子公司）使用闲置自有资金不超过20亿元（包含本数）购买固定收益类产品、非固定收益类产品、权益类资产等，自董事会通过之日起12个月之内有效，额度及期限内资金可滚动使用。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619058.shtml",
+      "published": "Mon, 07 Dec 2026 10:29:42 GMT"
     },
     {
       "source": "同花顺",
-      "title": "永杉锂业：向特定对象发行A股股票申请获上交所审核通过 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SzNpTTNwMGtoeGxXUDB6VDZUbmNWZjZ0N1hSRFV3WWFOM0pVblRMNnZkNDNZbXFxOVZhZXhzZXNXSnp5aWMyOTBKTFQ3RlJWU1AtMDN3Y0NDc0lJelE?oc=5\" target=\"_blank\">永杉锂业：向特定对象发行A股股票申请获上交所审核通过</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SzNpTTNwMGtoeGxXUDB6VDZUbmNWZjZ0N1hSRFV3WWFOM0pVblRMNnZkNDNZbXFxOVZhZXhzZXNXSnp5aWMyOTBKTFQ3RlJWU1AtMDN3Y0NDc0lJelE?oc=5",
-      "published": "Mon, 07 Dec 2026 09:20:42 GMT"
+      "title": "碧桂园：2026年11月权益合同销售金额约18.1亿元",
+      "summary": "碧桂园公告，2026年11月单月，公司及其附属公司连同合营公司和联营公司实现归属本公司股东权益的合同销售金额约人民币18.1亿元，归属本公司股东权益的合同销售建筑面积约25万平方米。",
+      "link": "https://news.10jqka.com.cn/20261207/c682619055.shtml",
+      "published": "Mon, 07 Dec 2026 10:29:32 GMT"
     },
     {
       "source": "同花顺",
-      "title": "银河证券2027年度策略会国际论坛：全球增长仍有韧性 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YaWIta1U2M1ljZGo4bVBiXzJZcnFRTmpfQTlBNmcxMl9CMk9Ma1dvaTg4Slp3aW1udXdkeEQ0ckoya0tNQ1VBc0tBVjRvN1htX0lNd253WnVTTXdoc0w2RQ?oc=5\" target=\"_blank\">银河证券2027年度策略会国际论坛：全球增长仍有韧性</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YaWIta1U2M1ljZGo4bVBiXzJZcnFRTmpfQTlBNmcxMl9CMk9Ma1dvaTg4Slp3aW1udXdkeEQ0ckoya0tNQ1VBc0tBVjRvN1htX0lNd253WnVTTXdoc0w2RQ?oc=5",
-      "published": "Mon, 07 Dec 2026 09:43:13 GMT"
+      "title": "克罗地亚首都一机场因炸弹威胁暂停航班起降",
+      "summary": "当地时间12月7日上午，位于克罗地亚首都萨格勒布的图季曼机场接到电话称，土耳其航空公司一架从伊斯坦布尔飞往萨格勒布的客机上有炸弹。机场随后暂停所有航班起降。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261207/c682618952.shtml",
+      "published": "Mon, 07 Dec 2026 10:23:56 GMT"
     },
     {
       "source": "同花顺",
-      "title": "重载传动龙头切入机器人赛道，国海证券：首次覆盖，给予宁波东力“买入”评级 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNHFjUDVpeDUtTnNzdUFyRURtQlh1SnpMQlE3YVd3TXZKQUN4SmdUejg5Yk9OYlZNckJOSzdxNm5kU2pFRXZNcmR4UVNVTjdfZzgxZUtUZFNTVVB2Vm5TcjBn?oc=5\" target=\"_blank\">重载传动龙头切入机器人赛道，国海证券：首次覆盖，给予宁波东力“买入”评级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWNHFjUDVpeDUtTnNzdUFyRURtQlh1SnpMQlE3YVd3TXZKQUN4SmdUejg5Yk9OYlZNckJOSzdxNm5kU2pFRXZNcmR4UVNVTjdfZzgxZUtUZFNTVVB2Vm5TcjBn?oc=5",
-      "published": "Mon, 07 Dec 2026 08:35:17 GMT"
+      "title": "*ST正平：实际控制人之一金生光被留置",
+      "summary": "*ST正平公告，公司近日收到实际控制人家属通知，其收到西宁市监察委员会《立案通知书》和《留置通知书》，公司实际控制人之一金生光被实施留置措施。截至公告披露日，公司控制权未发生变化；金生光不在公司担任职务，不参与日常经营管理，公司及子公司生产经营管理情况正常，该事项不会对公司生产经营管理产生重大影响。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618946.shtml",
+      "published": "Mon, 07 Dec 2026 10:23:31 GMT"
     },
     {
       "source": "同花顺",
-      "title": "耀才证券金融集团向股东发送2026/27中期报告并附变更申请表格 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE50d2hYX1o4aTh6cUZ5Wk5xZlNobVNwTGZGNHZUNUlRamgxMVNWRjVUTEdvUTFRRkRBUGtWd3B6aURfOXBhZzd5UHhKcVY2NHpub29mWTE3SDQ2MjNwenRibkJ3?oc=5\" target=\"_blank\">耀才证券金融集团向股东发送2026/27中期报告并附变更申请表格</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50d2hYX1o4aTh6cUZ5Wk5xZlNobVNwTGZGNHZUNUlRamgxMVNWRjVUTEdvUTFRRkRBUGtWd3B6aURfOXBhZzd5UHhKcVY2NHpub29mWTE3SDQ2MjNwenRibkJ3?oc=5",
-      "published": "Mon, 07 Dec 2026 09:31:38 GMT"
+      "title": "永贵智能：中标中车四方股份公司项目1106.24万元",
+      "summary": "永贵智能公告，公司近日收到中车青岛四方机车车辆股份有限公司的一份中标通知书，中标项目为芝加哥-高压分线箱-2-07-004，中标产品为高压分线箱，中标金额合计1106.24万元（含税）。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618939.shtml",
+      "published": "Mon, 07 Dec 2026 10:23:02 GMT"
     },
     {
       "source": "同花顺",
-      "title": "治痔现金牛筑基，新成长曲线提速，浙商证券：首次覆盖，给予马应龙“买入”评级 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE00MTJGOUt2NUpLbktTQ0ptTkY3VWJnZWtwZkd4T0ZjeUJqZjdzZVhxMmRWQnpweDk3YlNYS3NERF9qRm5JRzF4cDlOVWQ4d3F6T0gzdGVyUXY0R0dNWlNVRG5B?oc=5\" target=\"_blank\">治痔现金牛筑基，新成长曲线提速，浙商证券：首次覆盖，给予马应龙“买入”评级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00MTJGOUt2NUpLbktTQ0ptTkY3VWJnZWtwZkd4T0ZjeUJqZjdzZVhxMmRWQnpweDk3YlNYS3NERF9qRm5JRzF4cDlOVWQ4d3F6T0gzdGVyUXY0R0dNWlNVRG5B?oc=5",
-      "published": "Mon, 07 Dec 2026 09:10:40 GMT"
+      "title": "海隆控股：澄清中期报告关联方结余数据错误",
+      "summary": "海隆控股公告，公司董事会就截至2026年6月30日止六个月中期报告第49页附注19(c)澄清一处无意文书错误：截至2026年6月30日，应收海隆管道工程及其附属公司其他应收款项应为20.8万元，而非1.32亿元；其他应收款项总额应为1.29亿元，而非2.61亿元；其他应收款项总额（扣除准备）应为8467.4万元，而非2.17亿元。除上述更正外，中期报告其他资料保持不变。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618938.shtml",
+      "published": "Mon, 07 Dec 2026 10:22:57 GMT"
     },
     {
       "source": "同花顺",
-      "title": "看好公司中期成长空间，华福证券首予若羽臣“买入”评级 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZEdha3BsZjB1eDV3MUd5di11ZjJEVWllOWpSMVliMy1ZV2hPczg2M2pzRHBmcExJU2d5TmdDV1Iyb1owQU5ub1labHVsdFFPY3pXNUhIb2diUkpXcTJaMGNn?oc=5\" target=\"_blank\">看好公司中期成长空间，华福证券首予若羽臣“买入”评级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZEdha3BsZjB1eDV3MUd5di11ZjJEVWllOWpSMVliMy1ZV2hPczg2M2pzRHBmcExJU2d5TmdDV1Iyb1owQU5ub1labHVsdFFPY3pXNUhIb2diUkpXcTJaMGNn?oc=5",
-      "published": "Mon, 07 Dec 2026 08:35:17 GMT"
+      "title": "美媒：美国回绝日本增产“爱国者”导弹请求",
+      "summary": "据美国彭博社6日报道，美国已回绝日本增产“爱国者”导弹的请求。美方希望继续保持对这种防空拦截弹的控制权，并优先保障本国库存。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261207/c682618911.shtml",
+      "published": "Mon, 07 Dec 2026 10:21:30 GMT"
     },
     {
       "source": "同花顺",
-      "title": "南京证券：实际控制人权益变动所涉股东股权变更完成 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTYycV92MklucUNZa1h1dkJhWThJV1J3YS1GZDgtVkZXMXNrSkljM29VemtQTGZjVlVueTUzNWl6MWdFX0lnczdEUXdIbHM5ekFrZlBmRzM5NVBnTkRjbldR?oc=5\" target=\"_blank\">南京证券：实际控制人权益变动所涉股东股权变更完成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FSTYycV92MklucUNZa1h1dkJhWThJV1J3YS1GZDgtVkZXMXNrSkljM29VemtQTGZjVlVueTUzNWl6MWdFX0lnczdEUXdIbHM5ekFrZlBmRzM5NVBnTkRjbldR?oc=5",
-      "published": "Mon, 07 Dec 2026 08:10:37 GMT"
+      "title": "以防长称埃森科特抢先组阁意在阻止美以袭击伊朗",
+      "summary": "以色列看守政府国防部长卡茨7日表示，正直党领导人埃森科特匆忙宣布组阁成功，意在阻止以色列和美国在新政府宣誓就职前联合对伊朗发动袭击。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261207/c682618873.shtml",
+      "published": "Mon, 07 Dec 2026 10:19:45 GMT"
     },
     {
       "source": "同花顺",
-      "title": "四通股份：股票交易异常波动，重大资产重组仍处筹划阶段且存在终止风险 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUHdJZ3RvUFY3bkxPbE0tdE9GbkhEWXVOQmJ0bEVPTnVaRkV6eVFscGhGNE9haUFrdnJVYVVoeWh5YUJyWnZrTGRfQlNwMlFjeHh5ejdyUkJZVld6Nmc?oc=5\" target=\"_blank\">四通股份：股票交易异常波动，重大资产重组仍处筹划阶段且存在终止风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUHdJZ3RvUFY3bkxPbE0tdE9GbkhEWXVOQmJ0bEVPTnVaRkV6eVFscGhGNE9haUFrdnJVYVVoeWh5YUJyWnZrTGRfQlNwMlFjeHh5ejdyUkJZVld6Nmc?oc=5",
-      "published": "Mon, 07 Dec 2026 09:09:17 GMT"
+      "title": "三星电子正调整此前布局的SiC（碳化硅）、GaN（氮化镓）等下一代功率半导体市场进军计划",
+      "summary": "三星电子正调整此前布局的SiC（碳化硅）、GaN（氮化镓）等下一代功率半导体市场进军计划，一直负责相关业务的多名高管已经离职。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618825.shtml",
+      "published": "Mon, 07 Dec 2026 10:18:17 GMT"
     },
     {
       "source": "同花顺",
-      "title": "全面拥抱AI，盈利弹性释放，国盛证券首予传智教育“增持”评级 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ubzllbHFhajVHNU9oMzNMVzRqR290cFJ6RzZMZ1FLRW9rS19rRmNkRUZ2TlU3UXhWZjJ3cDRyZWNBRGl1MmlfUFEwX3VsVDRqNVdsamdLSHNDOVpndG5pQlJB?oc=5\" target=\"_blank\">全面拥抱AI，盈利弹性释放，国盛证券首予传智教育“增持”评级</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ubzllbHFhajVHNU9oMzNMVzRqR290cFJ6RzZMZ1FLRW9rS19rRmNkRUZ2TlU3UXhWZjJ3cDRyZWNBRGl1MmlfUFEwX3VsVDRqNVdsamdLSHNDOVpndG5pQlJB?oc=5",
-      "published": "Mon, 07 Dec 2026 08:01:06 GMT"
+      "title": "江西“十五五”综合交通运输体系发展规划出炉 总投资约4600亿元",
+      "summary": "据江西发布消息，12月7日，江西省“十五五”综合交通运输体系发展规划新闻发布会召开，介绍江西省“十五五”综合交通运输体系发展规划有关情况。据悉，江西省落实“六张网”建设要求，谋划了一批“十五五”重大交通基础设施项目，总投资约4600亿元。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618806.shtml",
+      "published": "Mon, 07 Dec 2026 10:17:37 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "以军说哈马斯更多成员在空袭中被打死",
+      "summary": "以色列国防军和以色列国家安全总局（辛贝特）7日发表联合声明，确认以方6日在加沙城发动空袭，除打死哈马斯军事部门负责人纳菲兹·萨比赫外，还打死该部门另外两名主管。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261207/c682618703.shtml",
+      "published": "Mon, 07 Dec 2026 10:11:51 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "云南铜业：拟以1亿元-2亿元回购公司股份",
+      "summary": "云南铜业公告，拟以不低于人民币1亿元（含）且不超过人民币2亿元（含）回购公司股份，回购价格不超过人民币19.53元/股（含），回购股份将全部注销并减少公司注册资本。本次回购资金来源为公司自有资金及自筹资金，其中自筹资金包括股票回购专项贷款；回购期限为自公司股东会审议通过回购方案之日起3个月内。方案尚需提交公司股东会审议。",
+      "link": "https://news.10jqka.com.cn/20261207/c682618697.shtml",
+      "published": "Mon, 07 Dec 2026 10:11:29 GMT"
     },
     {
       "source": "财联社",
@@ -146,10 +188,31 @@
     },
     {
       "source": "财联社",
+      "title": "18:36:13 财联社12月7日电，英伟达盘前跌幅扩大至4%，报133美元/股。 - 财联社",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRnhpbzllQV9sMXZXTHdXdi1qM1I0NUZiWV83VTVFUWtXSUoxcXBWZmlmQUVGSWJsSGFvVmcxUG8zTkI4dVdOVA?oc=5\" target=\"_blank\">18:36:13 财联社12月7日电，英伟达盘前跌幅扩大至4%，报133美元/股。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrRnhpbzllQV9sMXZXTHdXdi1qM1I0NUZiWV83VTVFUWtXSUoxcXBWZmlmQUVGSWJsSGFvVmcxUG8zTkI4dVdOVA?oc=5",
+      "published": "Mon, 07 Dec 2026 10:36:13 GMT"
+    },
+    {
+      "source": "财联社",
       "title": "16:48:09【豪威集团：今日首次回购2.44万股耗资188.69万元 回购价格77.33元/股】 - 财联社",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NTG9YQWI2WDFQeDdQUjR3cXptaGRnUG9RdEhVSVB2UFp3WjExV0ZvLWUxYTAxTTFtT250eWV6QVhfT3VFRWRTQw?oc=5\" target=\"_blank\">16:48:09【豪威集团：今日首次回购2.44万股耗资188.69万元 回购价格77.33元/股】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NTG9YQWI2WDFQeDdQUjR3cXptaGRnUG9RdEhVSVB2UFp3WjExV0ZvLWUxYTAxTTFtT250eWV6QVhfT3VFRWRTQw?oc=5",
       "published": "Mon, 07 Dec 2026 08:50:25 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "2026“十大重庆经济年度人物”名单发布 赛力斯创新发展实践获认可",
+      "summary": "<figure><img alt=\"2026“十大重庆经济年度人物”名单发布 赛力斯创新发展实践获认可\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/30946bcf678f4f1df9004f75977d2db9.jpg\" /></figure><p>近日，2026“十大重庆经济年度人物”评选获奖名单正式公布，赛力斯集团股份有限公司总裁尹先知入选。</p>\n\n<p>本次评选由重庆日报报业集团与两江新区区委、两江新区人民政府共同主办，紧扣重庆“33618”现代制造业集群体系和“416”科技创新布局，重点寻找推动科技创新与产业创新深度融合、引领现代化产业体系建设的领军人物。</p>\n\n<p><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/00a187eb670af966b71c68d5c5f21903.jpg\" style=\"width: 1151px; height: 768px;\" /></p>\n\n<p>作为以新能源汽车为核心业务的技术科技型企业",
+      "link": "https://www.yicai.com/news/103471357.html",
+      "published": "Mon, 07 Dec 2026 10:26:50 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "龙虎榜丨机构今日买入这17股，卖出茂莱光学2.66亿元",
+      "summary": "<figure><img alt=\"龙虎榜丨机构今日买入这17股，卖出茂莱光学2.66亿元\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/0b0bbcdab698a8b75d9a380e655aabe2.jpg\" /></figure><p>共44只个股出现了机构的身影。</p><p>盘后数据显示，12月7日龙虎榜中，共44只个股出现了机构的身影，有17只股票呈现机构净买入，27只股票呈现机构净卖出。</p>\n\n<p>当天机构净买入前三的股票分别是中嘉博创、北新建材、楚天龙，净买入金额分别为1.38亿元、6584万元、6475万元。</p>\n\n<p>当天机构净卖出前三的股票分别是茂莱光学、国盾量子、江南化工，净卖出金额分别为2.66亿元、1.11亿元、1.04亿元。</p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/83bbe68337698be663bf60e61419dbe3",
+      "link": "https://www.yicai.com/news/103471304.html",
+      "published": "Mon, 07 Dec 2026 10:13:54 GMT"
     },
     {
       "source": "第一财经",
@@ -201,53 +264,18 @@
       "published": "Mon, 07 Dec 2026 08:48:48 GMT"
     },
     {
-      "source": "第一财经",
-      "title": "新疆首支盲人足球队因拍电影诞生，已有队员进入国家队",
-      "summary": "<figure><img alt=\"新疆首支盲人足球队因拍电影诞生，已有队员进入国家队\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/2eb6076284359a76e1c2e74738ae0339.jpg\" /></figure><p>《喂喂喂，足球队》的摄制团队历时五年，辗转新疆、上海两地取景，记录下一群少年从零开始接触盲人足球，从学校操场一路走到全国赛场的历程。</p><p>在盲人足球赛场上，防守球员上前抢断时必须高声喊出“喂、喂、喂”，提醒持球人注意避让。这声呼喊源自西班牙语“Voy”，意为“我来了”，是规避冲撞的信号，也帮助队员确认彼此位置。纪录电影《喂喂喂，足球队》的片名，便取自这句赛场口令。</p>\n\n<p>我国有超过1700万视障人士，中国盲人足球国家队于2006年组建。但是，至今参与过盲人足球运动的人只有几百位，很少有失明的孩子被告知“看不见也可以踢球”。</p>\n\n<p>2024年全国盲人足球锦标赛上，出现了中国有史以来最年轻的一支队伍——新疆盲人足球队，平均年龄15岁。两年前，他们还只是新疆喀什地区莎车县",
-      "link": "https://www.yicai.com/news/103471161.html",
-      "published": "Mon, 07 Dec 2026 08:27:21 GMT"
+      "source": "证券时报",
+      "title": "吉宏股份：拟4000万元—7000万元回购公司A股和H股股票 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTi1icV8wV0tKUS1hZEZxb1RiOHY2ZDFCSVUxV0VpSHd6LTF0TnpkcXUxalowUmtaYmtwMlRTR0lVREQ3cWFHVWpDQVA3bFFZVVlEZWNzT2hzTk0?oc=5\" target=\"_blank\">吉宏股份：拟4000万元—7000万元回购公司A股和H股股票</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTi1icV8wV0tKUS1hZEZxb1RiOHY2ZDFCSVUxV0VpSHd6LTF0TnpkcXUxalowUmtaYmtwMlRTR0lVREQ3cWFHVWpDQVA3bFFZVVlEZWNzT2hzTk0?oc=5",
+      "published": "Mon, 07 Dec 2026 10:02:00 GMT"
     },
     {
-      "source": "第一财经",
-      "title": "政治局会议三提就业，就业优先首次与扩大内需并列突出位置",
-      "summary": "<figure><img alt=\"政治局会议三提就业，就业优先首次与扩大内需并列突出位置\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/cfa377177d37176ab5033047b1a35519.jpg\" /></figure><p>当前就业压力呈现出明显的“结构性分化”特征，失业率总体平稳，但青年群体、特定行业以及部分群体的感受更为突出。</p><p>中共中央政治局12月7日召开会议，分析研究2027年经济工作。</p>\n\n<p>会议三次提到就业，分别是做好明年经济工作，要把实施扩大内需战略和<strong>就业优先战略</strong>摆在突出位置；加力<strong>稳就业</strong>、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展，并提出<strong>强化就业优先政策</strong>。</p>\n\n<p>对外经济贸易大学国家对外开放研究院研究员李长安对第一财经记者表示，这次政治局会议可以说是首次将实施扩大内需战略和就业优先战略并列摆在突出位置，使两者形成有机联系，这也是宏观政策强调一致性、协调性和",
-      "link": "https://www.yicai.com/news/103471159.html",
-      "published": "Mon, 07 Dec 2026 08:24:03 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "稳房稳股，政治局会议定调更加“积极有效”",
-      "summary": "<figure><img alt=\"稳房稳股，政治局会议定调更加“积极有效”\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/ccc95011222e65c92e3e6fa7df1c1cf6.jpg\" /></figure><p>“一个月内第三次提‘完善资本市场稳市机制’，且从国常会升至政治局会议，进入年度经济工作的顶层部署，国常会那套安排（国家队、类平准基金、充足流动性）的落实确定性显著抬升。”李湛认为，\"促进资本市场平稳健康发展\"写入2027年经济工作框架，等于为全年设了底线，叠加\"加力稳市场、稳预期\"，政策连续性有保障。</p><p>中共中央政治局12月7日召开会议，分析研究2027年经济工作，对财政、货币政策，内需、消费、投资，以及楼市、股市都作出重要部署。</p>\n\n<p>会议指出，实施更加积极有效的财政政策，实施适度宽松的货币政策，强化就业优先政策，加强各类政策协调配合。关于楼市，会议强调，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。关于股市，会议指出，完善资本市场稳市机制，促进资本市场平稳健康发展。<",
-      "link": "https://www.yicai.com/news/103471156.html",
-      "published": "Mon, 07 Dec 2026 08:23:38 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "马斯克与比尔·盖茨爆发“口水战”，两人此前积怨长达多年",
-      "summary": "<figure><img alt=\"马斯克与比尔·盖茨爆发“口水战”，两人此前积怨长达多年\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/749f8dbf-19a4-4fc5-9848-8cfafaa01036.jpg\" /></figure><p>马斯克和盖茨之间的分歧对峙由来已久。</p><p>全球首富埃隆·马斯克与前首富比尔·盖茨再次公开隔空互怼。</p>\n\n<p>自12月5日以来，马斯克发布多条帖文质疑盖茨，表示“无论从哪个方面、哪种形式来看，盖茨都根本不是什么好人”，甚至称他是“卑鄙小人”。根据发帖内容，马斯克抨击的焦点主要是美国国际开发署（USAID）、盖茨基金会等等。</p>\n\n<p>这场骂战的起因是12月3日媒体发布的对盖茨的专访文章以及视频。</p>\n\n<p>在视频中，盖茨谈到美国政府削减国际援助及USAID相关项目中断的影响。他认为，USAID此前在艾滋病、疟疾、结核病和营养不良等领域开展了很好的救助工作，在相关人员被突然解雇后，部分艾滋病药物供应中断。</p>\n\n<p>盖茨还举例莫桑比克的加沙",
-      "link": "https://www.yicai.com/news/103471007.html",
-      "published": "Mon, 07 Dec 2026 08:18:09 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "国产GPU厂商迎解禁压力测试，摩尔线程振幅达17.89%",
-      "summary": "<figure><img alt=\"国产GPU厂商迎解禁压力测试，摩尔线程振幅达17.89%\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/59a21c38-5d11-4d8a-9e0a-f7ce3832c7eb.jpg\" /></figure><p>另一家GPU厂商沐曦股份也将于12月17日迎来限售股解禁。</p><p>12月7日，国产GPU厂商摩尔线程（688795.SH）开盘跌超7%，随后跌幅缩窄并转涨，盘中一度涨超8%，截至收盘涨4.58%。摩尔线程12月7日成交额达到98.96亿元，创该股历史最高单日成交纪录，盘中振幅则为17.89%。</p>\n\n<p><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/f4e9254632041fe10d0f792b3d7f26fe.jpg\" style=\"width: 300px; height: 339px;\" /></p>\n\n<p>消息面上，摩尔线程首次公开发行部分限售股及部分战略配售限售",
-      "link": "https://www.yicai.com/news/103471085.html",
-      "published": "Mon, 07 Dec 2026 08:17:32 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "政治局会议定调明年经济工作，扩大内需摆在突出位置",
-      "summary": "<figure><img alt=\"政治局会议定调明年经济工作，扩大内需摆在突出位置\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/500d14a1d284b49ce908918b3ea63ce5.jpg\" /></figure><p>加力稳就业、稳企业、稳市场、稳预期。</p><p>中共中央政治局12月7日召开会议，分析研究2027年经济工作。</p>\n\n<p>会议指出，今年以来，我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。</p>\n\n<p>会议对2027年经济工作定下基调，强调把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力，畅通经济循环，持续防范化解重点领域风险，加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展。</p>\n\n<p>粤开证券首席经济学家罗志恒对第一财经表示，2027年是“十五五",
-      "link": "https://www.yicai.com/news/103471020.html",
-      "published": "Mon, 07 Dec 2026 08:16:48 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "中央定调明年财政政策，如何看待“更加积极有效”？",
-      "summary": "<figure><img alt=\"中央定调明年财政政策，如何看待“更加积极有效”？\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/5b7866f6f49a00824097bb660c93bac0.jpg\" /></figure><p>中共中央政治局会议要求明年实施更加积极有效的财政政策</p><p>2027年中国财政政策方向已然明晰。</p>\n\n<p>12月7日，中共中央政治局召开会议，其中在部署2027年经济工作时，明确“实施更加积极有效的财政政策”。</p>\n\n<p>财政政策是政府通过调整预算、财政收支等手段来对经济进行宏观调控的政策体系。自2008年以来中国一直实施积极财政政策，通过发行政府债券、增加支出等手段来刺激总需求，推动经济平稳增长。</p>\n\n<p>2024年和2025年12月底召开的中共中央政治局在定调下一年财政政策时，均要求为“更加积极”，而今年这一表述改为“更加积极有效”。如何理解2027年更加积极有效的财政政策？</p>\n\n<p>中国财政科学研究院院长杨志勇告诉第一财经，此次会议突出财政政策的有效性，",
-      "link": "https://www.yicai.com/news/103471089.html",
-      "published": "Mon, 07 Dec 2026 08:16:24 GMT"
+      "source": "澎湃新闻财经",
+      "title": "每日看盘｜动量资金转身，内需主线活跃 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YMWpPU3U4SVR3ZFkzWThqVjkxQmIxZlNKVEdQZzRfTnM0TzZLaThjeUZHVWdYdXIzTGlNeGx3ZTRTdkVjRjZXa3MxeGUtc095NW5fVGZmajlZVzhqdFpyeg?oc=5\" target=\"_blank\">每日看盘｜动量资金转身，内需主线活跃</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YMWpPU3U4SVR3ZFkzWThqVjkxQmIxZlNKVEdQZzRfTnM0TzZLaThjeUZHVWdYdXIzTGlNeGx3ZTRTdkVjRjZXa3MxeGUtc095NW5fVGZmajlZVzhqdFpyeg?oc=5",
+      "published": "Mon, 07 Dec 2026 10:03:54 GMT"
     }
   ]
 }
