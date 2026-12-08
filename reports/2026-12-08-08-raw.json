@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "hour": "08",
-  "total": 25,
-  "fetched_at": "2026-12-08T08:00:57.786688+08:00",
+  "total": 26,
+  "fetched_at": "2026-12-08T08:08:32.652051+08:00",
   "news": [
     {
       "source": "东方财富",
@@ -10,6 +10,27 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDQVVNcEg4Ul9EZnNhRnluUUhrY19sNDdQVU9YZDY4cTZ5S0MyU014SFZjYnU2N3FfS1VKYWlxN1hvRnItaW9jYTJhRHNQTnFQb1VnODcwY01kRUxlMlRxSjhuSQ?oc=5\" target=\"_blank\">华福证券任志强：稳中求进 推动经济向新向优向好发展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDQVVNcEg4Ul9EZnNhRnluUUhrY19sNDdQVU9YZDY4cTZ5S0MyU014SFZjYnU2N3FfS1VKYWlxN1hvRnItaW9jYTJhRHNQTnFQb1VnODcwY01kRUxlMlRxSjhuSQ?oc=5",
       "published": "Mon, 07 Dec 2026 23:29:33 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "日韩股市集体低开",
+      "summary": "日经225指数低开0.91%，报59080.78点。韩国综指低开2.11%，报5113.64点。",
+      "link": "https://news.10jqka.com.cn/20261208/c682629073.shtml",
+      "published": "Tue, 08 Dec 2026 00:01:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险",
+      "summary": "中信证券研报认为，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。我们认为，后续安全攻击事件增多、市场恐慌，叠加中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的利益诉求；模型训练节奏放缓，以及由此带来的AI算力需求风险，是我们需要重点关注的长尾风险。",
+      "link": "https://news.10jqka.com.cn/20261208/c682628975.shtml",
+      "published": "Mon, 07 Dec 2026 23:59:23 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中方呼吁避免海湾战火重燃",
+      "summary": "中国常驻联合国副代表孙磊7日在安理会伊朗核问题公开会上发言，呼吁避免海湾战火重燃。孙磊说，美国单方面退出伊朗核问题全面协议，欧洲三国又强推“快速恢复制裁”，严重损害伊核问题政治外交解决的努力。美国和以色列悍然军事打击接受国际原子能机构保障监督的伊朗核设施，更是将中东地区推向战乱，给世界经济和发展造成严重负面影响。其中的历史经纬是清楚的，教训是深刻的。孙磊强调，诉诸武力只会带来更大动荡和灾难，对立对抗只会加大对无辜民众和世界经济的伤害。当事方应把握机遇，推动伊核问题回到和平对话、政治解决的正确方向，走出轮番示强用武的恶性循环，避免加剧全球安全与发展困境。美国应尊重伊朗和地区国家合理安全关切，停止一再威胁重启大规模打击，确保谈判在没有武力胁迫的环境中推进。其他当事方应停止采取使局势进一步复杂化的举动。中方呼吁有关方采取有效措施，早日恢复霍尔木兹海峡正常通行，缓解全球经济、能源、粮食危机。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261208/c682628952.shtml",
+      "published": "Mon, 07 Dec 2026 23:58:01 GMT"
     },
     {
       "source": "同花顺",
@@ -131,27 +152,6 @@
       "published": "Mon, 07 Dec 2026 23:13:47 GMT"
     },
     {
-      "source": "同花顺",
-      "title": "新材料让半波片薄至传统元件的1/120",
-      "summary": "韩国科学技术院研究团队发现一种新材料，有望让智能眼镜中的关键光学元件薄至173纳米，厚度仅为传统元件的1/120。这一发现为智能眼镜进一步轻量化、小型化提供了新的可能，也有望推动光通信设备和精密光学仪器的小型化。相关论文发表于最新一期《自然·通讯》杂志。",
-      "link": "https://news.10jqka.com.cn/20261208/c682628107.shtml",
-      "published": "Mon, 07 Dec 2026 23:09:18 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "AI新工具可揭示细菌蛋白质未知功能",
-      "summary": "瑞典于默奥大学、德国马克斯·普朗克生物化学研究所与苏黎世联邦理工学院科学家携手，开发出一种名为“深度表达结构”（DeepEST）的新型人工智能（AI）工具。该工具通过将蛋白质结构信息与其基因在特定压力下的激活模式相结合，可揭示传统方法难以发现的细菌蛋白质的生物功能。相关论文发表于最新一期《基因组研究》杂志。",
-      "link": "https://news.10jqka.com.cn/20261208/c682628098.shtml",
-      "published": "Mon, 07 Dec 2026 23:09:02 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "科学家将70微米物体“压缩”至量子态",
-      "summary": "美国麻省理工学院等机构的研究人员利用“条件量子压缩”技术，成功将一个长约70微米的微型机械悬臂梁“压缩”至量子态。这是迄今被制备成量子态的最大物体。相关研究发表于最新一期《自然·物理学》杂志，有望为探索引力在量子尺度的作用提供新的实验手段。",
-      "link": "https://news.10jqka.com.cn/20261208/c682628093.shtml",
-      "published": "Mon, 07 Dec 2026 23:08:45 GMT"
-    },
-    {
       "source": "证券时报",
       "title": "超130家A股公司参与数据资产入表 - 证券时报网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQ3RZaTlBbmxkRDA0MmtEWXFXNEZJRkozY0I1bkJJWGdKTUF2UEtaSHR0U2pSLVo0bGpfUjlmV2VIeVQ1SmpEbHRCRTN5S2lLNWMtdzYzQURobFE?oc=5\" target=\"_blank\">超130家A股公司参与数据资产入表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
@@ -163,6 +163,13 @@
       "title": "融资资金持续流入 机构建议保持均衡配置 - 证券时报网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVOHRRUVd4cGhyU1R4RDB4dnBfdzJLSEF6VjQ5M3Q4b2VzRGxGLWlVMk5oeHFpODd4cFFMSXNkSjE5b2l0SENXRTZ6UURyRUhTLTUteTFuNXpjM3Bk?oc=5\" target=\"_blank\">融资资金持续流入 机构建议保持均衡配置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVOHRRUVd4cGhyU1R4RDB4dnBfdzJLSEF6VjQ5M3Q4b2VzRGxGLWlVMk5oeHFpODd4cFFMSXNkSjE5b2l0SENXRTZ6UURyRUhTLTUteTFuNXpjM3Bk?oc=5",
+      "published": "Mon, 07 Dec 2026 23:54:00 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "银行优先股纷纷“离场”，年内公告赎回总额逾1700亿元 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c1IxYW12Q01COVo2UHJra2V4QkUtcml5c1Z4NVJ4dHI4bnpPRHRGNXFCYnVVaURfN09lNjVuUjZNSGhMckU5OEgwTTdmRTl4MjhTTnRCWHRoNy1N?oc=5\" target=\"_blank\">银行优先股纷纷“离场”，年内公告赎回总额逾1700亿元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c1IxYW12Q01COVo2UHJra2V4QkUtcml5c1Z4NVJ4dHI4bnpPRHRGNXFCYnVVaURfN09lNjVuUjZNSGhMckU5OEgwTTdmRTl4MjhTTnRCWHRoNy1N?oc=5",
       "published": "Mon, 07 Dec 2026 23:54:00 GMT"
     },
     {
