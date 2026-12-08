@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-08",
+  "hour": "09",
+  "total": 31,
+  "fetched_at": "2026-12-08T09:00:57.923418+08:00",
+  "news": [
+    {
+      "source": "东方财富",
+      "title": "华福证券任志强：稳中求进 推动经济向新向优向好发展 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDQVVNcEg4Ul9EZnNhRnluUUhrY19sNDdQVU9YZDY4cTZ5S0MyU014SFZjYnU2N3FfS1VKYWlxN1hvRnItaW9jYTJhRHNQTnFQb1VnODcwY01kRUxlMlRxSjhuSQ?oc=5\" target=\"_blank\">华福证券任志强：稳中求进 推动经济向新向优向好发展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDQVVNcEg4Ul9EZnNhRnluUUhrY19sNDdQVU9YZDY4cTZ5S0MyU014SFZjYnU2N3FfS1VKYWlxN1hvRnItaW9jYTJhRHNQTnFQb1VnODcwY01kRUxlMlRxSjhuSQ?oc=5",
+      "published": "Mon, 07 Dec 2026 23:29:33 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "期市早盘开盘，国内期货主力合约多数下跌",
+      "summary": "期市早盘开盘，国内期货主力合约多数下跌。跌幅方面，沥青跌超3%，沪铝、苹果、铝合金跌超2%，纯碱、葵花籽油、沪镍、纸浆、棕榈油等跌超1%。涨幅方面，合成橡胶、焦炭、20号胶、LPG、甲醇、橡胶涨超2%，丙烯、烧碱、PTA、瓶片涨超1%。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632639.shtml",
+      "published": "Tue, 08 Dec 2026 01:00:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "12月7日231股获融资买入超亿元 新易盛获买入22.35亿元居首",
+      "summary": "12月7日共有3540只个股获融资资金买入，有231股买入金额超亿元。其中，新易盛、中际旭创、摩尔线程融资买入金额排名前三，分别获买入22.35亿元、19.24亿元、18.36亿元。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632567.shtml",
+      "published": "Tue, 08 Dec 2026 00:58:43 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "10年期日本国债收益率下降4.5个基点",
+      "summary": "10年期日本国债收益率下降4.5个基点，至2.690%。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632556.shtml",
+      "published": "Tue, 08 Dec 2026 00:58:08 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中金财富期货：短期黄金走势受美联储态度的影响会十分明显",
+      "summary": "我们认为，此次美联储议息会议对金价走势的影响较大，如果美联储的鹰派程度超过市场对未来累计三次加息的定价，美股可能重新测试前期低点，黄金跟随回落；如果政策立场没有预期中强硬，黄金则有望成为最大赢家。目前实际利率再度主导金价，美元信用这一2025年主导金价的因素退居次要位置，短期黄金走势受美联储态度的影响会十分明显。（中金财富期货）",
+      "link": "https://news.10jqka.com.cn/20261208/c682632395.shtml",
+      "published": "Tue, 08 Dec 2026 00:55:28 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "投行伯恩斯坦：随着投资激增，是时候转向中国AI股票了",
+      "summary": "投行伯恩斯坦（Bernstein）指出，随着基础设施投资的加速以及国内半导体供应链机遇的不断涌现，现在正是投资者将资金转向中国AI板块的时机。伯恩斯坦分析师Qingyuan Lin等人在一份报告中写道：“我们认为，现在是转向中国AI板块的时候了。”“中国的AI发展正从单纯的技术应用故事，演变为一场长周期的基础设施建设。其特点是：政策协同支持、大规模资金投入，以及与国家产业战略的深度融合。”该投行预测，中国AI资本支出将从2025年的约810亿美元，激增至2030年的5470亿美元，年复合增长率达46%；相比之下，美国同期的年复合增长率为29%。该机构给予中芯国际、华虹半导体、北方华创、拓荆科技、寒武纪以及海光信息“跑赢大盘”的评级。（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261208/c682632368.shtml",
+      "published": "Tue, 08 Dec 2026 00:53:55 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "银河证券：AI芯片架构功率密度提升推动800VDC技术落地",
+      "summary": "银河证券研报指出，AI芯片架构功率密度提升推动800VDC技术落地。英伟达Hopper架构升级到GB200/GB300架构后，GPU的耗电功率增加了约75%，但NVLink互联域从32GPU扩展到72GPU后，机架功率密度增加了约3.4倍。这些变化正在逼近现有的54伏直流电/415-480VAC供电架构的性能上限。因为在低压工况下向机架输送大功率会产生极高的电流，从而导致更高的能量损耗。800伏直流供电架构通过以更高的电压来输送电力，从而降低电流需求，这样就能在相同的物理空间内实现更大功率的电力输送。预计随着下一代AI机架对功耗需求的大幅增加，800伏直流供电的应用将从2027年开始逐步提升，并在2028年加速普及。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632296.shtml",
+      "published": "Tue, 08 Dec 2026 00:50:57 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "特朗普：如果美联储加息，我会不高兴",
+      "summary": "特朗普表示，如果美联储加息，他会不高兴。（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261208/c682632196.shtml",
+      "published": "Tue, 08 Dec 2026 00:48:14 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "两市融资余额较上日减少46.99亿元",
+      "summary": "截至12月7日，上交所融资余额报11433.99亿元，较前一交易日减少22.60亿元；深交所融资余额报10372.19亿元，较前一交易日减少24.39亿元；两市合计21806.18亿元，较前一交易日减少46.99亿元。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632172.shtml",
+      "published": "Tue, 08 Dec 2026 00:47:17 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "港交所：雅居乐集团短暂停牌",
+      "summary": "港交所公告，雅居乐集团控股有限公司的股份（证券代号：03383）将于今天（8/12/2026）上午九时正起短暂停止买卖。",
+      "link": "https://news.10jqka.com.cn/20261208/c682632130.shtml",
+      "published": "Tue, 08 Dec 2026 00:46:11 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "特朗普：如果政府停摆，将没有资金提供给乌克兰、日本和韩国",
+      "summary": "特朗普：如果政府停摆，将没有资金提供给乌克兰、日本和韩国。（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261208/c682632047.shtml",
+      "published": "Tue, 08 Dec 2026 00:43:24 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "全球最大的黄金ETF SPDR Gold Trust持仓较前日持平",
+      "summary": "截至2026年12月07日，全球最大的黄金ETF SPDR Gold Trust持仓量为1034.43吨，较前一个交易日持平。",
+      "link": "https://news.10jqka.com.cn/20261208/c682631853.shtml",
+      "published": "Tue, 08 Dec 2026 00:35:08 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "韩国KOSPI指数转涨，此前跌超2%",
+      "summary": "韩国KOSPI指数转涨，此前跌超2%。",
+      "link": "https://news.10jqka.com.cn/20261208/c682631834.shtml",
+      "published": "Tue, 08 Dec 2026 00:34:27 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "外国投资者11月净买入67亿美元中国股票，为8月以来首次实现资金净流入",
+      "summary": "国际金融协会（IIF）表示，外国投资者11月从新兴市场股票和债券中净撤资228亿美元，创下自2022年以来持续时间最长的一轮月度资金外流，推动资金外流的主要因素是美国实际收益率上升以及AI相关股票遭遇抛售。外国投资者11月净买入67亿美元中国股票，为8月以来首次实现资金净流入。(财闻)",
+      "link": "https://news.10jqka.com.cn/20261208/c682631830.shtml",
+      "published": "Tue, 08 Dec 2026 00:34:17 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "凯伦股份增持纬旭智能 加码半导体量检测赛道",
+      "summary": "凯伦股份消息，2026年12月7日下午，凯伦股份与苏州纬旭智能装备有限公司（简称“纬旭智能”）战略合作投资签约仪式在苏州顺利举行。本次投资完成后，公司持股比例增至31%，成为纬旭智能第二大股东。未来，双方将整合产业资源与技术禀赋，依托凯伦股份的产业平台与资本支持，加快纬旭智能在半导体量检测设备上的技术攻关与产品迭代，把握核心设备国产替代的窗口期，推动技术能力向规模化交付转化。",
+      "link": "https://news.10jqka.com.cn/20261208/c682631800.shtml",
+      "published": "Tue, 08 Dec 2026 00:33:21 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "40年期日本国债收益率下跌5.5个基点",
+      "summary": "40年期日本国债收益率下跌5.5个基点，至4.115%。",
+      "link": "https://news.10jqka.com.cn/20261208/c682631581.shtml",
+      "published": "Tue, 08 Dec 2026 00:22:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "昨日ETF资金整体净流入159.90亿元",
+      "summary": "据同花顺iFinD数据，2026年12月7日，ETF资金整体净流入159.90亿元，股票型净流入138.02亿元，宽基型净流入112.87亿元。当日ETF资金净流入榜单排名前3依次为：华泰柏瑞沪深300ETF（510300）净流入70.69亿元，易方达创业板ETF（159915）净流入34.84亿元，银华日利（511880）净流入19.92亿元。",
+      "link": "https://news.10jqka.com.cn/20261208/c682631475.shtml",
+      "published": "Tue, 08 Dec 2026 00:16:26 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "巴拿马重申对巴拿马运河拥有完全主权",
+      "summary": "巴拿马外交部7日发表声明，重申巴拿马运河是巴拿马不可转让的国家财产，其主权、管理权和运营权完全归属巴拿马。声明强调，任何外国均无权管辖、指挥或控制巴拿马运河。开展海上安全领域国际合作不代表转让运河主权，也不意味着赋予外国干预运河事务的权力。(新华社)",
+      "link": "https://news.10jqka.com.cn/20261208/c682631420.shtml",
+      "published": "Tue, 08 Dec 2026 00:13:44 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "期货早报：伊朗称三艘油轮霍尔木兹海峡触雷起火 央行连续25个月增持黄金",
+      "summary": "期货早报：中国央行连续25个月增持黄金，11月末外储环比减少210亿美元；伊朗称三艘油轮在霍尔木兹海峡触雷起火；胡塞武装袭击沙特利雅得地标建筑；详情&gt;&gt;&gt;",
+      "link": "https://news.10jqka.com.cn/20261208/c682631384.shtml",
+      "published": "Tue, 08 Dec 2026 00:12:32 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "日韩股市集体低开",
+      "summary": "日经225指数低开0.91%，报59080.78点。韩国综指低开2.11%，报5113.64点。",
+      "link": "https://news.10jqka.com.cn/20261208/c682629073.shtml",
+      "published": "Tue, 08 Dec 2026 00:01:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险",
+      "summary": "中信证券研报认为，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。我们认为，后续安全攻击事件增多、市场恐慌，叠加中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的利益诉求；模型训练节奏放缓，以及由此带来的AI算力需求风险，是我们需要重点关注的长尾风险。",
+      "link": "https://news.10jqka.com.cn/20261208/c682628975.shtml",
+      "published": "Mon, 07 Dec 2026 23:59:23 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "美联储决议前瞻：重启加息大局已定，最新利率点阵图会有多鹰",
+      "summary": "<figure><img alt=\"美联储决议前瞻：重启加息大局已定，最新利率点阵图会有多鹰\" src=\"https://imgcdn.yicai.com/uppics/thumbs/2026/12/db3d4bb99ae204f303e1b0fa5eb18ed7.jpeg\" /></figure><p>沃什如何平衡经济、物价和就业市场。</p><p>当地时间周二，美联储年内最后一次议息会议将在总部华盛顿正式开幕。</p>\n\n<p>市场普遍预期，联邦公开市场委员会FOMC将宣布加息25个基点，以应对富有韧性经济环境下依然高企的通胀压力。然而，随着就业市场指标出现矛盾信号，外界对明年加息会走多远感到疑虑，如何权衡劳动力和物价两大职责或成为委员会内部讨论的焦点。</p>\n\n<p><strong>就业市场掀涟漪</strong></p>\n\n<p>过去两年美国劳动力市场逐步陷入停滞——经济学家称之为\"低招聘、低解雇\"。虽然企业仍在招人，但美国不太可能像过去那样每年创造数百万个新岗位。2026年美国人口可能史上首次萎缩，而且每天都有成千上万的婴儿潮一代退休。即便企业想大量招人，也可能没有足够的人",
+      "link": "https://www.yicai.com/news/103471947.html",
+      "published": "Tue, 08 Dec 2026 00:34:37 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "壹快评｜善待求职者，不是恩赐而是底线",
+      "summary": "<figure><img alt=\"壹快评｜善待求职者，不是恩赐而是底线\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/5a1f593f55be78463671d899bdabb0a7.jpg\" /></figure><p>善待求职者，是企业履行社会责任的第一步。</p><p>近日，一则求职新闻冲上热搜。北京一名大三学生想进时尚行业实习，给《Vogue服饰与美容》杂志的一位编辑写了封求职邮件，信中坦承自己没经验，愿意从拿衣服、寄快递、布置拍摄场景这些杂活干起。这封带着几分怯意的邮件，被编辑截图发到社交平台，配文三个字“扶贫中”，并且截图打码不完全，学生个人信息泄露。编辑的举动引起公愤，网上一片批评之声。杂志社被迫发布声明道歉，涉事编辑也在公开道歉后离职。</p><p>显然，公众的愤怒源自对受到轻慢对待的大学生的共情。涉事编辑固然指出了大学生的一些缺点，可是，谁不是从“小白”走向资深？谁没有鼓起勇气投出简历，战战兢兢等待回复的经历？谁未曾为了面试精心准备，甚至连表情语调都反复演练？涉事编辑把供职平台赋予自己的话语权，误当成个人天",
+      "link": "https://www.yicai.com/news/103471798.html",
+      "published": "Tue, 08 Dec 2026 00:32:56 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "芯片股深夜重挫，英伟达再跌近6%，合并告吹特斯拉大跌10%，中概股逆势上涨",
+      "summary": "<figure><img alt=\"芯片股深夜重挫，英伟达再跌近6%，合并告吹特斯拉大跌10%，中概股逆势上涨\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/511cc691955dea1873b79e8e90abcdd8.jpg\" /></figure><p>国际油价跌近2%。</p><p><strong>*三大股指全线下挫，道指跌超300点；</strong></p>\n\n<p><strong>*美债收益率回落，10年期美债逼近5%；</strong></p>\n\n<p><strong>*Anthropic终结此前连续七个交易日的涨势。</strong></p>\n\n<p>美股周一全线下挫，投资者在美联储今年最后一次货币政策会议前对人工智能增长的疑虑感到担忧，而特斯拉在终止与SpaceX的合并谈判后下跌。</p>\n\n<p>截至美东时间收盘，道琼斯工业平均指数下跌340.18点，跌幅0.67%，报50420.61点，纳斯达克综合指数下跌1.49%，报23826.04点，标普500指数下跌1.02%，报7222.54点。</p>",
+      "link": "https://www.yicai.com/news/103471864.html",
+      "published": "Tue, 08 Dec 2026 00:20:10 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "存储板块缘何闪崩：伯恩斯坦斩四大厂商目标价，高盛上周刚喊出买入",
+      "summary": "<figure><img alt=\"存储板块缘何闪崩：伯恩斯坦斩四大厂商目标价，高盛上周刚喊出买入\" src=\"https://imgcdn.yicai.com/uppics/thumbs/2026/12/bcc89f636e33f4c48698f02fea08e792.jpeg\" /></figure><p>存储超级周期走到那个阶段。</p><p>券商伯恩斯坦发布研报，警告存储行业可能将很快见顶，并大幅下修多家芯片龙头企业目标价。随着部分现货价格近期有所松动，加之云服务商、数据中心发展前景不确定性升温，市场交易从超级周期，转向为可能提前到来的动态随机存取存储器（DRAM）和NAND 闪存价格见顶做准备。</p>\n\n<p>周一，美股存储芯片板块大幅低开。闪迪大跌11.93%，美光科技跌6.73%，SK海力士和西部数据跌超5%。</p>\n\n<p><strong>伯恩斯坦：涨价变为利好出尽</strong></p>\n\n<p>据报道，包括三星在内的全球存储芯片龙头纷纷宣布第四季度的合约涨价，常规DRAM约涨10%~15%，HBM（高带宽存储器）约涨15%~20%，符合预期。</p>\n\n<p>",
+      "link": "https://www.yicai.com/news/103471923.html",
+      "published": "Tue, 08 Dec 2026 00:19:59 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "盘前必读丨事关社保基金，两部门重要发布；美股全线下挫芯片股遭重创",
+      "summary": "<figure><img alt=\"盘前必读丨事关社保基金，两部门重要发布；美股全线下挫芯片股遭重创\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/c0cfb8105c08ebccaad45a9193c636d7.jpg\" /></figure><p>机构认为，指数短期震荡整固，等待量能再次放大。</p><p><strong>【财经日历】</strong></p>\n\n<p>日本10月贸易帐</p>\n\n<p>澳洲联储公布利率决议</p>\n\n<p>美国至11月21日当周ADP就业人数</p>\n\n<p>美国10月贸易帐</p>\n\n<p>猎奇智能（301661）上市</p>\n\n<p class=\"image-blot\" style=\"text-align: center;\"><img alt=\"\" height=\"87\" src=\"https://imgcdn.yicai.com/uppics/images/2019/10/be231c70bd009c5fbf111e298546d5be.jpg\" width=\"500\" /></p>",
+      "link": "https://www.yicai.com/news/103471919.html",
+      "published": "Tue, 08 Dec 2026 00:07:58 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "超130家A股公司参与数据资产入表 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQ3RZaTlBbmxkRDA0MmtEWXFXNEZJRkozY0I1bkJJWGdKTUF2UEtaSHR0U2pSLVo0bGpfUjlmV2VIeVQ1SmpEbHRCRTN5S2lLNWMtdzYzQURobFE?oc=5\" target=\"_blank\">超130家A股公司参与数据资产入表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WQ3RZaTlBbmxkRDA0MmtEWXFXNEZJRkozY0I1bkJJWGdKTUF2UEtaSHR0U2pSLVo0bGpfUjlmV2VIeVQ1SmpEbHRCRTN5S2lLNWMtdzYzQURobFE?oc=5",
+      "published": "Mon, 07 Dec 2026 23:32:00 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "融资资金持续流入 机构建议保持均衡配置 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVOHRRUVd4cGhyU1R4RDB4dnBfdzJLSEF6VjQ5M3Q4b2VzRGxGLWlVMk5oeHFpODd4cFFMSXNkSjE5b2l0SENXRTZ6UURyRUhTLTUteTFuNXpjM3Bk?oc=5\" target=\"_blank\">融资资金持续流入 机构建议保持均衡配置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVOHRRUVd4cGhyU1R4RDB4dnBfdzJLSEF6VjQ5M3Q4b2VzRGxGLWlVMk5oeHFpODd4cFFMSXNkSjE5b2l0SENXRTZ6UURyRUhTLTUteTFuNXpjM3Bk?oc=5",
+      "published": "Mon, 07 Dec 2026 23:54:00 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "银行优先股纷纷“离场”，年内公告赎回总额逾1700亿元 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c1IxYW12Q01COVo2UHJra2V4QkUtcml5c1Z4NVJ4dHI4bnpPRHRGNXFCYnVVaURfN09lNjVuUjZNSGhMckU5OEgwTTdmRTl4MjhTTnRCWHRoNy1N?oc=5\" target=\"_blank\">银行优先股纷纷“离场”，年内公告赎回总额逾1700亿元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c1IxYW12Q01COVo2UHJra2V4QkUtcml5c1Z4NVJ4dHI4bnpPRHRGNXFCYnVVaURfN09lNjVuUjZNSGhMckU5OEgwTTdmRTl4MjhTTnRCWHRoNy1N?oc=5",
+      "published": "Mon, 07 Dec 2026 23:54:00 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "游戏板块迎回购潮 多家A股公司近期公布回购方案或进展 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZ3N4bnF2SGhDR21Hb0ZTSHhvRzRfYXphY1UyWEhBRUxXWUU1U3JyekdiQm9EMURMa0U1Zkx2TlVkNnBPUjAtSWsxRlZsOE9QNHJGbnFCZGlaOGM?oc=5\" target=\"_blank\">游戏板块迎回购潮 多家A股公司近期公布回购方案或进展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tZ3N4bnF2SGhDR21Hb0ZTSHhvRzRfYXphY1UyWEhBRUxXWUU1U3JyekdiQm9EMURMa0U1Zkx2TlVkNnBPUjAtSWsxRlZsOE9QNHJGbnFCZGlaOGM?oc=5",
+      "published": "Mon, 07 Dec 2026 23:32:00 GMT"
+    },
+    {
+      "source": "中国证券报",
+      "title": "上海羲禾科技股份有限公司首次公开发行3,254.7420万股A股并在科创板上市 - 中证网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1UUkEtTFI4UEtUZGNNQ1VWZW95THE4bVlHLVBUbDRkN2NMTFhHeXJrRFRyV001dFJOLTlzM3lqcENXS1laZ1o0M0s5VldxeUFwSUlpd29OSVctck5uY0Z1c2hHa0RvUm11Z29sTmlTWnNxclYyNTdj?oc=5\" target=\"_blank\">上海羲禾科技股份有限公司首次公开发行3,254.7420万股A股并在科创板上市</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中证网</font>",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UUkEtTFI4UEtUZGNNQ1VWZW95THE4bVlHLVBUbDRkN2NMTFhHeXJrRFRyV001dFJOLTlzM3lqcENXS1laZ1o0M0s5VldxeUFwSUlpd29OSVctck5uY0Z1c2hHa0RvUm11Z29sTmlTWnNxclYyNTdj?oc=5",
+      "published": "Tue, 08 Dec 2026 00:15:00 GMT"
+    }
+  ]
+}
