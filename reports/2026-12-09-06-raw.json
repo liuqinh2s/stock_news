@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "hour": "06",
-  "total": 11,
-  "fetched_at": "2026-12-09T06:01:00.590333+08:00",
+  "total": 22,
+  "fetched_at": "2026-12-09T06:44:50.839997+08:00",
   "news": [
     {
       "source": "新浪财经",
@@ -27,10 +27,38 @@
     },
     {
       "source": "新浪财经",
-      "title": "Mitsubishi UFJ Financial Group Inc.收涨1.1%，成交额5121.81万美元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFlZazBHZHhMcjRqQTM1QmRScWJLVlEwUHhqMUdINmZYRFp6eDE1VncyS05acTNSSzd6LW53SmJhS3NpZk13MHI1ZlZKemdtQ3RnYjR4OFBhSi04cm9Kd2hMRDIzNHhpLVVjWnRYQUxRY2VJcG5Na29wMEtMQ195czc0dkJDRUhwME94UFFR?oc=5\" target=\"_blank\">Mitsubishi UFJ Financial Group Inc.收涨1.1%，成交额5121.81万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFlZazBHZHhMcjRqQTM1QmRScWJLVlEwUHhqMUdINmZYRFp6eDE1VncyS05acTNSSzd6LW53SmJhS3NpZk13MHI1ZlZKemdtQ3RnYjR4OFBhSi04cm9Kd2hMRDIzNHhpLVVjWnRYQUxRY2VJcG5Na29wMEtMQ195czc0dkJDRUhwME94UFFR?oc=5",
-      "published": "Tue, 08 Dec 2026 21:31:25 GMT"
+      "title": "景顺长城沪港深领先科技股票A净值上涨1.51% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXc4UDJjdDVzZ1FGbG1qQmlBNWxmTFU1czlZTTFQU1Mzek5RSzR1bUlSYlBBUC12MVdOSm8zVGE4TDM3SGNmekdycXI1TFNUU3VMVDM4d2xPYXVXQ2FQaXRxYV9mUEFMUU5JdzlvREhtSWdJRlU1Q0VhX0RHT1ZxVlEtenVpUUZKcVNUYk1ub0RZWkdqTEQw?oc=5\" target=\"_blank\">景顺长城沪港深领先科技股票A净值上涨1.51%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQXc4UDJjdDVzZ1FGbG1qQmlBNWxmTFU1czlZTTFQU1Mzek5RSzR1bUlSYlBBUC12MVdOSm8zVGE4TDM3SGNmekdycXI1TFNUU3VMVDM4d2xPYXVXQ2FQaXRxYV9mUEFMUU5JdzlvREhtSWdJRlU1Q0VhX0RHT1ZxVlEtenVpUUZKcVNUYk1ub0RZWkdqTEQw?oc=5",
+      "published": "Tue, 08 Dec 2026 21:16:04 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "东方创新成长混合C净值上涨1.96% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjBVS2s3VlRfQ2ZwZ01RTUZlRm8weGtSVkFZLTFqV0NVaXltYzZfcTFFXzRkV0xRY0d0aGNfNGVkWTFDc3l2MjdUUHJJRUMyNVlPQ09WOWZFeTZpbTRDakdXMzRZbThoWGMwS1pSSjctOGF1bjNxekFtYkN3NTJYeGZzVmNXTzl3WDBIUWxHcFBQTklkdmk4?oc=5\" target=\"_blank\">东方创新成长混合C净值上涨1.96%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjBVS2s3VlRfQ2ZwZ01RTUZlRm8weGtSVkFZLTFqV0NVaXltYzZfcTFFXzRkV0xRY0d0aGNfNGVkWTFDc3l2MjdUUHJJRUMyNVlPQ09WOWZFeTZpbTRDakdXMzRZbThoWGMwS1pSSjctOGF1bjNxekFtYkN3NTJYeGZzVmNXTzl3WDBIUWxHcFBQTklkdmk4?oc=5",
+      "published": "Tue, 08 Dec 2026 22:02:20 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "华商品质慧选混合C净值上涨3.62% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGMzVEpzVkJoeUNtVjlGSEpJRHE4NHFBV0RZZTZGRTJ2UW1aZGJoWElUbkZ6RXNsWnd1R0FVVVJiZGZUc1k3R2tCOUpBVTBJbFdxXzV0NE9uN0s5Rk1XcU85b2cwSDFybnFKTlVPSzAtOTNFeWxPY3MyVVc2UTFOc2oxWHBFNDc2cExHRHJicElFZVRyLU00?oc=5\" target=\"_blank\">华商品质慧选混合C净值上涨3.62%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGMzVEpzVkJoeUNtVjlGSEpJRHE4NHFBV0RZZTZGRTJ2UW1aZGJoWElUbkZ6RXNsWnd1R0FVVVJiZGZUc1k3R2tCOUpBVTBJbFdxXzV0NE9uN0s5Rk1XcU85b2cwSDFybnFKTlVPSzAtOTNFeWxPY3MyVVc2UTFOc2oxWHBFNDc2cExHRHJicElFZVRyLU00?oc=5",
+      "published": "Tue, 08 Dec 2026 22:03:30 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "招商中证畜牧养殖ETF联接A净值上涨1.92% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxONU50OFd6SHlEYlN2eWJLSHQ5c0ZzMXVicGI1YVpNdTdobHNVQXlsUlBfeFB1NkJRZTJ5cnpwZU5zVlhuUWN1UllyRVg2RFBSZUktTXNnY09kdzNRWGE1cVhGSVZCUFhPZGswNUlTQjlZQmU3a2tTYWVsMU9wT2d3T05LN1V2SkpTUk14QUNhTHVBbnRfeHI0?oc=5\" target=\"_blank\">招商中证畜牧养殖ETF联接A净值上涨1.92%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONU50OFd6SHlEYlN2eWJLSHQ5c0ZzMXVicGI1YVpNdTdobHNVQXlsUlBfeFB1NkJRZTJ5cnpwZU5zVlhuUWN1UllyRVg2RFBSZUktTXNnY09kdzNRWGE1cVhGSVZCUFhPZGswNUlTQjlZQmU3a2tTYWVsMU9wT2d3T05LN1V2SkpTUk14QUNhTHVBbnRfeHI0?oc=5",
+      "published": "Tue, 08 Dec 2026 22:02:38 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "东方量化多策略混合C净值上涨2.91% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDlsNTVCdm5OU2Y0VEVxUlh1c0hFa0NobEpEak5WMjR6b3BrMHVMb3dWV1p0SGdZX2hJYnRvR2ZZZGpoTzVyS1MwWWpkNW9EanoyMnZESnJxR2ZnblFqWk1JNVM4NU1CZlo5SDRzQmktcG1RMUFQSW5fSFhtRDNjLXdSbDNrSk1YS0d3cFVIc2xOMDl6VlZV?oc=5\" target=\"_blank\">东方量化多策略混合C净值上涨2.91%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDlsNTVCdm5OU2Y0VEVxUlh1c0hFa0NobEpEak5WMjR6b3BrMHVMb3dWV1p0SGdZX2hJYnRvR2ZZZGpoTzVyS1MwWWpkNW9EanoyMnZESnJxR2ZnblFqWk1JNVM4NU1CZlo5SDRzQmktcG1RMUFQSW5fSFhtRDNjLXdSbDNrSk1YS0d3cFVIc2xOMDl6VlZV?oc=5",
+      "published": "Tue, 08 Dec 2026 22:04:23 GMT"
     },
     {
       "source": "新浪财经",
@@ -38,6 +66,34 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHZPYW5Pc2lQazFZeGtydElFX0N3VWk5Y19uT2FiU0xBeTJrdVNfRGhKUFdmcnZtemwzZkVoOGtqREZzQmJwWUxqaGtoX2JuUEtJcllxTFlQWklYNlpuWHgyZkFfd21CNDBJUDZaUEMwakcyb1ZNUnVzVmxpQ1VlVER1cGEwV0MxUkpjS1JIYUhSMWxaLWVz?oc=5\" target=\"_blank\">广发新兴成长混合A净值上涨2.25%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHZPYW5Pc2lQazFZeGtydElFX0N3VWk5Y19uT2FiU0xBeTJrdVNfRGhKUFdmcnZtemwzZkVoOGtqREZzQmJwWUxqaGtoX2JuUEtJcllxTFlQWklYNlpuWHgyZkFfd21CNDBJUDZaUEMwakcyb1ZNUnVzVmxpQ1VlVER1cGEwV0MxUkpjS1JIYUhSMWxaLWVz?oc=5",
       "published": "Tue, 08 Dec 2026 21:10:02 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "南方新兴龙头灵活配置混合A净值上涨2.74% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2Y4aXZGXzhmNFhMeWd1WXBoMktuNXZXdUFGQi1GaEc4cHFFMGF0N2dFdG5UcmMtend4UFdjRTZrZ0Fwdnl6OThGRzEyNUMxcUlnYjBQZms3bTNhNVVvUzZBQXdRUzRYeWhPMndZRnNXbUdCMVE4cXpMWm5TendoUGl3MF9zcWxSa1RDRFVtQ1BPZ0JId01n?oc=5\" target=\"_blank\">南方新兴龙头灵活配置混合A净值上涨2.74%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2Y4aXZGXzhmNFhMeWd1WXBoMktuNXZXdUFGQi1GaEc4cHFFMGF0N2dFdG5UcmMtend4UFdjRTZrZ0Fwdnl6OThGRzEyNUMxcUlnYjBQZms3bTNhNVVvUzZBQXdRUzRYeWhPMndZRnNXbUdCMVE4cXpMWm5TendoUGl3MF9zcWxSa1RDRFVtQ1BPZ0JId01n?oc=5",
+      "published": "Tue, 08 Dec 2026 21:11:40 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "富国产业升级混合C净值上涨1.35% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnlGbWlzaVVXRzc3aEJGYnFGX19wN0lCYV81bGp4UG9SYl9rX2JkR2FmUGdQUlgyUS1NOFJmRlBKazQ4ZFJVd3VmQmxlR1hDSFNORWUzM3dBem5pNV9SNlNBQzB0em5xYTMyaFlScWZ3WkVzd2hObnVnNkNMb0V5cGxLQWEwdTZ0WVhyaUZ3Q25PVEd6UXNZ?oc=5\" target=\"_blank\">富国产业升级混合C净值上涨1.35%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnlGbWlzaVVXRzc3aEJGYnFGX19wN0lCYV81bGp4UG9SYl9rX2JkR2FmUGdQUlgyUS1NOFJmRlBKazQ4ZFJVd3VmQmxlR1hDSFNORWUzM3dBem5pNV9SNlNBQzB0em5xYTMyaFlScWZ3WkVzd2hObnVnNkNMb0V5cGxLQWEwdTZ0WVhyaUZ3Q25PVEd6UXNZ?oc=5",
+      "published": "Tue, 08 Dec 2026 21:54:04 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "信澳景气优选混合C净值上涨2.61% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3UtamVUcnlqeXoyVEk5Q0plRzgwMGJrOTA4eGRvcklxeWczMS0weHpSZ01uVjdMelhZcG1lUWktd3dVbzk2dzVCMjF5NnZWYnYzLVV0VlByMFdPRk1WQ1F6WWFEUEF3ZzJqbDdMRzR5YTJZWERHMVI3OEZmbTFnUTBOVWxSUHFjTC1EVHVWcnJNZHRxV0FZ?oc=5\" target=\"_blank\">信澳景气优选混合C净值上涨2.61%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3UtamVUcnlqeXoyVEk5Q0plRzgwMGJrOTA4eGRvcklxeWczMS0weHpSZ01uVjdMelhZcG1lUWktd3dVbzk2dzVCMjF5NnZWYnYzLVV0VlByMFdPRk1WQ1F6WWFEUEF3ZzJqbDdMRzR5YTJZWERHMVI3OEZmbTFnUTBOVWxSUHFjTC1EVHVWcnJNZHRxV0FZ?oc=5",
+      "published": "Tue, 08 Dec 2026 21:57:46 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "富国金融地产行业混合型C净值上涨2.36% - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQcVNYZk9KN0NCOVVQcHlxeFBLUnh4aFBiUkJEZ0hLZWw4Z0lIZWJVdmpOdFNmaUt1c2F2aGZOZTExNlZyOW0tN3E3LUlBeUlNbVpDWWhZMlIwQ1VlZm5NREFlUXpFNUtvZWF0ZjU1V3pOTE0wN3F6TVlwOXUwOUYwUkJuYnVKRUNQSHE1NHpsWko0UDI3TXdn?oc=5\" target=\"_blank\">富国金融地产行业混合型C净值上涨2.36%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcVNYZk9KN0NCOVVQcHlxeFBLUnh4aFBiUkJEZ0hLZWw4Z0lIZWJVdmpOdFNmaUt1c2F2aGZOZTExNlZyOW0tN3E3LUlBeUlNbVpDWWhZMlIwQ1VlZm5NREFlUXpFNUtvZWF0ZjU1V3pOTE0wN3F6TVlwOXUwOUYwUkJuYnVKRUNQSHE1NHpsWko0UDI3TXdn?oc=5",
+      "published": "Tue, 08 Dec 2026 21:42:28 GMT"
     },
     {
       "source": "东方财富",
@@ -48,10 +104,31 @@
     },
     {
       "source": "东方财富",
-      "title": "股市必读：松井股份新发布《松井股份关于证券事务代表辞任的公告》 - 财富号",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5JZ0QzdHo5Z01SUVRhTG5Gd0hEaXQyRHFadmJMSDhreUc5d1JhRldLcG1hcGFvVFJZV2Z6SHlUZTA5WllLd01BanhJX19yd1gwTV84WXBJc013aXBWd2FQYXZ0WHk1UlhKVnpJ?oc=5\" target=\"_blank\">股市必读：松井股份新发布《松井股份关于证券事务代表辞任的公告》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JZ0QzdHo5Z01SUVRhTG5Gd0hEaXQyRHFadmJMSDhreUc5d1JhRldLcG1hcGFvVFJZV2Z6SHlUZTA5WllLd01BanhJX19yd1gwTV84WXBJc013aXBWd2FQYXZ0WHk1UlhKVnpJ?oc=5",
-      "published": "Tue, 08 Dec 2026 20:35:00 GMT"
+      "title": "华泰证券张继强：机制筑牢稳市底气 长钱涵养跨年新机 - 东方财富网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CbmhFMFEzSlpDNlVmLUNzMVNWUWVJUVhJbjhOeHdhX3otZlJacjFBcnV4MWxoMDVzM3JhLTVXVmpjY3JOcGltYVVoSzlZUFRCMTBCZ0EtV3JuR05pTW1vR2Utdw?oc=5\" target=\"_blank\">华泰证券张继强：机制筑牢稳市底气 长钱涵养跨年新机</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CbmhFMFEzSlpDNlVmLUNzMVNWUWVJUVhJbjhOeHdhX3otZlJacjFBcnV4MWxoMDVzM3JhLTVXVmpjY3JOcGltYVVoSzlZUFRCMTBCZ0EtV3JuR05pTW1vR2Utdw?oc=5",
+      "published": "Tue, 08 Dec 2026 22:30:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "主动ETF上市逾两周 逆向配置营造平稳开局",
+      "summary": "首批主动ETF自11月23日上市以来，已历经逾两周市场行情的检验，基金管理人整体采取逢高减持科技板块、逆向布局可选消费与周期板块等操作思路，交出了平稳开局的成绩单，部分产品场内成交热度持续抬升。面对复杂多变的A股环境，首批主动ETF的基金经理立足均衡配置主线，持续挖掘估值性价比突出的投资标的。部分主动ETF的基金管理人认为，当前估值水平、交易拥挤度较低的泛价值板块具备配置价值；成长赛道的行情空间取决于产业逻辑的演进节奏，需要持续核验估值合理性与盈利确定性。 (中证报)",
+      "link": "https://news.10jqka.com.cn/20261209/c682675474.shtml",
+      "published": "Tue, 08 Dec 2026 22:37:25 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "主要期限国债利率“1字头” 机构债券配置需求渐显",
+      "summary": "时至年末，30年期国债收益率再次降至2%以下。至此，从1年期到30年期，主要期限国债活跃券收益率均处于“1字头”区间。随着跨年资金预期趋稳，同业活期存款利率下调，机构对债券的配置需求逐步显现。其中，货币基金和理财产品更青睐短期品种，保险资金关注长债配置机会，此前减持长债的公募基金也开始回补。 (上证报)",
+      "link": "https://news.10jqka.com.cn/20261209/c682675428.shtml",
+      "published": "Tue, 08 Dec 2026 22:28:11 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "国际油价集体收涨，布油主力合约涨0.92% 06:13:39 国际油价集体收涨，布油主力合约涨0.92% 每经AI快讯，当地时间12月8日，国际油价集体收涨，美油主力合约涨0.85...",
+      "summary": "当地时间12月8日，国际油价集体收涨，美油主力合约涨0.85%，报82.28美元/桶；布油主力合约涨0.92%，报90.72美元/桶。",
+      "link": "https://news.10jqka.com.cn/20261209/c682675379.shtml",
+      "published": "Tue, 08 Dec 2026 22:15:02 GMT"
     },
     {
       "source": "同花顺",
