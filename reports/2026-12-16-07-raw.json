@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "hour": "07",
+  "total": 11,
+  "fetched_at": "2026-12-16T07:00:56.180975+08:00",
+  "news": [
+    {
+      "source": "同花顺",
+      "title": "习近平将同美国总统特朗普举行会晤",
+      "summary": "当地时间12月15日，国家主席习近平将在迈阿密同美国总统特朗普举行会晤。 (央视新闻)",
+      "link": "https://news.10jqka.com.cn/20261216/c682918264.shtml",
+      "published": "Tue, 15 Dec 2026 22:51:10 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中证报头版文章：强化“三大抓手”，健全稳市机制将打出组合拳",
+      "summary": "中央经济工作会议强调，完善资本市场稳市机制，促进资本市场平稳健康发展。中国证监会党委日前在传达学习贯彻中央经济工作会议精神时表示，坚持稳字当头，进一步健全用好稳市机制。专家表示，稳市机制是一套多层次协同的“组合拳”，既要发挥好“国家队”作用、用好逆周期调节等工具稳定预期，也要完善风险联防预警。从证监会的相关部署看，稳市机制将更加注重对外部冲击风险的防范应对，在提供充足流动性保障以及逆周期调节等方面也将进一步发力。",
+      "link": "https://news.10jqka.com.cn/20261216/c682918252.shtml",
+      "published": "Tue, 15 Dec 2026 22:48:51 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Anthropic为Claude Code新增语音对话功能",
+      "summary": "Anthropic在网页版和桌面版Claude Code中推出语音对话功能。该语音功能目前以测试版形式向Claude Pro、Max、Ultra和Team套餐用户开放。",
+      "link": "https://news.10jqka.com.cn/20261216/c682918080.shtml",
+      "published": "Tue, 15 Dec 2026 22:28:43 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "新入围银行内测数字人民币业务 预计2027年初分批上线",
+      "summary": "银行数字人民币业务迎来新进展。12月15日，记者从长三角地区一家城商行人士处了解到，该行的数字人民币核心系统、接入央行端数字人民币系统等基础设施建设进入收尾阶段，已启动数字人民币钱包内部白名单测试。预计该行数字人民币业务将于2027年1月上线。 (上证报)",
+      "link": "https://news.10jqka.com.cn/20261216/c682918072.shtml",
+      "published": "Tue, 15 Dec 2026 22:25:47 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美联储明年1月加息25个基点的概率为80.4%",
+      "summary": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为19.6%，加息25个基点的概率为80.4%。美联储到明年3月维持利率不变的概率为7.4%，累计加息25个基点的概率为42.6%，累计加息50个基点的概率为49.9%。",
+      "link": "https://news.10jqka.com.cn/20261216/c682918063.shtml",
+      "published": "Tue, 15 Dec 2026 22:24:04 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "谷歌推出前沿决策模型Gemini Decision2",
+      "summary": "谷歌公司推出前沿决策模型Gemini Decision 2。相比Gemini Decision 1，Gemini Decision 2运行速度更快，同时保持相同定价：每百万输入Token收费0.10美元，输出Token免费。该模型在ArtificialAnlys决策指数（Decision Index）上领先，得分提高13分，模型原生支持文本、图像、音频、视频和PDF处理。",
+      "link": "https://news.10jqka.com.cn/20261216/c682918000.shtml",
+      "published": "Tue, 15 Dec 2026 22:08:05 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Anthropic认为全行业都应强制开展嵌入式评估",
+      "summary": "Anthropic认为全行业都应强制开展嵌入式评估，并敦促政策制定者在2027年通过相关法律。",
+      "link": "https://news.10jqka.com.cn/20261216/c682917630.shtml",
+      "published": "Tue, 15 Dec 2026 22:02:04 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "英国成为新一任G20轮值主席国",
+      "summary": "当地时间12月15日下午，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。英国正式接棒成为二十国集团新一任轮值主席国。(央视新闻)",
+      "link": "https://news.10jqka.com.cn/20261216/c682917478.shtml",
+      "published": "Tue, 15 Dec 2026 21:15:42 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股收盘：三大股指集体收跌 纳指、道指年内回报转负",
+      "summary": "美股高开低走，三大指数集体收跌。道指跌1.62%，标普500指数跌1.3%，纳指跌0.87%。纳指、道指年内回报率转负。英伟达跌超3%，较10月高点回落超50%，续创年内新低。甲骨文涨近10%，创11月23日以来最佳单日表现，公司上季云基建营收增近150%。Anthropic涨近5%，续创新高。存储股走弱，SK海力士跌超5%，闪迪跌超4%，希捷科技跌超2%，西部数据小幅下跌；美光科技涨0.49%。",
+      "link": "https://news.10jqka.com.cn/20261216/c682917471.shtml",
+      "published": "Tue, 15 Dec 2026 21:13:43 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "牛市点线面_最新牛市点线面 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE0zV29RZWVQckVFT2FxcmQwUDJVMHhQTWJIQUphY1lPcEN0VEFORzF5QkxNRXpvMHkzSjI3eDJ0SG9zU2RzMWJiQlNmNXFuR3dMZ2pFdkZsLVlJU3U3bkhlUkp3emhUOG5acnc?oc=5\" target=\"_blank\">牛市点线面_最新牛市点线面</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zV29RZWVQckVFT2FxcmQwUDJVMHhQTWJIQUphY1lPcEN0VEFORzF5QkxNRXpvMHkzSjI3eDJ0SG9zU2RzMWJiQlNmNXFuR3dMZ2pFdkZsLVlJU3U3bkhlUkp3emhUOG5acnc?oc=5",
+      "published": "Tue, 15 Dec 2026 22:43:53 GMT"
+    },
+    {
+      "source": "沪深交易所公告",
+      "title": "微创系集体停牌超百日 利益输送争议击穿“分拆上市”神话-证券之星 - 证券之星",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zc2RqREtDUlVNTWJSQ1l4dmN6bVFFRUdkT3hZSTdTU1ZpVlFZY2NvYm15YlpsSnREVDVyYUlWZG0zWjJZUjVfcXJSbkpJRmY2cE40YnNHLXM2eUhCQmc?oc=5\" target=\"_blank\">微创系集体停牌超百日 利益输送争议击穿“分拆上市”神话-证券之星</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zc2RqREtDUlVNTWJSQ1l4dmN6bVFFRUdkT3hZSTdTU1ZpVlFZY2NvYm15YlpsSnREVDVyYUlWZG0zWjJZUjVfcXJSbkpJRmY2cE40YnNHLXM2eUhCQmc?oc=5",
+      "published": "Tue, 15 Dec 2026 21:25:19 GMT"
+    }
+  ]
+}
