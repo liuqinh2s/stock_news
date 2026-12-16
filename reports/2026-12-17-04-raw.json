@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "hour": "04",
-  "total": 5,
-  "fetched_at": "2026-12-17T04:01:01.646822+08:00",
+  "total": 11,
+  "fetched_at": "2026-12-17T04:05:11.325099+08:00",
   "news": [
     {
       "source": "东方财富",
@@ -38,6 +38,48 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE80bG8ydlFqdE9iTVVVSWtCSVpsZEJobm0xc19zcmJ4TXBoWnJUTGthTzByejExM1NpQ3R1dHB4ZGE4VlB1eGsxekp4OFhScDNmS3QyZ21saE1VdXI1bjJiUU5FcUNnNnZpT2pn?oc=5\" target=\"_blank\">股市必读：经纬恒润新发布《第三届董事会第五次会议决议公告》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80bG8ydlFqdE9iTVVVSWtCSVpsZEJobm0xc19zcmJ4TXBoWnJUTGthTzByejExM1NpQ3R1dHB4ZGE4VlB1eGsxekp4OFhScDNmS3QyZ21saE1VdXI1bjJiUU5FcUNnNnZpT2pn?oc=5",
       "published": "Wed, 16 Dec 2026 18:31:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "贝森特：美国股市大跌是民主党政策和对美联储的担忧两个因素共同作用的结果",
+      "summary": "美国财长贝森特暗示美国股市下跌也与对美联储的担忧有关。美国股市大跌是两个因素共同作用的结果，市场正在对民主党的政策议程投反对票；希望美联储不要过度收紧政策，美联储可能过于关注过去的数据，应该思考当前驱动美国经济的是什么，不应该总是使用简单粗暴的手段。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964495.shtml",
+      "published": "Wed, 16 Dec 2026 19:56:07 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美国财长贝森特：美国2026年经济增长率将达到3%",
+      "summary": "美国财长贝森特表示，美国2026年经济增长率将达到3%。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964479.shtml",
+      "published": "Wed, 16 Dec 2026 19:32:19 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "全球DRAM产量增速2028年升至23%",
+      "summary": "据奥姆迪亚（Omdia）公布的预测数据，全球DRAM产量增速将从2027年的22%提高至2028年的23%，并在2029年进一步升至27%。奥姆迪亚称，供给增长加快叠加需求增速放缓，可能推动存储芯片市场由供应短缺转向供过于求。（央视财经）",
+      "link": "https://news.10jqka.com.cn/20261217/c682964477.shtml",
+      "published": "Wed, 16 Dec 2026 19:23:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股走高 半导体板块领涨",
+      "summary": "美股走高，道琼斯指数涨0.49%，标普500指数涨1.06%，纳斯达克综合指数涨1.34%。半导体板块领涨，英伟达涨2.04%，博通涨3.06%，台积电涨4.22%，美光科技涨7.24%，超威半导体涨9.14%，英特尔涨3.04%。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964378.shtml",
+      "published": "Wed, 16 Dec 2026 18:51:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "期货夜盘收盘 原油上涨贵金属收跌",
+      "summary": "上期所原油期货夜盘收涨4.56%，报559.10元人民币/桶。沪金夜盘收跌1.73%，沪银收跌2.17%。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964355.shtml",
+      "published": "Wed, 16 Dec 2026 18:35:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "头显需求枯竭 苹果缩减Vision Pro销售规模",
+      "summary": "苹果公司正在缩减其Vision Pro头显的销售规模，目前消费者已无法通过公司在线商店下单并在美国99%的零售门店提取该设备。苹果已大幅放缓新一代Vision Pro硬件的开发，取消了针对该设备的部分软件项目，并将工程师重新分配至包括智能眼镜和Siri AI助手在内的高优先级产品上。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964313.shtml",
+      "published": "Wed, 16 Dec 2026 18:05:44 GMT"
     }
   ]
 }
