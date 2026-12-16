@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-17",
+  "hour": "01",
+  "total": 20,
+  "fetched_at": "2026-12-17T01:00:56.847104+08:00",
+  "news": [
+    {
+      "source": "东方财富",
+      "title": "协鑫集成及股东因涉嫌违反证券法律法规等违规行为被证监会立案调查 - 财富号",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE51T2t6ZG1IUGNHOHNRTE52NmE5VXFuX0NmZXNxcVh0aFh2QlJObEJBZ2Y2OTc1QXEwQmt5bGVjSE0ybHNBTnQzWnNlWnFzMkMxYnRTczR5aUUyLWh4UVB1amdKZmh0Q3U5ZjJN?oc=5\" target=\"_blank\">协鑫集成及股东因涉嫌违反证券法律法规等违规行为被证监会立案调查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51T2t6ZG1IUGNHOHNRTE52NmE5VXFuX0NmZXNxcVh0aFh2QlJObEJBZ2Y2OTc1QXEwQmt5bGVjSE0ybHNBTnQzWnNlWnFzMkMxYnRTczR5aUUyLWh4UVB1amdKZmh0Q3U5ZjJN?oc=5",
+      "published": "Wed, 16 Dec 2026 16:02:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "OpenAI高管讨论春季IPO计划",
+      "summary": "据知情人士透露，部分 OpenAI 高管已探讨最早在 2 月底公开 IPO 申报文件，有望于明年春季完成上市。部分消息人士表示，相关计划仍存在变数，OpenAI 正在评估不同的上市方案与时间窗口。IPO 计划会受宏观事件、尤其是股市行情影响，可能快速发生变动。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964141.shtml",
+      "published": "Wed, 16 Dec 2026 16:52:55 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Anthropic携手Arm开发软件标准 助力AI智能体远程操控实体设备",
+      "summary": "Anthropic PBC正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作，推动AI技术能够控制不同行业的实体设备。两家公司周三宣布，双方一直在共同开发Anthropic今年早些时候推出的MHS标准，旨在帮助AI智能体远程操作制造设备、实验室仪器等机械设备。通过Arm的参与，双方希望让AI智能体能够操作多种设备，例如控制工厂车间的多个摄像头，并在更小型的设备上运行。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964120.shtml",
+      "published": "Wed, 16 Dec 2026 16:40:54 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "欧洲股市收盘普跌",
+      "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%，英国富时100指数跌1%，法国CAC40指数跌1.37%，欧洲斯托克50指数跌0.89%。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964104.shtml",
+      "published": "Wed, 16 Dec 2026 16:35:34 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "高盛、阿波罗等磋商为 Anthropic 安排 170 亿美元芯片债务融资",
+      "summary": "Anthropic 正与放贷机构洽谈融资约 170 亿美元，用于向英伟达采购芯片，这笔交易是黄仁勋今年早些时候宣布的 5000 亿美元合作框架下首单相关融资。高盛、阿波罗全球管理、黑石正在洽谈安排该笔芯片融资，目前融资尚处于早期阶段，谈判仍在进行，规模与结构等细节仍可能变动。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964045.shtml",
+      "published": "Wed, 16 Dec 2026 16:22:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半",
+      "summary": "OpenAI称，11月的约两周时间里，互联网前1000大网站对其AI智能体的屏蔽率降低了一半以上，这是推动AI智能体走向普及的重要一步。",
+      "link": "https://news.10jqka.com.cn/20261217/c682964008.shtml",
+      "published": "Wed, 16 Dec 2026 16:10:04 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "英伟达股价转跌，此前盘中一度上涨3.9%。",
+      "summary": "英伟达股价转跌，此前盘中一度上涨3.9%。",
+      "link": "https://news.10jqka.com.cn/20261217/c682963975.shtml",
+      "published": "Wed, 16 Dec 2026 16:06:14 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "谷歌推出Gemini Titanium网络安全模型",
+      "summary": "谷歌：推出Gemini Titanium，这是一款面向网络防御、性能处于前沿水平的网络安全模型。通过新的Fairwind Beacon层级，经批准的合作伙伴可获得该模型。",
+      "link": "https://news.10jqka.com.cn/20261217/c682963948.shtml",
+      "published": "Wed, 16 Dec 2026 16:03:20 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Arm正与合作伙伴共同推进模型硬件标准更多应用",
+      "summary": "Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+      "link": "https://news.10jqka.com.cn/20261217/c682963929.shtml",
+      "published": "Wed, 16 Dec 2026 16:00:53 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Arm与Anthropic合作 将AI智能体连接至物理世界",
+      "summary": "Arm Holdings：Arm与Anthropic携手合作，将AI智能体连接至物理世界。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963891.shtml",
+      "published": "Wed, 16 Dec 2026 15:52:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "谷歌将支付10亿美元了结FTC指控 股价跌超1%",
+      "summary": "一名美国联邦贸易委员会（FTC）官员表示，谷歌据悉将支付10亿美元，以了结FTC针对其人工智能（AI）及儿童数据相关问题提出的指控。美股谷歌盘中跌1.01%，现报259.91美元，",
+      "link": "https://news.10jqka.com.cn/20261216/c682963870.shtml",
+      "published": "Wed, 16 Dec 2026 15:41:57 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "亚马逊针对美国国家劳动关系委员会（NLRB）强制参会规则发起的司法挑战败诉",
+      "summary": "亚马逊针对美国国家劳动关系委员会（NLRB）强制参会规则发起的司法挑战败诉。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963868.shtml",
+      "published": "Wed, 16 Dec 2026 15:40:11 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "加州正在审核特斯拉无人驾驶汽车申请",
+      "summary": "特斯拉已向加利福尼亚州机动车管理局（DMV）申请无人驾驶汽车测试许可。加州机动车管理局表示，目前正在审核该申请。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963854.shtml",
+      "published": "Wed, 16 Dec 2026 15:37:14 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美国上周EIA原油库存意外减少",
+      "summary": "美国上周EIA原油库存减少207.4万桶，预期增加45.3万桶，前值增加236.1万桶。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963853.shtml",
+      "published": "Wed, 16 Dec 2026 15:36:23 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "三星电子将其在美国得州的投资额提高至1330亿美元",
+      "summary": "三星电子据悉将其在美国得克萨斯州的投资额提高至1330亿美元。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963802.shtml",
+      "published": "Wed, 16 Dec 2026 15:20:55 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "韩国、印度要求墨西哥豁免部分关税措施",
+      "summary": "韩国和印度已要求墨西哥对部分关税措施给予豁免。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963789.shtml",
+      "published": "Wed, 16 Dec 2026 15:17:08 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "OpenAI寻求扩大银行信贷额度 部分银行对增加AI行业风险敞口持谨慎态度",
+      "summary": "OpenAI近几周已接洽多家银行，希望扩大其信贷额度，但遭到部分银行抵制。一些银行对增加对人工智能企业的风险敞口持谨慎态度，原因是相关企业实现盈利仍需较长时间。",
+      "link": "https://news.10jqka.com.cn/20261216/c682963722.shtml",
+      "published": "Wed, 16 Dec 2026 15:06:33 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "超长“猪周期”为何迟迟不见底？官方解释来了",
+      "summary": "<figure><img alt=\"超长“猪周期”为何迟迟不见底？官方解释来了\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/54db694b87b36e91d95563250b42af25.jpg\" /></figure><p>需要遏制地方和头部猪企的扩产冲动。</p><p>已历经56个月的“猪周期”似乎还没有确定到底的迹象。农业部门5年前开始的生猪产能调控为何还未推动本轮“猪周期”结束？</p>\n\n<p>12月16日，在2026生猪产业发展大会上，农业农村部畜牧兽医局畜牧处处长关龙表示，生猪产能综合调控遇到了前所未有的挑战，主要是生猪产业进入“三期叠加”的新阶段，前期产能去化与后期价格回升之间对应的量价关系出现了迟滞和松动。另外，一些地方和头部猪企在GDP考核压力下和资本加持下产生扩产冲动。</p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/28a14798657489743",
+      "link": "https://www.yicai.com/news/103493981.html",
+      "published": "Wed, 16 Dec 2026 15:17:55 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "诱导借贷营销乱象仍在，抖音、快手等8款应用遭互金协会点名",
+      "summary": "<figure><img alt=\"诱导借贷营销乱象仍在，抖音、快手等8款应用遭互金协会点名\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/e9eb472b61a569f19b9527fed5e4971c.jpg\" /></figure><p>被点名的8款应用包括快手、哔哩哔哩、抖音商城、红果短剧、美团、大众点评、拼多多、苏宁易购，多数平台存在支付工具与信贷产品未完全区隔展示的问题。</p><p>12月16日晚间，中国互联网金融协会披露《金融产品网络营销订单和收银页面专项整改情况通报（第一期）》（下称“通报”）。重点围绕“支付工具与信贷产品区隔展示、明示产品性质及服务主体”开展核验，本次统计的平台整改情况截止时间为12月15日。</p>\n\n<p>通报显示，快手、哔哩哔哩、抖音商城、红果短剧、美团、大众点评、拼多多、苏宁易购8款应用因整改不到位被点名。协会要求相关平台须在通报发布之日起15个工作日内完成整改并报送整改报告。</p>\n\n<p>此次，协会公开通报整改结果，一方面对整改不到位平台点名警示，另一方面进一步细化了“须整改”",
+      "link": "https://www.yicai.com/news/103493980.html",
+      "published": "Wed, 16 Dec 2026 15:17:42 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "中兴通讯，大动作！重金加码算力，长鑫系拟入股 - 证券时报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ya0VOWWJUY2dRRmM4NmNYdlZNRzhDbjg2RU9aZU1FYzJ6SFhlLUhKbWVWY29ySlNkd2diNTVrRDluYVRKVzJidUpKcHZYOVpfVkFESDhOWlhhNE00?oc=5\" target=\"_blank\">中兴通讯，大动作！重金加码算力，长鑫系拟入股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ya0VOWWJUY2dRRmM4NmNYdlZNRzhDbjg2RU9aZU1FYzJ6SFhlLUhKbWVWY29ySlNkd2diNTVrRDluYVRKVzJidUpKcHZYOVpfVkFESDhOWlhhNE00?oc=5",
+      "published": "Wed, 16 Dec 2026 15:05:00 GMT"
+    }
+  ]
+}
