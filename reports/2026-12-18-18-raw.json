@@ -1,16 +1,9 @@
 {
   "date": "2026-12-18",
   "hour": "18",
-  "total": 27,
-  "fetched_at": "2026-12-18T18:01:05.221130+08:00",
+  "total": 49,
+  "fetched_at": "2026-12-18T18:09:57.459065+08:00",
   "news": [
-    {
-      "source": "新浪财经",
-      "title": "A股高开我就怕，静待变盘！熊市行情，有哪些投资机会？哪些标的介入 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE02RHZ2T3RMM0FBbTBTX2pON1BWMzBwNnBacGwzZ3FOYm96YUFORUxnQmJuYXNJMHVxNXA0TnN6X2haeDVKUVE0c0diUGo0SG5oczgyMGozMGFTbzRRUVo0TDhmNTN6NEx2R0tRT0M1MksyWWZlQW5uczBsNjJISGc?oc=5\" target=\"_blank\">A股高开我就怕，静待变盘！熊市行情，有哪些投资机会？哪些标的介入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02RHZ2T3RMM0FBbTBTX2pON1BWMzBwNnBacGwzZ3FOYm96YUFORUxnQmJuYXNJMHVxNXA0TnN6X2haeDVKUVE0c0diUGo0SG5oczgyMGozMGFTbzRRUVo0TDhmNTN6NEx2R0tRT0M1MksyWWZlQW5uczBsNjJISGc?oc=5",
-      "published": "Fri, 18 Dec 2026 08:01:37 GMT"
-    },
     {
       "source": "新浪财经",
       "title": "招商基金钟文岳：两大逻辑支撑A股中长期向好 - 新浪财经",
@@ -55,6 +48,13 @@
     },
     {
       "source": "东方财富",
+      "title": "【调研快报】红棉股份接待财通证券调研 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSHI2eG5GYzRPV2o0R29wdTNiU215bFRuYlQ2cTk0STdvMzV2RWl4ZkxFN1dvd19ubWRRSEU2OWNRZnNuWmxMRElYV3QySkpYT2NjZnA4VDVLLXBuZV9hWGktNA?oc=5\" target=\"_blank\">【调研快报】红棉股份接待财通证券调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSHI2eG5GYzRPV2o0R29wdTNiU215bFRuYlQ2cTk0STdvMzV2RWl4ZkxFN1dvd19ubWRRSEU2OWNRZnNuWmxMRElYV3QySkpYT2NjZnA4VDVLLXBuZV9hWGktNA?oc=5",
+      "published": "Fri, 18 Dec 2026 09:11:04 GMT"
+    },
+    {
+      "source": "东方财富",
       "title": "【调研快报】杭州银行接待中信建投证券等12家机构调研 - 东方财富",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5veFBXOXk0cnFvMXdVTjZCQ3p6T1h4cDhaenJjZE1ZMHpQM3JUcGJUX3ZHNlNpdjJCcVZ5ZG5PN0NTM2tzSUY4WE9tU2JLeE9lVXRGREd6cDMydkQwNEVXY3l5bklDOFVNRTdtRA?oc=5\" target=\"_blank\">【调研快报】杭州银行接待中信建投证券等12家机构调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5veFBXOXk0cnFvMXdVTjZCQ3p6T1h4cDhaenJjZE1ZMHpQM3JUcGJUX3ZHNlNpdjJCcVZ5ZG5PN0NTM2tzSUY4WE9tU2JLeE9lVXRGREd6cDMydkQwNEVXY3l5bklDOFVNRTdtRA?oc=5",
@@ -69,80 +69,150 @@
     },
     {
       "source": "东方财富",
-      "title": "【调研快报】君正股份接待中信证券等3家机构调研 - 东方财富",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9MYjJuR29NSDl5Qmh1OHZxUlBiR0dGVXFGYVNQdm1yaWVMbkp1U09ieFNjdWlnVjUyWlV2OGd0Sl85TXBwSXVZcWpZM3dKNzdzWGNVamlmQjhxTjQ2bkJvYV9MZUpnbzZwSDltZA?oc=5\" target=\"_blank\">【调研快报】君正股份接待中信证券等3家机构调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MYjJuR29NSDl5Qmh1OHZxUlBiR0dGVXFGYVNQdm1yaWVMbkp1U09ieFNjdWlnVjUyWlV2OGd0Sl85TXBwSXVZcWpZM3dKNzdzWGNVamlmQjhxTjQ2bkJvYV9MZUpnbzZwSDltZA?oc=5",
-      "published": "Fri, 18 Dec 2026 08:08:44 GMT"
-    },
-    {
-      "source": "东方财富",
       "title": "新华财经晚报：前11个月证券交易印花税2675亿元 同比增长44.2% - 东方财富",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qc0FIOVBSTmJkSU1BTW1DUkR6N2ltc3FhXy1tWDVVVGZVXzY5MUpreVd3QnQwekoybUpUYy1DR1hydm9sekZUTHpFYTZPME8teGt3Q0ZNbVZ3Zjl6b1J0Zlp0bU9rQkszOTl0RQ?oc=5\" target=\"_blank\">新华财经晚报：前11个月证券交易印花税2675亿元 同比增长44.2%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qc0FIOVBSTmJkSU1BTW1DUkR6N2ltc3FhXy1tWDVVVGZVXzY5MUpreVd3QnQwekoybUpUYy1DR1hydm9sekZUTHpFYTZPME8teGt3Q0ZNbVZ3Zjl6b1J0Zlp0bU9rQkszOTl0RQ?oc=5",
       "published": "Fri, 18 Dec 2026 09:53:50 GMT"
     },
     {
-      "source": "东方财富",
-      "title": "【调研快报】华立股份接待中信证券调研 - 东方财富",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1xS3daY1VLVUhld2V3dG82X0haUjVZU1VodWUyWFVNb29tM2lzYTM4T19jWlI2aUtiU0s5aGx2a3VXZlVTSFdGTEhSTHY2c0YyQ0tYQnJqWWQwM3pSZTZlVzNfdHI2clprejRQNA?oc=5\" target=\"_blank\">【调研快报】华立股份接待中信证券调研</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xS3daY1VLVUhld2V3dG82X0haUjVZU1VodWUyWFVNb29tM2lzYTM4T19jWlI2aUtiU0s5aGx2a3VXZlVTSFdGTEhSTHY2c0YyQ0tYQnJqWWQwM3pSZTZlVzNfdHI2clprejRQNA?oc=5",
-      "published": "Fri, 18 Dec 2026 08:58:48 GMT"
+      "source": "同花顺",
+      "title": "ST国晟：子公司涉诉涉案金额3463.29万元",
+      "summary": "ST国晟公告，公司二级控股子公司安徽国晟新能源科技有限公司近日收到淮北市烈山区人民法院送达的《传票》，案件处于一审未开庭阶段，公司为被告。原告淮北盛大建设投资有限公司请求判决被告1支付代建费用2863.93万元及利息591.99万元，并请求被告2至被告6承担连带清偿责任，涉案金额合计3463.29万元。鉴于案件尚未开庭审理，暂无法判断对公司本期或期后利润的影响。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050432.shtml",
+      "published": "Fri, 18 Dec 2026 10:09:38 GMT"
     },
     {
       "source": "同花顺",
-      "title": "兴业证券员工被监管谈话 收其他公司证券经纪人佣金提成 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWXJzbm1mcGxlZ0hGWWtIRWMwOHBDbWRDVkFCU3Q0MThWbUJtc1kzWFhseWphYVBGUXFWMXA1TmdvM1N5LWdTZ2tzRk9LOW5uelNZeWZKSjVJTXVQN2lORGtB?oc=5\" target=\"_blank\">兴业证券员工被监管谈话 收其他公司证券经纪人佣金提成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWXJzbm1mcGxlZ0hGWWtIRWMwOHBDbWRDVkFCU3Q0MThWbUJtc1kzWFhseWphYVBGUXFWMXA1TmdvM1N5LWdTZ2tzRk9LOW5uelNZeWZKSjVJTXVQN2lORGtB?oc=5",
-      "published": "Fri, 18 Dec 2026 08:35:05 GMT"
+      "title": "ST国晟：股票交易严重异常波动，光伏业务主要子公司因无订单停产仍未恢复生产",
+      "summary": "ST国晟公告，公司股票于2026年12月9日至2026年12月18日连续8个交易日内收盘价格跌幅偏离值累计超过50%，属于股票交易严重异常波动情形。公司光伏业务板块受行业供需情况、订单亏损、国内装机阶段性回落、海外贸易环境趋紧等多重压力影响，光伏业务订单急剧下降，营业收入大幅缩减；主要子公司安徽国晟新能源、江苏国晟新能源、安徽宇辰新能源因无订单已于2026年9月8日停产，截至公告披露日仍未正式恢复生产。2026年12月9日，公司股票被上交所实施其他风险警示，证券简称由“国晟科技”变更为“ST国晟”。公司市净率为10.11，高于所属电气机械和器材制造业最新市净率2.3。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050425.shtml",
+      "published": "Fri, 18 Dec 2026 10:09:27 GMT"
     },
     {
       "source": "同花顺",
-      "title": "张雪峰出任国开证券董事长 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hYkZaZkpaaDFLRjVIQkdyTk1TTUZ6SDVSaWFLMTdHV3RDa0lZb04wRjh3dmdkdlREMC15TmN0NkJDUjEyZkFZcmk2VmFGVE5YS3pBSk9NdWx6ZjdVekxBVGtR?oc=5\" target=\"_blank\">张雪峰出任国开证券董事长</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hYkZaZkpaaDFLRjVIQkdyTk1TTUZ6SDVSaWFLMTdHV3RDa0lZb04wRjh3dmdkdlREMC15TmN0NkJDUjEyZkFZcmk2VmFGVE5YS3pBSk9NdWx6ZjdVekxBVGtR?oc=5",
-      "published": "Fri, 18 Dec 2026 08:35:12 GMT"
+      "title": "中国西电：董事会审议通过增持西高院股份议案，增持金额不低于4000万元不高于8000万元",
+      "summary": "中国西电公告，公司第五届董事会第十七次会议审议通过了关于增持西高院股份的议案，同意公司增持西高院（证券代码：688334）股份，增持总金额不低于4000万元人民币，且不高于8000万元人民币。本次增持资金使用公司自有资金及金融机构股票增持专项贷款，并在年度融资计划外追加本次增持实际发生的融资额度。表决结果为同意5票、反对0票、弃权0票。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050400.shtml",
+      "published": "Fri, 18 Dec 2026 10:08:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "申万宏源证券“AI+财富管理”APP，亮相大湾区交易所科技大会 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vNU5mMWVuWk9RLUJ4d1FjcHdiZGtGRkY3Y2w5UGR5YW1OTjNWZkgwVHVVN3BTdTlWdUFnRW1RSlJ1LVI4ejhNS1NGRGxTam5HZy1TcFJmdUMzSjBLQzlLRlNR?oc=5\" target=\"_blank\">申万宏源证券“AI+财富管理”APP，亮相大湾区交易所科技大会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vNU5mMWVuWk9RLUJ4d1FjcHdiZGtGRkY3Y2w5UGR5YW1OTjNWZkgwVHVVN3BTdTlWdUFnRW1RSlJ1LVI4ejhNS1NGRGxTam5HZy1TcFJmdUMzSjBLQzlLRlNR?oc=5",
-      "published": "Fri, 18 Dec 2026 09:49:26 GMT"
+      "title": "苏豪时尚：计提股民诉讼预计负债732.38万元",
+      "summary": "苏豪时尚公告，公司结合诉讼案件最新进展及法院送达的有关文件，根据《企业会计准则第13号-或有事项》预计负债的判断条件，对股民诉讼赔偿计提预计负债732.38万元，将减少公司当期合并报表利润总额732.38万元。截至公告日，公司2026年度因股民诉讼计提预计负债约863.56万元。公司第十一届董事会第二十五次会议审议通过了《关于计提预计负债的议案》，同意4票，反对0票，弃权0票。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050396.shtml",
+      "published": "Fri, 18 Dec 2026 10:08:48 GMT"
     },
     {
       "source": "同花顺",
-      "title": "君亭酒店：控股股东吴启元筹划公司控制权变更，股票自2026年12月21日起停牌 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ydkNmZUZUSEFJbHFuazhCX1ZkVVlNUG51ZnhGNFlCSnZXaXBPM2NqSTAzUEtXQjN2M3NvYU5XWDNPdVhhR2tmVUphYkpCbEdFR1NFWGJ5YW0zOWs2aGc?oc=5\" target=\"_blank\">君亭酒店：控股股东吴启元筹划公司控制权变更，股票自2026年12月21日起停牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ydkNmZUZUSEFJbHFuazhCX1ZkVVlNUG51ZnhGNFlCSnZXaXBPM2NqSTAzUEtXQjN2M3NvYU5XWDNPdVhhR2tmVUphYkpCbEdFR1NFWGJ5YW0zOWs2aGc?oc=5",
-      "published": "Fri, 18 Dec 2026 09:13:41 GMT"
+      "title": "上交所本周对全球芯片LOF等溢价较高的基金进行重点监控",
+      "summary": "上交所本周对80起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对全球芯片LOF等溢价较高的基金进行重点监控，对34起上市公司重大事项等进行专项核查。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050386.shtml",
+      "published": "Fri, 18 Dec 2026 10:08:42 GMT"
     },
     {
       "source": "同花顺",
-      "title": "招商证券：汽车消费税征收由生产环节后移至零售环节 对企业盈利影响幅度有限 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWDhkNWhxbVNrX0JCbTBNSUxpMUJ6bU1QQWE0YTQtVkFHSnBwa05qMTVGb0p1YjRnS05IU1h4NGJHMGlfUjB2ZnZUYXB3ZWdkUzhFOG42a09Kb1hPdkY5UWJ3?oc=5\" target=\"_blank\">招商证券：汽车消费税征收由生产环节后移至零售环节 对企业盈利影响幅度有限</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWDhkNWhxbVNrX0JCbTBNSUxpMUJ6bU1QQWE0YTQtVkFHSnBwa05qMTVGb0p1YjRnS05IU1h4NGJHMGlfUjB2ZnZUYXB3ZWdkUzhFOG42a09Kb1hPdkY5UWJ3?oc=5",
-      "published": "Fri, 18 Dec 2026 08:40:13 GMT"
+      "title": "国家网信办发布第二十六批境内区块链信息服务备案编号",
+      "summary": "国家互联网信息办公室公告，根据《区块链信息服务管理规定》，现发布第二十六批共34个境内区块链信息服务名称及备案编号。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050269.shtml",
+      "published": "Fri, 18 Dec 2026 10:07:32 GMT"
     },
     {
       "source": "同花顺",
-      "title": "财政部：1-11月证券交易印花税2675亿元，同比增长44.2% - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5T2Q5MDFqbmFnYlBiU3d1M0RjeTFtY2hOZUE4eFZVSWxNRFNkY3VwWVNRNGhNRm5mOGN1OS1adHMzUkI1QkVUYlhvWHpVaHFIbFRud0NPUHl5NVJaV3c?oc=5\" target=\"_blank\">财政部：1-11月证券交易印花税2675亿元，同比增长44.2%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5T2Q5MDFqbmFnYlBiU3d1M0RjeTFtY2hOZUE4eFZVSWxNRFNkY3VwWVNRNGhNRm5mOGN1OS1adHMzUkI1QkVUYlhvWHpVaHFIbFRud0NPUHl5NVJaV3c?oc=5",
-      "published": "Fri, 18 Dec 2026 08:03:27 GMT"
+      "title": "国投电力：董事会审议通过并购曹县468.75MW风电项目等议案",
+      "summary": "国投电力公告，公司第十三届董事会第二十一次会议审议通过多项议案，包括《关于2027年年度日常关联交易预计的议案》《关于投资建设凉山盐源扎拉山二期光伏发电项目的议案》《关于并购山东省菏泽市曹县468.75MW风电项目的议案》等，上述议案均获9票赞成。其中日常关联交易预计议案尚需提请股东会审议，董事会同意于2027年1月4日召开2027年第一次临时股东会审议该议案。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050241.shtml",
+      "published": "Fri, 18 Dec 2026 10:07:07 GMT"
     },
     {
       "source": "同花顺",
-      "title": "吕志宏获选为香港证券及投资学会董事局主席 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xYWNaWVpWX3NLTU1ha21ucnpoOWcwQzZ4azk2eUhobExpWmtsa01pbnlUbk1aV0xSd1o3RXF4ekw5T0IzNzM1Q1UzZk9kQlpwNHhfRXltdjV2bVlIbjQxdTB3?oc=5\" target=\"_blank\">吕志宏获选为香港证券及投资学会董事局主席</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xYWNaWVpWX3NLTU1ha21ucnpoOWcwQzZ4azk2eUhobExpWmtsa01pbnlUbk1aV0xSd1o3RXF4ekw5T0IzNzM1Q1UzZk9kQlpwNHhfRXltdjV2bVlIbjQxdTB3?oc=5",
-      "published": "Fri, 18 Dec 2026 09:00:15 GMT"
+      "title": "重庆钢铁：董事长提议以7500万元-1.5亿元回购公司股份",
+      "summary": "重庆钢铁公告，公司于2026年12月18日收到董事长王虎祥先生提交的《关于提议重庆钢铁股份有限公司回购公司A股股份的函》。基于对公司发展的信心和内在价值的认同，为促进公司股价合理反映内在价值，维护全体股东利益、提振市场信心，提议公司使用自有资金或自筹资金，通过上海证券交易所交易系统以集中竞价交易方式回购公司部分A股股份。回购股份的价格上限不超过公司董事会审议通过回购股份方案决议前30个交易日公司股票交易均价的150%，回购资金总额为人民币7500万元（含）—1.5亿元（含），回购期限为自董事会审议通过回购股份方案之日起3个月内。回购股份拟用于维护公司价值及股东权益。本次回购事项尚需公司股东会审议通过一般性授权，且具体回购方案尚需经董事会审议通过。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050214.shtml",
+      "published": "Fri, 18 Dec 2026 10:06:09 GMT"
     },
     {
       "source": "同花顺",
-      "title": "上海亚虹：飞科投资要约收购期满，公司股票12月21日停牌一天 - 同花顺",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeW1GWmRBUTdSMEZtTzR2YlNwNDRaNm9fTWdTajI3ckdLb2hzcGdLbFg4bnlJRzFMd2pIQU8zOGtfZlg3VkhHVllkZFpFaVBsQmQwa29MTVd6Q3ZZN0E?oc=5\" target=\"_blank\">上海亚虹：飞科投资要约收购期满，公司股票12月21日停牌一天</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjeW1GWmRBUTdSMEZtTzR2YlNwNDRaNm9fTWdTajI3ckdLb2hzcGdLbFg4bnlJRzFMd2pIQU8zOGtfZlg3VkhHVllkZFpFaVBsQmQwa29MTVd6Q3ZZN0E?oc=5",
-      "published": "Fri, 18 Dec 2026 08:18:17 GMT"
+      "title": "三羊马：近期公司经营情况正常",
+      "summary": "三羊马公告，公司股票交易价格连续2个交易日（2026年12月17日、2026年12月18日）内日收盘价格涨幅偏离值累计超过20％，属于股票交易异常波动情形。经核查，公司前期披露的信息不存在需要更正、补充之处；未发现近期公共传媒报道可能或已经对公司股票交易价格产生较大影响的未公开重大信息；近期公司经营情况正常，内外部经营环境未发生重大变化；公司、控股股东和实际控制人不存在应披露而未披露的重大事项；股票异常波动期间，控股股东、实际控制人未买卖公司股票。截至2026年12月17日，公司滚动市盈率329.47，市净率3.42，显著高于同行业可比上市公司平均水平。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050211.shtml",
+      "published": "Fri, 18 Dec 2026 10:06:02 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "巨化股份：董事会通过控股子公司与分公司整合暨关联交易议案",
+      "summary": "巨化股份公告，公司董事会十届五次会议审议通过《关于控股子公司与分公司整合暨关联交易的议案》，以硫酸厂经评估资产价值1.48亿元作价对控股子公司晋巨公司增资，新增注册资本6750万元，溢价部分计入资本公积；晋巨公司另一股东巨化集团放弃本次增资。增资完成后，巨化集团以2343.49万元向公司现金支付对价，使双方对晋巨公司的持股比例与权益比例保持一致。关联董事周黎旸、韩金铭、任向欣、唐顺良、郑积林回避表决。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050141.shtml",
+      "published": "Fri, 18 Dec 2026 10:04:01 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "ST百利：接受关联方无偿赠与派勒纳米12.2185%股份",
+      "summary": "ST百利公告，公司近期分别与长沙机床投资中心（有限合伙）、广州派勒能源投资中心（有限合伙）、杨立义签署《赠与协议》，接受上述赠与方无偿赠与广东派勒智能纳米科技股份有限公司股份合计578.11万股，占派勒纳米总股本的12.2185%，赠与对价均为0元，不附带任何条件和义务，且不可撤销。其中，长沙机床赠与433.33万股，占9.1585%；广州派勒能源赠与72.54万股，占1.5332%；杨立义赠与72.24万股，占1.5268%。长沙机床、广州派勒能源系公司关联方，本次赠与构成关联交易，已获公司第五届董事会第三十七次会议审议通过。本次赠与完成后，公司将直接合计持有派勒纳米22.2185%股份，派勒纳米不会纳入公司合并报表范围。本次赠与预计将增加公司净资产，但评估工作尚未完成，最终数据以评估报告为准。",
+      "link": "https://news.10jqka.com.cn/20261218/c683050103.shtml",
+      "published": "Fri, 18 Dec 2026 10:02:42 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+      "summary": "中央军委主席习近平日前签署命令，发布《中外联合军事训练条例》，自2027年1月1日起施行。《条例》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，深入贯彻习近平外交思想，深入贯彻新时代军事战略方针，着眼深化国际军事合作、提高军事训练实战化水平，对中外联合军事训练进行系统规范，是我军开展中外联合军事训练工作的重要依据。《条例》共9章82条，适应紧贴实战、体系练兵的需要，重点围绕中外联合军事训练工作的筹划准备、组织实施、总结评估、成果转化等环节，进一步厘清职责权限，规范程序方法，加强全流程管理，优化运行支撑机制，构建系列制度性安排，为提升中外联合军事训练质效、推动国际军事合作工作高质量发展提供有力保障。(新华社)",
+      "link": "https://news.10jqka.com.cn/20261218/c683050050.shtml",
+      "published": "Fri, 18 Dec 2026 10:01:23 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "*ST晶华：公司目前生产经营未发生重大变化",
+      "summary": "*ST晶华公告，公司股票交易连续2个交易日内（2026年12月17日、2026年12月18日）收盘价格跌幅偏离值累计达到30%，属于股票交易异常波动情形；连续10个交易日内收盘价格跌幅偏离值累计达到50%，属于股票交易严重异常波动情形。经公司自查并问询控股股东及实际控制人，公司目前生产经营未发生重大变化，除已披露信息外不存在应披露而未披露的重大事项。公司于2026年12月11日收到浙江证监局《行政处罚事先告知书》，可能触及重大违法行为，可能被实施重大违法强制退市，公司A股股票已于2026年12月15日起被实施退市风险警示，股票简称由“晶华微”变更为“*ST晶华”。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049985.shtml",
+      "published": "Fri, 18 Dec 2026 10:00:31 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "沃尔德：向特定对象发行A股股票申请获上交所受理",
+      "summary": "沃尔德公告，公司于2026年12月18日收到上海证券交易所出具的《关于受理北京沃尔德金刚石工具股份有限公司科创板上市公司发行证券申请的通知》，上交所对公司报送的科创板上市公司发行证券的募集说明书及相关申请文件进行了核对，认为申请文件齐备，符合法定形式，决定予以受理并依法进行审核。本次向特定对象发行A股股票事项尚需通过上交所审核，并获得中国证监会同意注册的决定后方可实施。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049971.shtml",
+      "published": "Fri, 18 Dec 2026 10:00:08 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "俄称克里米亚大桥遭袭 桥上交通中断",
+      "summary": "据俄罗斯媒体18日报道，克里米亚大桥当天再次遭袭，桥上交通中断。报道援引克里米亚地区官员的话说，克里米亚大桥在遭袭后交通暂停，相关部门已派出人员进行现场处置。截至目前，俄方尚未公布桥梁受损和人员伤亡情况。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261218/c683049754.shtml",
+      "published": "Fri, 18 Dec 2026 09:52:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "圆通速递：2026年11月快递产品收入69.18亿元，同比增长6.86%",
+      "summary": "圆通速递公告，2026年11月快递产品收入69.18亿元，同比增长6.86%；业务完成量31.45亿票，同比增长8.98%；快递产品单票收入2.2元，同比下降1.94%。上述数据未经审计。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049677.shtml",
+      "published": "Fri, 18 Dec 2026 09:50:24 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "云南能投：阿谷子风电场（二期）项目获云南省发改委核准批复",
+      "summary": "云南能投公告，公司于2026年5月12日披露获得阿谷子风电场（二期）等4个风电场项目开发权。公司日前收到《云南省发展和改革委员会关于丽江市宁蒗县阿谷子风电场（二期）项目核准的批复》，同意建设阿谷子风电场（二期）项目，项目总装机容量5.95万千瓦，项目建设地点位于丽江市宁蒗县。该项目尚需按照公司章程及相关规章制度的规定提交公司董事会或股东会（如需）审议通过后方能实施。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049662.shtml",
+      "published": "Fri, 18 Dec 2026 09:50:09 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "外交部：中国减贫理念和实践经验正加速转化为惠及世界的公共产品",
+      "summary": "外交部发言人郭嘉昆18日表示，中国减贫理念和实践经验正加速转化为惠及世界的公共产品。当日例行记者会上，有记者问：12月20日是联合国设立的国际人类团结日，旨在倡导以团结精神应对贫困等全球性挑战。联合国开发计划署近期发布报告显示，全球受贫困影响的人口已增至12亿。发言人对此有何评论？郭嘉昆表示，消除贫困是人类共同理想，需要各国团结应对。中国历史性解决绝对贫困问题，走出了一条中国特色减贫道路，同时将减贫列为全球发展倡议八大重点合作领域之首，将“促进全球减贫合作”写入“十五五”规划纲要，愿同各方携手破解发展难题。他说，如今，来自中国的杂交水稻远播近70国、菌草技术在100多个国家落地、鲁班工坊在30多个国家建成。今年，中国还同53个国家、9个国际机构共同发起成立全球减贫与发展伙伴联盟。中国减贫理念和实践经验正加速转化为惠及世界的公共产品。中方愿继续与各方一道，秉持团结初心，合力建设远离贫困、共同繁荣的美好世界。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261218/c683049658.shtml",
+      "published": "Fri, 18 Dec 2026 09:49:51 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "津药药业：子公司冻干粉针剂通过菲律宾FDA的GMP认证",
+      "summary": "津药药业公告，公司子公司津药和平（天津）制药有限公司近日收到菲律宾共和国卫生部食品药品监督管理局（FDA）签发的《GMP符合性证书》，结论为津药和平符合相关要求，认证范围为津药和平冻干粉针剂，证书有效期至2027年7月26日。该认证标志着生产场地质量体系符合菲律宾当地药品监管法规要求，为产品进入菲律宾市场打通关键准入通道，对公司拓展东南亚海外市场具有积极意义。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049589.shtml",
+      "published": "Fri, 18 Dec 2026 09:46:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "津药药业：子公司小儿复方氨基酸注射液获药品注册证书",
+      "summary": "津药药业公告，公司子公司津药和平（天津）制药有限公司近日收到国家药品监督管理局核准签发的小儿复方氨基酸注射液（19AA-Ⅰ）《药品注册证书》，药品批准文号为国药准字H20266905，规格为500ml：50.0g（按总氨基酸计），注册分类为化学药品3类，获批后视同通过仿制药质量和疗效一致性评价。该药品适用于婴幼儿（包括低体重儿）及小儿的肠外营养支持，已纳入国家医保目录乙类。截至目前，津药和平在该项目上已累计研发投入约3500万元。",
+      "link": "https://news.10jqka.com.cn/20261218/c683049584.shtml",
+      "published": "Fri, 18 Dec 2026 09:46:52 GMT"
     },
     {
       "source": "财联社",
@@ -160,10 +230,66 @@
     },
     {
       "source": "第一财经",
-      "title": "今年前11个月全国一般公共预算收入保持平稳增长 - 第一财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBTkNTWms4cVNPLWZQRjQ0NmlQSzBEXzlhbkEwRF9helpnRVZOZmE1b3QzSktzUWhkSUw0eE9vbV9vNy1maXZFbFdnQXIxX2k4WXBZ?oc=5\" target=\"_blank\">今年前11个月全国一般公共预算收入保持平稳增长</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBTkNTWms4cVNPLWZQRjQ0NmlQSzBEXzlhbkEwRF9helpnRVZOZmE1b3QzSktzUWhkSUw0eE9vbV9vNy1maXZFbFdnQXIxX2k4WXBZ?oc=5",
-      "published": "Fri, 18 Dec 2026 08:11:24 GMT"
+      "title": "以归源立心、以跨越破局、以焕新致远，2026乡村振兴产业发展交流会举行",
+      "summary": "<figure><img alt=\"以归源立心、以跨越破局、以焕新致远，2026乡村振兴产业发展交流会举行\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/5f662d8d80c9ddd5471979ff9d3babc7.jpg\" /></figure><p>这场交流会留下的，不只是会场内外的思想碰撞与合作意愿，更是各方携手推动乡村产业拔节生长、共建宜居宜业和美乡村的持续行动。</p><p>12月18日，以“新质赋能产业，城乡融合破界”为主题的2026乡村振兴产业发展交流会在上海举行。来自国际机构、科研院所、产业企业、基层村镇及媒体机构的代表齐聚一堂，围绕乡村价值重构、农业科技转化、产业运营创新等议题分享真知灼见，共探乡村产业高质量发展的现实路径。</p>\n\n<p>第一财经电视总监陈卫亮在致辞中表示，2026年是“十五五”开局之年，中央一号文件提出“把农业建成现代化大产业”，乡村产业的下一程，比拼的不再是谁有资源，而是谁能把资源组织成有竞争力、有韧性、可持续的产业形态。他说，十四年来，第一财经联合全国主流媒体持续聚焦乡村产业，从",
+      "link": "https://www.yicai.com/news/103497210.html",
+      "published": "Fri, 18 Dec 2026 09:52:45 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "艾迈斯欧司朗的“光”学算术：剥离、重构与AI时代的下注",
+      "summary": "<figure><img alt=\"艾迈斯欧司朗的“光”学算术：剥离、重构与AI时代的下注\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/012017f81cdd393012ae073cd0953143.jpg\" /></figure><p>2026年12月9日，上海。在“赋能当下，共塑未来”的标语下，艾迈斯欧司朗探索者大会（aOTF 2026）围绕光与智能技术在半导体领域的融合创新做了一场硬核分享。</p>\n\n<p>艾迈斯欧司朗在照明与光学技术领域拥有逾120年的经验，公司CEO Aldo Kamper有着清晰的战略规划：“现在留在公司里的业务，需与光有关——要么发光，要么感知光，要么从光中提取有意义的信息。我们致力于成为光电技术领域的领导者。”</p>\n\n<p>这不仅是口号，更是行动。从剥离非光学传感器业务，到从英伟达挖角Ashkan Seyedi押注“宽而缓”的光互连架构，Kamper正在用工程师的底层逻辑，重新塑造这家老牌巨头在AI时代的发展。</p>\n\n<p><strong>战略抉择：在剥离中重构，在重构中向好</s",
+      "link": "https://www.yicai.com/news/103497213.html",
+      "published": "Fri, 18 Dec 2026 09:50:55 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "WTO启动巴西诉美国关税案，2027年美国农业贸易面临新不确定性",
+      "summary": "<figure><img alt=\"WTO启动巴西诉美国关税案，2027年美国农业贸易面临新不确定性\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/35021f6ac7bb6fa1adde93badd44b957.jpg\" /></figure><p>巴西表示，美国动辄加征单边关税的做法，令WTO成员对多边贸易体制的未来感到担忧。</p><p>第一财经记者从权威信源处获知，应巴西的第二次请求，世贸组织（WTO）同意成立专家组，以审查美国对巴西商品加征的25%和12.5%的额外关税。</p>\n\n<p>这些关税源于美国贸易代表根据《1974年贸易法》中301条款所发起的两项调查。</p>\n\n<p>数月谈判无果后，该决定将争端推进至正式裁决程序。虽然该程序最终可能影响双边贸易状况，但对于计划来年开展商业活动的进出口商而言，目前尚无任何关税减免措施。</p>\n\n<p>一位常驻日内瓦的贸易官员对第一财经记者表示，巴西在17日的争端解决机制会议上表示，美国的这些措施不符合其在1994年《关税与贸易总协定》及WTO《关于争端解决规则与程序的",
+      "link": "https://www.yicai.com/news/103497091.html",
+      "published": "Fri, 18 Dec 2026 09:13:27 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "347万人明天考研 大多数985高校已本研倒挂",
+      "summary": "<figure><img alt=\"347万人明天考研 大多数985高校已本研倒挂\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/37f7b8b7-0861-4b61-816c-ff055ff253cd.jpg\" /></figure><p>扩大硕士研究生招生规模，笔试成绩2027年1月底前发布。</p><p>升学读研，是我国高层次人才自主培养体系中的关键一环。</p><p>2027年全国硕士研究生招生初试时间为2026年12月19日至20日。据统计，2027年全国硕士研究生招生考试报名人数为347万。</p><p>近日，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》，要求稳定扩大升学招录规模。扩大硕士研究生招生规模，笔试成绩2027年1月底前发布。做好专升本和第二学士学位招录工作，专升本考试4月底前完成，第二学士学位招录7月底前完成。</p><p>随着高等教育发展和经济社会对高层次人才需求的增加，研究生招生规模进入持续增长阶段。</p><p>其中，根据教育部办公厅《关于统筹全日制和非全日制研究生",
+      "link": "https://www.yicai.com/news/103497088.html",
+      "published": "Fri, 18 Dec 2026 09:11:32 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "满仓率上升",
+      "summary": "<figure><img alt=\"满仓率上升\" src=\"https://imgcdn.yicai.com/uppics/slides/2026/12/daa650c76d4b3738a17ffa2e75723515.jpg\" /></figure><p><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/ab1eef3d8b38cf94c9215a13b31715b0.jpg\" /></p>",
+      "link": "https://www.yicai.com/news/103497123.html",
+      "published": "Fri, 18 Dec 2026 08:59:43 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "一文详解前11月财政数据",
+      "summary": "<figure><img alt=\"一文详解前11月财政数据\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/ad0a4968-75f2-4a08-abf5-000274b3d840.jpg\" /></figure><p>前11个月全国一般公共预算收入逼近21万亿元，创新高</p><p>今年以来中国财政运行总体平稳。</p><p>12月18日，财政部公开2026年1—11月财政收支运行情况。从收入端来看，1—11月，全国一般公共预算收入209592亿元，同比增长4.5%。这一增速好于年初预期（2.2%），而这主要得益于税收收入增长超预期。</p><p>全国一般公共预算收入由税收收入和非税收入组成，其中以税收收入为主。而税收又被称为“经济晴雨表”，是观察经济运行的一个窗口。</p><p>财政部数据显示，今年前11个月全国税收收入174121亿元，同比增长5.6%，这一增速好于年初官方预期（2.9%），也折射出中国经济运行总体平稳。</p><p>税收收入增长超预期受多项因素影响。首先，价格上涨（尤其是PPI上涨）带动按现",
+      "link": "https://www.yicai.com/news/103497086.html",
+      "published": "Fri, 18 Dec 2026 08:58:55 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "公司发全员信，股价跌破1元，美邦服饰即将进入保壳时间",
+      "summary": "<figure><img alt=\"公司发全员信，股价跌破1元，美邦服饰即将进入保壳时间\" src=\"https://imgcdn.yicai.com/uppics/images/ios/yicai/BF859100-DF75-4B30-B87C-C7669A54BF8A.jpg\" /></figure><p>从卖牌子，到做工厂，年过60岁的周成建要躬身入局。</p><p>12月17日晚间，美邦服饰（002269.SZ）通过官方微信公众号“美邦人”发布《致全体同事的一封信——关于2027转型》的全员信。在这封信中，美邦承认，过去多年靠一套老办法走路，产品企划慢了半拍，版型工艺跟不上市场需求，工作流程拖累效率，成本费用越背越重。“今年进入贵州工厂，了解供应链一整年，终于看清问题不在外面，在自己滞后了。按老路走下去，员工、供应商、消费者都会更承压。”信中写道，“这个账，认。”</p><p>对一家曾把“不走寻常路”喊遍全国的服饰公司来说，这样的自我审视并不常见。但资本市场并不买账。18日，美邦服饰股价盘中跌停，跌破1元关口，报收0.93元，创下年内新低。</p><p>高光时候的美邦服饰，年营",
+      "link": "https://www.yicai.com/news/103497083.html",
+      "published": "Fri, 18 Dec 2026 08:49:58 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "地方政府密集披露明年一季度发债计划，释放什么信号？",
+      "summary": "<figure><img alt=\"地方政府密集披露明年一季度发债计划，释放什么信号？\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/a6133a64-7992-4cb1-8eac-db87e5e7ea7b.jpg\" /></figure><p>7省明年一季度计划发债超4400亿元，财政政策靠前发力</p><p>为了稳经济、防风险，地方政府近期密集披露明年一季度地方政府债券发行计划，筹集资金推动重大项目建设等。明年更加积极的财政政策正靠前发力。</p><p>第一财经记者根据各地财政部门公开信息梳理发现，截至12月18日，至少有四川、安徽、云南、贵州、海南、河北、吉林7省公开了2027年一季度政府债券发行计划表，合计发债规模约4474亿元。</p><p>根据往年惯例，接下来还将有更多的省份陆续披露明年一季度发债计划，这一发债规模还会快速攀升。</p><p>近些年为了充分发挥地方政府债券资金稳投资、扩内需、补短板的重要作用，经全国人大常委会授权，国务院在年底前会提前向各省份下达下一年部分地方政府债券额度。财政部此前已经",
+      "link": "https://www.yicai.com/news/103497079.html",
+      "published": "Fri, 18 Dec 2026 08:36:12 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "多地加快盘活闲置校舍资源 部分改为养老院",
+      "summary": "<figure><img alt=\"多地加快盘活闲置校舍资源 部分改为养老院\" src=\"https://imgcdn.yicai.com/uppics/images/android/yicai/071d5523-1ac5-4117-a2d1-f183718ea9e1.jpg\" /></figure><p>部分校园校舍闲置，亟待优化盘整，多地加快盘活优化闲置校舍资源。</p><p>随着人口结构的变化以及农村人口不断向城镇流动和聚集，近年来部分闲置校园校舍亟待优化盘整，多地正加快盘活优化闲置校舍资源。</p><p>目前，浙江学前和小学段学龄人口已经达峰，一些地方的幼儿园、小学校舍资源出现富余。12月15日，浙江举行“十五五”教育强省建设新闻发布会明确，针对这些富余设施，浙江将指导各地加强城乡、区域统筹调配，在坚持教育优先、分类施策的前提下，把富余闲置的校舍资源盘活利用起来，比如用于研学、劳动、美育等教育功能，深化托育教育一体化改革，把幼儿园的设施向提供托育服务延伸，提高使用效益。</p><p>今年5月，浙江省民政厅会商省教育厅等多个部门，在对省十四届人大四次会议湖52号建议的答复中称，在",
+      "link": "https://www.yicai.com/news/103497062.html",
+      "published": "Fri, 18 Dec 2026 08:35:04 GMT"
     },
     {
       "source": "澎湃新闻财经",
@@ -180,11 +306,11 @@
       "published": "Fri, 18 Dec 2026 09:45:11 GMT"
     },
     {
-      "source": "雪球热帖",
-      "title": "长鑫科技(SH688825)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IY3NLTmNEcGstWnRpbzJkTkh5ZU9FRl9XYWk0M2pJZnJWaUMwS25qdlZEWWNCOHQxQTJFM3J0RGc3YjdjRFdoUw?oc=5\" target=\"_blank\">长鑫科技(SH688825)股票股价_股价行情_讨论_资讯_财报_数据报告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">雪球</font>",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9IY3NLTmNEcGstWnRpbzJkTkh5ZU9FRl9XYWk0M2pJZnJWaUMwS25qdlZEWWNCOHQxQTJFM3J0RGc3YjdjRFdoUw?oc=5",
-      "published": "Fri, 18 Dec 2026 08:03:11 GMT"
+      "source": "澎湃新闻财经",
+      "title": "财经新闻_最新财经要闻 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9VbUFoaXZwYXdkNVEwa0NMdVRNajJtbXFjazRoQ3hPYXQ1ZThJeUlOOTB4RmhUWkxobEtnN0FmZmlFZURPWTlxaDMtVFR3YWlCd0p0UlBXOGdEUlA5alVpbWJTUDEzYUs0N1VNejdB?oc=5\" target=\"_blank\">财经新闻_最新财经要闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VbUFoaXZwYXdkNVEwa0NMdVRNajJtbXFjazRoQ3hPYXQ1ZThJeUlOOTB4RmhUWkxobEtnN0FmZmlFZURPWTlxaDMtVFR3YWlCd0p0UlBXOGdEUlA5alVpbWJTUDEzYUs0N1VNejdB?oc=5",
+      "published": "Fri, 18 Dec 2026 09:25:49 GMT"
     },
     {
       "source": "Reuters China",
@@ -192,6 +318,34 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5\" target=\"_blank\">China stocks lose their lustre as AI euphoria gives way to hard reality</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
       "published": "Fri, 18 Dec 2026 08:36:28 GMT"
+    },
+    {
+      "source": "大宗交易",
+      "title": "12月18日君逸数码现2笔折价16.99%的大宗交易 合计成交1032.24万元 - Sohu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWJJVUZ0bVV2ZGpOLUlfdzB6c24xdTQ2aERYdFVBbWlQNGtQeVl5TGZvOFBSOXZYNEFfdUI1eW5EWThaRzB0ZUtUZWlNYW84U2VFQk1QNzN5SWo4d2lNSFBhM2dXRjR2UUhDRkJ1S0RnVENwOEFKNnA2WUEwV25VVTRmdXlOOUpp?oc=5\" target=\"_blank\">12月18日君逸数码现2笔折价16.99%的大宗交易 合计成交1032.24万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWJJVUZ0bVV2ZGpOLUlfdzB6c24xdTQ2aERYdFVBbWlQNGtQeVl5TGZvOFBSOXZYNEFfdUI1eW5EWThaRzB0ZUtUZWlNYW84U2VFQk1QNzN5SWo4d2lNSFBhM2dXRjR2UUhDRkJ1S0RnVENwOEFKNnA2WUEwV25VVTRmdXlOOUpp?oc=5",
+      "published": "Fri, 18 Dec 2026 09:48:19 GMT"
+    },
+    {
+      "source": "大宗交易",
+      "title": "12月18日ST南新现1笔折价19.75%的大宗交易 合计成交482万元 - Sohu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFRUY2djVUdNaHplMGdWeThNQ0hvenFScU5aNFFjYjk2bGZOZC1peFh5anA2TC1DRUdoUmFKb25MNnVUSlZGQkZmSThyN3NfZzVsVzdwSWNwVy1VcFk1NzNxN0VKU3FGR1VtRFBzM0RIcVpXRGt4YmVXZFROeHdfa1FuOUtQNE1Z?oc=5\" target=\"_blank\">12月18日ST南新现1笔折价19.75%的大宗交易 合计成交482万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFRUY2djVUdNaHplMGdWeThNQ0hvenFScU5aNFFjYjk2bGZOZC1peFh5anA2TC1DRUdoUmFKb25MNnVUSlZGQkZmSThyN3NfZzVsVzdwSWNwVy1VcFk1NzNxN0VKU3FGR1VtRFBzM0RIcVpXRGt4YmVXZFROeHdfa1FuOUtQNE1Z?oc=5",
+      "published": "Fri, 18 Dec 2026 09:56:31 GMT"
+    },
+    {
+      "source": "大宗交易",
+      "title": "12月18日天马科技现4笔折价16.31%的大宗交易 合计成交1524.44万元 - Sohu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem5aY21xa2VaaXZvN252YUR5UGZta1FHT1JuT2xRdTNHUzF6aV9FWWxvd0FmclhpM1Z6a1dhbUNWaFZFLWVpbXBBR0h3NnNrS052MGs2QTVWTXVBMUVlT3RZdHZ5R2J1aUQyT3pJREhoQ3hGRzBjejJReUdUaDdJNWlGZmJpaWtG?oc=5\" target=\"_blank\">12月18日天马科技现4笔折价16.31%的大宗交易 合计成交1524.44万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem5aY21xa2VaaXZvN252YUR5UGZta1FHT1JuT2xRdTNHUzF6aV9FWWxvd0FmclhpM1Z6a1dhbUNWaFZFLWVpbXBBR0h3NnNrS052MGs2QTVWTXVBMUVlT3RZdHZ5R2J1aUQyT3pJREhoQ3hGRzBjejJReUdUaDdJNWlGZmJpaWtG?oc=5",
+      "published": "Fri, 18 Dec 2026 09:56:28 GMT"
+    },
+    {
+      "source": "大宗交易",
+      "title": "12月18日概伦电子发生1笔大宗交易 成交金额298.56万元 - Sohu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX19aVi02OTl2Y1ZOa3ZOUHY0Z1V0eGVnUTEtN2tWSDVHRGlianU0S1NfN3hnVDVTanRxOGV1R3FweVhoUjVfTEhVcnNxZDZOTEhRM2FFWjFpMjRfVTlPR1NpR0JSamstd1NDeHcyNVJFOGxQZGNRbXZJMC1VODgwZVBGdFcxTDc4?oc=5\" target=\"_blank\">12月18日概伦电子发生1笔大宗交易 成交金额298.56万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX19aVi02OTl2Y1ZOa3ZOUHY0Z1V0eGVnUTEtN2tWSDVHRGlianU0S1NfN3hnVDVTanRxOGV1R3FweVhoUjVfTEhVcnNxZDZOTEhRM2FFWjFpMjRfVTlPR1NpR0JSamstd1NDeHcyNVJFOGxQZGNRbXZJMC1VODgwZVBGdFcxTDc4?oc=5",
+      "published": "Fri, 18 Dec 2026 09:56:28 GMT"
     }
   ]
 }
