@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "hour": "01",
+  "total": 13,
+  "fetched_at": "2026-12-19T01:01:16.757685+08:00",
+  "news": [
+    {
+      "source": "同花顺",
+      "title": "OpenAI发布新一代语音模型 拓展实时视听交互能力",
+      "summary": "OpenAI推出新一代语音模型GPT-Live-1.2，支持实时视频交互，可同时听取语音、识别摄像头画面并作出回应，用于实时翻译、环境识别、故障排查及操作指导，同时支持手机屏幕共享。该模型已成为ChatGPT付费用户的默认语音模型，Free和Go用户则使用轻量版本GPT-Live-1.2Quip。",
+      "link": "https://news.10jqka.com.cn/20261219/c683058784.shtml",
+      "published": "Fri, 18 Dec 2026 16:53:08 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "欧洲股市收盘普涨",
+      "summary": "欧洲主要股指集体收涨，德国DAX30指数涨1.16%，本周累涨约0.6%；英国富时100指数涨0.84%，本周累跌约1%；法国CAC40指数涨0.99%，本周累跌近1%；欧洲斯托克50指数涨1.12%，本周累涨约0.1%。",
+      "link": "https://news.10jqka.com.cn/20261219/c683058758.shtml",
+      "published": "Fri, 18 Dec 2026 16:35:09 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "高盛：AI红利兑现前美联储须先解决通胀",
+      "summary": "高盛集团副董事长、前达拉斯联邦储备银行主席罗伯特·卡普兰表示，美联储当前必须将抗击通胀置于优先位置，因为人工智能带来的生产率红利尚未兑现。卡普兰称，美联储正面临石油和柴油供应冲击、AI资本支出热潮以及美国国防支出增加等一系列压力的叠加。他说：“如果我是美联储官员，而且我认为他们也是这么说的，我的职责是，‘我无法改变供应冲击，但我可以通过抑制需求来减缓失血’，我认为这就是他们目前的想法。”",
+      "link": "https://news.10jqka.com.cn/20261219/c683058746.shtml",
+      "published": "Fri, 18 Dec 2026 16:28:09 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "谷歌推出Gemini Helium AI模型 能降低编码成本",
+      "summary": "谷歌推出Gemini Helium AI模型，能够降低编码成本。",
+      "link": "https://news.10jqka.com.cn/20261219/c683058697.shtml",
+      "published": "Fri, 18 Dec 2026 16:12:47 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股冲高 三大指数均涨超1%",
+      "summary": "美股冲高，三大指数均涨超1%。截至目前，道琼斯指数涨1.24%，标普500指数涨1.04%，纳斯达克综合指数涨1%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058597.shtml",
+      "published": "Fri, 18 Dec 2026 15:52:49 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案",
+      "summary": "Anthropic状态页面显示，Claude Mythos 5.2和Claude Fable 5.2出现错误率上升问题。Anthropic于12月18日15:27 UTC确认正在调查相关故障，并于15:32 UTC表示已部署修复方案，目前正在监测服务恢复情况。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058552.shtml",
+      "published": "Fri, 18 Dec 2026 15:39:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "道琼斯指数涨幅扩大至1%",
+      "summary": "道琼斯指数涨幅扩大至1%，标普500指数涨0.73%，纳斯达克综合指数涨0.70%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058502.shtml",
+      "published": "Fri, 18 Dec 2026 15:29:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美国消费者信心指数升至10个月高点 通胀预期有所降温",
+      "summary": "美国12月消费者信心升至十个月高点，人们对家庭财务状况和经济前景变得更为乐观。密歇根大学周五公布的调查显示，12月消费者信心指数终值上升近5点至56.4，高于经济学家预测中值。消费者预计未来一年物价将上涨3.5%，为2月以来最低水平，",
+      "link": "https://news.10jqka.com.cn/20261218/c683058492.shtml",
+      "published": "Fri, 18 Dec 2026 15:25:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股存储板块跌幅扩大 美光科技、闪迪跌超10%",
+      "summary": "美股存储板块跌幅扩大，美光科技、闪迪跌超10%，海力士跌超6%，西部数据跌超5%，希捷科技跌超4%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058419.shtml",
+      "published": "Fri, 18 Dec 2026 15:15:31 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备 - 财联社",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kb1FwX1pRTjhTVGc0VzZQUkhPTTJSRFJlU2xtX1lHaUMzd0ZrTmotbnJsdE1xc29zZ3hveEVhTHhlWXNMbG5oOA?oc=5\" target=\"_blank\">长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kb1FwX1pRTjhTVGc0VzZQUkhPTTJSRFJlU2xtX1lHaUMzd0ZrTmotbnJsdE1xc29zZ3hveEVhTHhlWXNMbG5oOA?oc=5",
+      "published": "Fri, 18 Dec 2026 15:37:00 GMT"
+    },
+    {
+      "source": "华尔街见闻",
+      "title": "比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险 - 富途牛牛",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxONGlzRTJaNzA0WllfUlR4WVJxUVJ3MFVqSkM4YlB4WHFmNUJxR19fNTMwUTNxOHFobmtscnNtUF9BaEsxRU1pVzRxQlprbWxUY2pjM3gxVHkwQ0dPVk5ZaEpmY0NIX1VsbHBpcHQwZXc5X1VTa3JGcjh2dTFFSERNVEpYS2dyNG10SG1pWmRMSEtJTWdTRGpRSXFB?oc=5\" target=\"_blank\">比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">富途牛牛</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGlzRTJaNzA0WllfUlR4WVJxUVJ3MFVqSkM4YlB4WHFmNUJxR19fNTMwUTNxOHFobmtscnNtUF9BaEsxRU1pVzRxQlprbWxUY2pjM3gxVHkwQ0dPVk5ZaEpmY0NIX1VsbHBpcHQwZXc5X1VTa3JGcjh2dTFFSERNVEpYS2dyNG10SG1pWmRMSEtJTWdTRGpRSXFB?oc=5",
+      "published": "Fri, 18 Dec 2026 15:40:11 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "宇通客车拟收购宇通商用车，新能源卡车业务将并入上市公司",
+      "summary": "<p>宇通客车拟以6.82亿元自有资金收购控股股东宇通集团所持宇通商用车100%股权。</p><p>宇通客车拟收购宇通商用车 100% 股权，将新能源卡车资产纳入上市公司体系。</p><p>12 月 18 日，宇通客车公告（600066.SH）称，拟以自有资金 6.82 亿元购买控股股东宇通集团所持宇通商用车 100% 股权。本次交易构成关联交易，不构成重大资产重组，无须提交股东会审议。完成交割后，宇通商用车将成为宇通客车全资子公司并纳入合并报表。</p><p>公告显示，宇通商用车成立于 2020 年 12 月，聚焦新能源重卡、轻卡赛道，主要面向牵引、自卸、搅拌等重卡场景，以及快递电商、商超配送、零担物流等轻卡场景；其子公司业务覆盖电池、电机、电控、充电桩等新能源关键零部件。</p><p>当前，新能源商用车正处于快速渗透阶段。第一商用车网交强险实销数据显示，2026 年 1—11 月，新能源重卡累计销售 31.7 万辆，同比增长 71%，渗透率为 43.1%；11 月单月销售 5.5 万辆，同比增长 98%，渗透率升至 68.9%。同期，新能源轻卡累计销售 21.1 万辆，同比增长 3",
+      "link": "https://www.yicai.com/news/103497776.html",
+      "published": "Fri, 18 Dec 2026 15:14:53 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "牛市点线面_最新牛市点线面 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUlVIVHl6SDVaSi1FeGtLTGFMWTNpTjVDNGFCQkJxUzViTmhJbVNBMFpyNThseFZCVXdWWll3SUkwNERRaUFtWDJNQ1RtOGdKQlNkTTlSMHhwSXJrc1dWTGVzTy04OFBzX1E?oc=5\" target=\"_blank\">牛市点线面_最新牛市点线面</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUlVIVHl6SDVaSi1FeGtLTGFMWTNpTjVDNGFCQkJxUzViTmhJbVNBMFpyNThseFZCVXdWWll3SUkwNERRaUFtWDJNQ1RtOGdKQlNkTTlSMHhwSXJrc1dWTGVzTy04OFBzX1E?oc=5",
+      "published": "Fri, 18 Dec 2026 15:37:34 GMT"
+    }
+  ]
+}
