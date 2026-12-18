@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "hour": "00",
-  "total": 11,
-  "fetched_at": "2026-12-19T00:01:23.146822+08:00",
+  "total": 27,
+  "fetched_at": "2026-12-19T00:32:05.694642+08:00",
   "news": [
     {
       "source": "新浪财经",
@@ -41,31 +41,136 @@
     },
     {
       "source": "同花顺",
-      "title": "中证协：引导证券公司三类子公司规范、健康、有序运行 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uYWZvbllHZGphTmhpLWRrTG40Y2h0UDVGVnlnb0FaRkFad0tEYzVRRTVlQ1prVnlqaW5McV9nQzBNWWJtUU5PaWI0ZldwSnAxSjFma2phTmU2TlEwRTkyWm1B?oc=5\" target=\"_blank\">中证协：引导证券公司三类子公司规范、健康、有序运行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uYWZvbllHZGphTmhpLWRrTG40Y2h0UDVGVnlnb0FaRkFad0tEYzVRRTVlQ1prVnlqaW5McV9nQzBNWWJtUU5PaWI0ZldwSnAxSjFma2phTmU2TlEwRTkyWm1B?oc=5",
-      "published": "Fri, 18 Dec 2026 14:55:43 GMT"
+      "title": "高盛：AI红利兑现前美联储须先解决通胀",
+      "summary": "高盛集团副董事长、前达拉斯联邦储备银行主席罗伯特·卡普兰表示，美联储当前必须将抗击通胀置于优先位置，因为人工智能带来的生产率红利尚未兑现。卡普兰称，美联储正面临石油和柴油供应冲击、AI资本支出热潮以及美国国防支出增加等一系列压力的叠加。他说：“如果我是美联储官员，而且我认为他们也是这么说的，我的职责是，‘我无法改变供应冲击，但我可以通过抑制需求来减缓失血’，我认为这就是他们目前的想法。”",
+      "link": "https://news.10jqka.com.cn/20261219/c683058746.shtml",
+      "published": "Fri, 18 Dec 2026 16:28:09 GMT"
     },
     {
       "source": "同花顺",
-      "title": "东兴证券被罚157.2万，涉未开展客户尽职调查等 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ONFZHT2VIZDBWUXFXOWpua0N5dGtaOXp4SWlUQ0ZkYjM1UFdodU1hNC1qbThzM2htM0dmVDRkcHUwd2ZtUktkaXhLTVJRYWhmaUR5S21aYVFpZUI5ZVBjU1FB?oc=5\" target=\"_blank\">东兴证券被罚157.2万，涉未开展客户尽职调查等</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ONFZHT2VIZDBWUXFXOWpua0N5dGtaOXp4SWlUQ0ZkYjM1UFdodU1hNC1qbThzM2htM0dmVDRkcHUwd2ZtUktkaXhLTVJRYWhmaUR5S21aYVFpZUI5ZVBjU1FB?oc=5",
-      "published": "Fri, 18 Dec 2026 15:35:26 GMT"
+      "title": "谷歌推出Gemini Helium AI模型 能降低编码成本",
+      "summary": "谷歌推出Gemini Helium AI模型，能够降低编码成本。",
+      "link": "https://news.10jqka.com.cn/20261219/c683058697.shtml",
+      "published": "Fri, 18 Dec 2026 16:12:47 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股冲高 三大指数均涨超1%",
+      "summary": "美股冲高，三大指数均涨超1%。截至目前，道琼斯指数涨1.24%，标普500指数涨1.04%，纳斯达克综合指数涨1%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058597.shtml",
+      "published": "Fri, 18 Dec 2026 15:52:49 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案",
+      "summary": "Anthropic状态页面显示，Claude Mythos 5.2和Claude Fable 5.2出现错误率上升问题。Anthropic于12月18日15:27 UTC确认正在调查相关故障，并于15:32 UTC表示已部署修复方案，目前正在监测服务恢复情况。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058552.shtml",
+      "published": "Fri, 18 Dec 2026 15:39:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "道琼斯指数涨幅扩大至1%",
+      "summary": "道琼斯指数涨幅扩大至1%，标普500指数涨0.73%，纳斯达克综合指数涨0.70%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058502.shtml",
+      "published": "Fri, 18 Dec 2026 15:29:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美国消费者信心指数升至10个月高点 通胀预期有所降温",
+      "summary": "美国12月消费者信心升至十个月高点，人们对家庭财务状况和经济前景变得更为乐观。密歇根大学周五公布的调查显示，12月消费者信心指数终值上升近5点至56.4，高于经济学家预测中值。消费者预计未来一年物价将上涨3.5%，为2月以来最低水平，",
+      "link": "https://news.10jqka.com.cn/20261218/c683058492.shtml",
+      "published": "Fri, 18 Dec 2026 15:25:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股存储板块跌幅扩大 美光科技、闪迪跌超10%",
+      "summary": "美股存储板块跌幅扩大，美光科技、闪迪跌超10%，海力士跌超6%，西部数据跌超5%，希捷科技跌超4%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058419.shtml",
+      "published": "Fri, 18 Dec 2026 15:15:31 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "期市夜盘收盘，国内期货主力合约多数下跌",
+      "summary": "期市夜盘收盘，国内期货主力合约多数下跌。跌幅方面，聚乙烯跌超2%，焦煤、短纤、PVC、合成橡胶、聚丙烯等跌超1%。涨幅方面，烧碱、LPG涨超1%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058327.shtml",
+      "published": "Fri, 18 Dec 2026 15:00:27 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "宁波能源：拟1.59亿元收购宁能电力销售60%股权",
+      "summary": "宁波能源公告，公司九届九次董事会审议通过《关于收购参股公司控股权的议案》，同意公司以1.59亿元通过协议转让方式收购宁波通商控股集团有限公司所持宁波宁能电力销售有限公司60%股权。会议同时审议通过参与竞买阜南齐耀新能源有限公司10%股权及相关债权、黑龙江省宝泉岭农垦齐耀新能源有限公司10%股权及相关债权，以及制定《未来三年(2026年度-2028年度)股东分红回报规划》等议案，并决定于2027年1月6日召开2027年第一次临时股东会。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058326.shtml",
+      "published": "Fri, 18 Dec 2026 15:00:18 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
+      "summary": "伊朗外交部长阿拉格齐17日表示，在伊方诉求得到满足之前，霍尔木兹海峡不会重新开放。阿拉格齐表示，伊朗方面的诉求包括解除近期实施的所有制裁和封锁，恢复战前状态。美方必须履行此前在伊斯兰堡接受并签署的协议，并取消此后实施的制裁。如果美方拒绝接受伊方条件，继续实施海上封锁，当前局面将会持续。美国哥伦比亚广播公司17日报道称，多位美国官员透露，针对中东地区部署任务，美国海军第三次延长“布什”号航母的部署期限。美国中央司令部司令库珀10日表示，美国海上封锁已阻止伊朗获得超过350亿美元石油收入，并称伊朗2027年预算可能面临石油收入归零的局面。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058288.shtml",
+      "published": "Fri, 18 Dec 2026 14:54:48 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "安徽湖北湖南局地有特大暴雪 这些高速路段受影响",
+      "summary": "18日，中国气象局与交通运输部联合发布全国主要公路气象预报，预计18日夜间至19日，安徽、湖北、湖南、浙江、江西等地部分地区有大到暴雪，局地大暴雪或特大暴雪，湖北、贵州、安徽等地部分地区有冻雨或冰粒。受大到暴雪影响的主要路段有：京台高速安徽段；京港澳高速湖北、湖南段；济广高速豫皖省界境内路段；沪陕高速皖豫省界段；沪蓉高速安徽段、湖北宜昌境内路段；二广高速鄂湘省界境内路段；杭瑞高速江西九江境内路段；福银高速江西段。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058258.shtml",
+      "published": "Fri, 18 Dec 2026 14:49:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中国岩应—越南板空货运通道正式开通",
+      "summary": "12月18日，一辆辆满载出口沃柑和进口甘蔗的货运车辆顺利驶入广西崇左市大新县硕龙口岸岩应通道，标志着中国岩应—越南板空货运通道开通运行。硕龙口岸实现“客货分流、双通道并行”通关新格局。岩应通道位于硕龙镇岩应村，与越南高平省里国乡对接，是硕龙口岸扩大开放的重要配套货运专用通道。硕龙口岸作为国际性开放公路客货运输口岸，实行“硕龙通道为人员和客运车辆通行通道、岩应通道为货物和货运车辆通行通道”专业化分工模式，进一步优化通关流程、提升跨境物流效率。该通道开通后，将有效分流跨境货运车流，大幅缩短跨境货物运输里程、降低企业物流成本，畅通新材料设备、特色农产品等出口渠道，便利东盟各类进口物资落地加工。同时，有力带动边民互市贸易、跨境物流、沿边加工产业发展，持续激活口岸经济活力。下一步，大新县将扎实推动“口岸活县”战略，持续完善岩应通道联检配套设施，持续优化通关服务，健全跨境物流体系，推动通道优势加速转化为产业优势、开放优势，全力打造面向东盟的沿边开放新高地，以口岸经济赋能兴边富民、稳边固边。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058252.shtml",
+      "published": "Fri, 18 Dec 2026 14:49:09 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "逆矩阵联合芯联、中晶新源发布芯片设计框架PhysisSilicon",
+      "summary": "世界模型企业逆矩阵发布下一代AI for ChipDesign框架PhysisSilicon，将世界模型引入功率半导体器件设计与仿真流程。据介绍，基于与芯联、中晶新源的合作，该框架使SGT功率器件的仿真比导通电阻降低51.7%，约20小时的自主迭代对标行业20年性能进展，推动芯片器件设计从仿真验证走向实际制造。（科创板日报）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058242.shtml",
+      "published": "Fri, 18 Dec 2026 14:48:22 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "伊拉克总理：将不再允许民兵武装派别独立存在",
+      "summary": "当地时间12月18日，据伊拉克总理媒体办公室声明，伊拉克总理兼武装部队总司令扎伊迪在巴比伦省北部主持安全会议时说，今后将不再允许民兵武装派别独立存在，所有民兵武装派别相关人员都将纳入“人民动员组织”，服从伊武装部队总司令的命令。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058183.shtml",
+      "published": "Fri, 18 Dec 2026 14:41:06 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+      "summary": "12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261218/c683058139.shtml",
+      "published": "Fri, 18 Dec 2026 14:36:01 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "美股开盘：美股三大指数涨跌不一",
+      "summary": "美股三大指数涨跌不一，标普500指数涨0.1%，道指涨0.47%，纳指跌0.12%。大型科技股方面，微软涨1.47%，Meta涨1.35%。中概股方面，阿里巴巴跌1.09%。",
+      "link": "https://news.10jqka.com.cn/20261218/c683058116.shtml",
+      "published": "Fri, 18 Dec 2026 14:32:23 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备 - 财联社",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kb1FwX1pRTjhTVGc0VzZQUkhPTTJSRFJlU2xtX1lHaUMzd0ZrTmotbnJsdE1xc29zZ3hveEVhTHhlWXNMbG5oOA?oc=5\" target=\"_blank\">长鑫产业布局再落一子！旗下直投平台拟5000万元投资存储测试设备</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Kb1FwX1pRTjhTVGc0VzZQUkhPTTJSRFJlU2xtX1lHaUMzd0ZrTmotbnJsdE1xc29zZ3hveEVhTHhlWXNMbG5oOA?oc=5",
+      "published": "Fri, 18 Dec 2026 15:37:00 GMT"
+    },
+    {
+      "source": "华尔街见闻",
+      "title": "比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险 - 富途牛牛",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxONGlzRTJaNzA0WllfUlR4WVJxUVJ3MFVqSkM4YlB4WHFmNUJxR19fNTMwUTNxOHFobmtscnNtUF9BaEsxRU1pVzRxQlprbWxUY2pjM3gxVHkwQ0dPVk5ZaEpmY0NIX1VsbHBpcHQwZXc5X1VTa3JGcjh2dTFFSERNVEpYS2dyNG10SG1pWmRMSEtJTWdTRGpRSXFB?oc=5\" target=\"_blank\">比特币跌破4.4万美元，加密概念股集体重挫，花旗警告量子计算和休眠钱包风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">富途牛牛</font>",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGlzRTJaNzA0WllfUlR4WVJxUVJ3MFVqSkM4YlB4WHFmNUJxR19fNTMwUTNxOHFobmtscnNtUF9BaEsxRU1pVzRxQlprbWxUY2pjM3gxVHkwQ0dPVk5ZaEpmY0NIX1VsbHBpcHQwZXc5X1VTa3JGcjh2dTFFSERNVEpYS2dyNG10SG1pWmRMSEtJTWdTRGpRSXFB?oc=5",
+      "published": "Fri, 18 Dec 2026 15:40:11 GMT"
     },
     {
       "source": "第一财经",
-      "title": "布伦特原油期货涨幅扩大至1% - 第一财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE53eFhZeHhpTkV0aTVFNm41U2l1RnJ6SEZkSUNVaUdPTklWbjF1VHoyVFR6U01qNU1tTEdwekNBZ0RaRktUUFVKQWQ0NjFYdGRnaUpj?oc=5\" target=\"_blank\">布伦特原油期货涨幅扩大至1%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53eFhZeHhpTkV0aTVFNm41U2l1RnJ6SEZkSUNVaUdPTklWbjF1VHoyVFR6U01qNU1tTEdwekNBZ0RaRktUUFVKQWQ0NjFYdGRnaUpj?oc=5",
-      "published": "Fri, 18 Dec 2026 15:39:16 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "2026-12-18 中国财经60分 - 第一财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NZnVmdXFocks0bmE3WlFSb1RCY2NoMHRsdmU3cUpGcUhfSjFuUjNiOFp1MlpSemxRVngyc2dIWWpRbjNJQ2ZuV0ExSnhkOGZVN2U1Rg?oc=5\" target=\"_blank\">2026-12-18 中国财经60分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">第一财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NZnVmdXFocks0bmE3WlFSb1RCY2NoMHRsdmU3cUpGcUhfSjFuUjNiOFp1MlpSemxRVngyc2dIWWpRbjNJQ2ZuV0ExSnhkOGZVN2U1Rg?oc=5",
-      "published": "Fri, 18 Dec 2026 14:30:28 GMT"
+      "title": "宇通客车拟收购宇通商用车，新能源卡车业务将并入上市公司",
+      "summary": "<p>宇通客车拟以6.82亿元自有资金收购控股股东宇通集团所持宇通商用车100%股权。</p><p>宇通客车拟收购宇通商用车 100% 股权，将新能源卡车资产纳入上市公司体系。</p><p>12 月 18 日，宇通客车公告（600066.SH）称，拟以自有资金 6.82 亿元购买控股股东宇通集团所持宇通商用车 100% 股权。本次交易构成关联交易，不构成重大资产重组，无须提交股东会审议。完成交割后，宇通商用车将成为宇通客车全资子公司并纳入合并报表。</p><p>公告显示，宇通商用车成立于 2020 年 12 月，聚焦新能源重卡、轻卡赛道，主要面向牵引、自卸、搅拌等重卡场景，以及快递电商、商超配送、零担物流等轻卡场景；其子公司业务覆盖电池、电机、电控、充电桩等新能源关键零部件。</p><p>当前，新能源商用车正处于快速渗透阶段。第一商用车网交强险实销数据显示，2026 年 1—11 月，新能源重卡累计销售 31.7 万辆，同比增长 71%，渗透率为 43.1%；11 月单月销售 5.5 万辆，同比增长 98%，渗透率升至 68.9%。同期，新能源轻卡累计销售 21.1 万辆，同比增长 3",
+      "link": "https://www.yicai.com/news/103497776.html",
+      "published": "Fri, 18 Dec 2026 15:14:53 GMT"
     },
     {
       "source": "中国证券报",
@@ -80,6 +185,13 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUlVIVHl6SDVaSi1FeGtLTGFMWTNpTjVDNGFCQkJxUzViTmhJbVNBMFpyNThseFZCVXdWWll3SUkwNERRaUFtWDJNQ1RtOGdKQlNkTTlSMHhwSXJrc1dWTGVzTy04OFBzX1E?oc=5\" target=\"_blank\">牛市点线面_最新牛市点线面</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUlVIVHl6SDVaSi1FeGtLTGFMWTNpTjVDNGFCQkJxUzViTmhJbVNBMFpyNThseFZCVXdWWll3SUkwNERRaUFtWDJNQ1RtOGdKQlNkTTlSMHhwSXJrc1dWTGVzTy04OFBzX1E?oc=5",
       "published": "Fri, 18 Dec 2026 15:37:34 GMT"
+    },
+    {
+      "source": "龙虎榜数据",
+      "title": "A股涨跌互现，松江中山东路席位净买入7652.52万元居首丨游资风云 - 21财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkJPT0p1TkNwNTE5djZsUEhRYmxmZ280dEZOclBHdkNrQ0s3T1lIOGE4VC0zcDBzZ2dqY3hCMnJNb2txZFcxbHZtb0xrbEhFNEZQOWtmNlVXWWxyOFBfalV5LVJrc19wei04THg4T2hWQ19scmotRHhpRkVPRkU3QnpCNmhlUTh3N1kzQg?oc=5\" target=\"_blank\">A股涨跌互现，松江中山东路席位净买入7652.52万元居首丨游资风云</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkJPT0p1TkNwNTE5djZsUEhRYmxmZ280dEZOclBHdkNrQ0s3T1lIOGE4VC0zcDBzZ2dqY3hCMnJNb2txZFcxbHZtb0xrbEhFNEZQOWtmNlVXWWxyOFBfalV5LVJrc19wei04THg4T2hWQ19scmotRHhpRkVPRkU3QnpCNmhlUTh3N1kzQg?oc=5",
+      "published": "Fri, 18 Dec 2026 14:54:00 GMT"
     }
   ]
 }
