@@ -1,9 +1,58 @@
 {
   "date": "2026-12-24",
   "hour": "04",
-  "total": 12,
-  "fetched_at": "2026-12-24T04:01:18.069825+08:00",
+  "total": 19,
+  "fetched_at": "2026-12-24T04:17:23.166377+08:00",
   "news": [
+    {
+      "source": "东方财富",
+      "title": "股市必读：信通电子新发布《招商证券股份有限公司关于山东信通电子股份有限公司2026年度持续督导工作现场检查报告》 - 财富号",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1OajdSYWQwR1BaQmVzd0J4a2liNlViTVMzV0JTaEMzVWpRSFo4OHVKQU51UFJuNmM3MUl5MzZ4dy04MXRvSVpuSS01V3Y1Mm1HZGNCaVZHRWtfTW9jczdHNlJkRWRwR0VvbG9j?oc=5\" target=\"_blank\">股市必读：信通电子新发布《招商证券股份有限公司关于山东信通电子股份有限公司2026年度持续督导工作现场检查报告》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OajdSYWQwR1BaQmVzd0J4a2liNlViTVMzV0JTaEMzVWpRSFo4OHVKQU51UFJuNmM3MUl5MzZ4dy04MXRvSVpuSS01V3Y1Mm1HZGNCaVZHRWtfTW9jczdHNlJkRWRwR0VvbG9j?oc=5",
+      "published": "Wed, 23 Dec 2026 18:56:00 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "纽约期金站上3630美元/盎司",
+      "summary": "纽约期金站上3630美元/盎司，日内涨0.63%。",
+      "link": "https://news.10jqka.com.cn/20261224/c683208371.shtml",
+      "published": "Wed, 23 Dec 2026 20:16:34 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "联大任命波拉德为代理秘书长",
+      "summary": "当地时间12月23日下午，北京时间今天（12月24日）凌晨，第81届联合国大会通过决议，任命凯瑟琳·波拉德为联合国代理秘书长，任期2027年1月1日至2月28日。决议强调，遴选和任命下一任秘书长的程序将继续进行。(CCTV国际时讯)",
+      "link": "https://news.10jqka.com.cn/20261224/c683208370.shtml",
+      "published": "Wed, 23 Dec 2026 20:16:30 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "秘鲁泥石流冲击公路死亡人数升至54人",
+      "summary": "秘鲁普诺省应急行动中心当地时间23日通报，初步统计显示秘鲁南部普诺省21日晚发生的泥石流冲击公路事故遇难人数已升至54人，事故还造成超60人失踪、60人受伤。据悉，现场仍有大量泥浆和废墟待清理，预计死亡人数还会增加。普诺省应急行动中心负责人约翰·卡马当天早些时候接受采访时说，当地泥浆堆积高度达2至2.5米，清理和恢复工作将需要一两周时间。秘鲁总统藤森庆子22日下午在社交媒体发文向事故遇难者家庭表示慰问，她表示应急救援队伍仍在持续开展搜寻和救援工作，政府已部署重型机械，以恢复道路通行。据了解，事发时，泥石流将公路上的车辆冲出约150米，受灾车辆包括两家运输公司的城际客运巴士、轿车和小型客车等。近期秘鲁多地持续遭遇强降雨，部分区域发生洪水、泥石流和山体滑坡等灾害。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261224/c683208366.shtml",
+      "published": "Wed, 23 Dec 2026 20:16:11 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "纳斯达克100指数涨幅扩大至1%",
+      "summary": "纳斯达克100指数涨幅扩大至1%。",
+      "link": "https://news.10jqka.com.cn/20261224/c683208365.shtml",
+      "published": "Wed, 23 Dec 2026 20:15:41 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "乌拉圭央行将基准利率上调25个基点，由6%升至6.25%",
+      "summary": "乌拉圭央行将基准利率上调25个基点，由6%升至6.25%。",
+      "link": "https://news.10jqka.com.cn/20261224/c683208357.shtml",
+      "published": "Wed, 23 Dec 2026 20:08:32 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "阿富汗称对巴基斯坦实施报复性空袭",
+      "summary": "阿富汗国防部24日凌晨在社交媒体发文说，为回应巴基斯坦军方对阿富汗帕克提卡省巴尔马尔地区的轰炸，阿富汗军方23日晚对巴基斯坦开伯尔－普什图省北瓦济里斯坦地区发动报复性空袭，有人员在空袭中伤亡。(新华社)",
+      "link": "https://news.10jqka.com.cn/20261224/c683208349.shtml",
+      "published": "Wed, 23 Dec 2026 20:07:56 GMT"
+    },
     {
       "source": "同花顺",
       "title": "伦敦股市23日上涨",
