@@ -1,9 +1,149 @@
 {
   "date": "2026-12-26",
   "hour": "08",
-  "total": 15,
-  "fetched_at": "2026-12-26T08:01:11.209185+08:00",
+  "total": 39,
+  "fetched_at": "2026-12-26T08:55:30.748185+08:00",
   "news": [
+    {
+      "source": "新浪财经",
+      "title": "2026年A股结构性特征凸显 红利赛道跑赢市场 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5uYmVYTHZiOVNvS2xEdHlnbkFCOUM2eldiTFgxMWVMYkhmOVhPd2dMVmpaaFRfVFRleFNrUVZ1NHZLTVp3c1pLQUdFWHpXNnp5QmdNX3ZZQXNUbW80ZGU1YV93cWF3eDg3LTcxZWEtbW9ZQnE0WVJwZw?oc=5\" target=\"_blank\">2026年A股结构性特征凸显 红利赛道跑赢市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uYmVYTHZiOVNvS2xEdHlnbkFCOUM2eldiTFgxMWVMYkhmOVhPd2dMVmpaaFRfVFRleFNrUVZ1NHZLTVp3c1pLQUdFWHpXNnp5QmdNX3ZZQXNUbW80ZGU1YV93cWF3eDg3LTcxZWEtbW9ZQnE0WVJwZw?oc=5",
+      "published": "Fri, 25 Dec 2026 23:56:57 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "嘉信 美国大盘股成长 ETF前十大重仓股占比60.942%，第一大重仓股为苹果 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFHcWpBc1BkRHIxVFZmTl9fRVVtVy1ma3FweHdRQlFrMjJ1WW9LUzRialRxOTdlX3pDc3NMN2ItUHdKWG9BLVVzQmRxdU5RZVJyOVp3ZDJsRmtvRHpVSjVoeUhPMGxhZUVMMTdlYlg5OF82S0lib0Y0OVpPVjJ2a0xsQ3NTam5Vc3hUZVdrdllFZ045MVJZ?oc=5\" target=\"_blank\">嘉信 美国大盘股成长 ETF前十大重仓股占比60.942%，第一大重仓股为苹果</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGFHcWpBc1BkRHIxVFZmTl9fRVVtVy1ma3FweHdRQlFrMjJ1WW9LUzRialRxOTdlX3pDc3NMN2ItUHdKWG9BLVVzQmRxdU5RZVJyOVp3ZDJsRmtvRHpVSjVoeUhPMGxhZUVMMTdlYlg5OF82S0lib0Y0OVpPVjJ2a0xsQ3NTam5Vc3hUZVdrdllFZ045MVJZ?oc=5",
+      "published": "Fri, 25 Dec 2026 23:20:07 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "休闲娱乐股ETF前十大重仓股占比45.6348%，第一大重仓股为Live Nation Entertainment - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUJYajJrQW12alZ1ZlNXb1dzdG9ERDlFRHBYb2dWMlJlMnBwOU9XWkh2MlQwemt1OVUydnNKU3hUVmlLd3RCbGhDX25SbUpjRFkwbVZJYTN0MWtOeGFaZ0hadUhXNE5zSjUzWnpCSUsyeGc1eDVfN0gtbWJuaDlhR01taEN5QVpHdzBBN3lmOXVBU0JTaFBN?oc=5\" target=\"_blank\">休闲娱乐股ETF前十大重仓股占比45.6348%，第一大重仓股为Live Nation Entertainment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUJYajJrQW12alZ1ZlNXb1dzdG9ERDlFRHBYb2dWMlJlMnBwOU9XWkh2MlQwemt1OVUydnNKU3hUVmlLd3RCbGhDX25SbUpjRFkwbVZJYTN0MWtOeGFaZ0hadUhXNE5zSjUzWnpCSUsyeGc1eDVfN0gtbWJuaDlhR01taEN5QVpHdzBBN3lmOXVBU0JTaFBN?oc=5",
+      "published": "Fri, 25 Dec 2026 23:17:45 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "DDFL前十大重仓股占比99.9999%，第一大重仓股为Vanguard S&P 500 ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW9LZkNXNFZDWUhDS3RQSXBkNW5UMkVycXQ4WkJ3YTB4Y0dkRkptTWVlZkhhMTltYktWeUdQX2RGc1RNNWJmall4cmdDeEI2QmsyeThmb2pkMmVTaDREd21pZW1fNmRZcDhNTEF4Q0t0dGRuYmQtQVJ4U2JTN2ZyaFBaMWdDYktzZEh0WVRfbmNCZ3Z0TVFJ?oc=5\" target=\"_blank\">DDFL前十大重仓股占比99.9999%，第一大重仓股为Vanguard S&amp;P 500 ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW9LZkNXNFZDWUhDS3RQSXBkNW5UMkVycXQ4WkJ3YTB4Y0dkRkptTWVlZkhhMTltYktWeUdQX2RGc1RNNWJmall4cmdDeEI2QmsyeThmb2pkMmVTaDREd21pZW1fNmRZcDhNTEF4Q0t0dGRuYmQtQVJ4U2JTN2ZyaFBaMWdDYktzZEh0WVRfbmNCZ3Z0TVFJ?oc=5",
+      "published": "Fri, 25 Dec 2026 23:05:04 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "MRSK前十大重仓股占比99.9999%，第一大重仓股为iShares Core S&P 500 ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPbkktN3RkRFNaOThGcS1rSmV3MjJUbmRLS0lPY3RRbExsTmJyWk51a0twcEM4S0VDYmNwUHd2TDg5RVIxVjhYaGw2OVNQd0FOQzcya2t0UUEwUlhFVk95b3JVOWExYTFhby1Ia3d1NEtZSXhTS2NseTlNSW5BYWE4dXpfUGt4c1RNUVF0NFFGTlByOXYyUGpN?oc=5\" target=\"_blank\">MRSK前十大重仓股占比99.9999%，第一大重仓股为iShares Core S&amp;P 500 ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbkktN3RkRFNaOThGcS1rSmV3MjJUbmRLS0lPY3RRbExsTmJyWk51a0twcEM4S0VDYmNwUHd2TDg5RVIxVjhYaGw2OVNQd0FOQzcya2t0UUEwUlhFVk95b3JVOWExYTFhby1Ia3d1NEtZSXhTS2NseTlNSW5BYWE4dXpfUGt4c1RNUVF0NFFGTlByOXYyUGpN?oc=5",
+      "published": "Fri, 25 Dec 2026 23:15:42 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "Global X Brazil Mid Cap ETF前十大重仓股占比69.3461%，第一大重仓股为巴西石油公司 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05ITFJ6NU1wQTBZMlJvWjRPd3hPT3FlcjZCV1BjSDBmdnZoOG53Y0IzMkpweXRhLTY2eS0tNEdoa21PeTZvVzZuR2NlQVktbm11dDg5SGpncmh0YjByTG8xVWJCN1phSl9PVUxqTlpTWGcwcWxYMmliTlAyNzhWT09OM1FYYkNEamVyTmE0SGVmNE0zREJv?oc=5\" target=\"_blank\">Global X Brazil Mid Cap ETF前十大重仓股占比69.3461%，第一大重仓股为巴西石油公司</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05ITFJ6NU1wQTBZMlJvWjRPd3hPT3FlcjZCV1BjSDBmdnZoOG53Y0IzMkpweXRhLTY2eS0tNEdoa21PeTZvVzZuR2NlQVktbm11dDg5SGpncmh0YjByTG8xVWJCN1phSl9PVUxqTlpTWGcwcWxYMmliTlAyNzhWT09OM1FYYkNEamVyTmE0SGVmNE0zREJv?oc=5",
+      "published": "Fri, 25 Dec 2026 23:03:00 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "意大利ETF-iShares MSCI前十大重仓股占比74.9299%，第一大重仓股为Unicredit, SpA ORD - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHNEN3NwQ2dYRGg2QTNWMjlnb3dsWlRnQ3VrS05xVTkyZFZJNU0zQ0ZWX1hhMU1RMXRXVzJTVm1mdG9RVWp6a0FpQVNZbTN5WFNwSkJmV1d1ZnJ4eFUtYmtHZXlvS2FraWlGSFFlUHJPdU1aaTZWUFhTVzlhU3hUcGplUjkxZ1V0QlpIdVdySHRhZ2RTako4?oc=5\" target=\"_blank\">意大利ETF-iShares MSCI前十大重仓股占比74.9299%，第一大重仓股为Unicredit, SpA ORD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHNEN3NwQ2dYRGg2QTNWMjlnb3dsWlRnQ3VrS05xVTkyZFZJNU0zQ0ZWX1hhMU1RMXRXVzJTVm1mdG9RVWp6a0FpQVNZbTN5WFNwSkJmV1d1ZnJ4eFUtYmtHZXlvS2FraWlGSFFlUHJPdU1aaTZWUFhTVzlhU3hUcGplUjkxZ1V0QlpIdVdySHRhZ2RTako4?oc=5",
+      "published": "Fri, 25 Dec 2026 23:08:28 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "GHTA前十大重仓股占比65.5374%，第一大重仓股为Vanguard Information Technology ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJMVXZLejVvOEd5dDhMcnRJX1J1QXZDZHRmTGRQVk53cEhvR2VsRTMyWlJLcTluU2NNYU1OZ3VjYzNQZWhCZFZ2aTFPOE5ZZHJaeGx5Z1hKcjlfRmQwWVNPLXdPYlFqakFiOWxYNWJmbTEtZy1EQ1h3bFZIbnVWN0tFbWI0R3NUc1lhZ2VQamVxbFNLQWdz?oc=5\" target=\"_blank\">GHTA前十大重仓股占比65.5374%，第一大重仓股为Vanguard Information Technology ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJMVXZLejVvOEd5dDhMcnRJX1J1QXZDZHRmTGRQVk53cEhvR2VsRTMyWlJLcTluU2NNYU1OZ3VjYzNQZWhCZFZ2aTFPOE5ZZHJaeGx5Z1hKcjlfRmQwWVNPLXdPYlFqakFiOWxYNWJmbTEtZy1EQ1h3bFZIbnVWN0tFbWI0R3NUc1lhZ2VQamVxbFNLQWdz?oc=5",
+      "published": "Fri, 25 Dec 2026 23:10:33 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "POWERSHARES EXCHANGE-TRADED FUND前十大重仓股占比43.508%，第一大重仓股为Novartis AG ORD - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxON3pDamM3cUZGSnh2aHRoQThDdmdRTlpHazVMTGRhSWFqMWRTZkpIdmRROHl5MDd2amZwYkpkZ2lHWEpoWU5aMWM3UFNVUkJQTVdSWUhXQ01uTmRrQ05laEh4NzBrNzdaZEN2MmMyR3JxMEdoYXhOcm9pYzlCaU8xYVJ3aDZpN29TWHVGX1B6MVhuS2hBQ1Nr?oc=5\" target=\"_blank\">POWERSHARES EXCHANGE-TRADED FUND前十大重仓股占比43.508%，第一大重仓股为Novartis AG ORD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3pDamM3cUZGSnh2aHRoQThDdmdRTlpHazVMTGRhSWFqMWRTZkpIdmRROHl5MDd2amZwYkpkZ2lHWEpoWU5aMWM3UFNVUkJQTVdSWUhXQ01uTmRrQ05laEh4NzBrNzdaZEN2MmMyR3JxMEdoYXhOcm9pYzlCaU8xYVJ3aDZpN29TWHVGX1B6MVhuS2hBQ1Nr?oc=5",
+      "published": "Fri, 25 Dec 2026 23:12:47 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "LOTI前十大重仓股占比54.2115%，第一大重仓股为JPMorgan Income ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHF0TzFHcW9ucFJ3ck1EbndUclFyZnRwOUp3ZnhDLWhna1dQb1RRZ01CMTVnQW1XVTlpQ0JfTUJFMUNRcHloZ0hiTjBYSFB3RnJvdWhwaVZqcUNtakVRV3B1TUFmOWRpMllHdkRvOFJqMlRVUlVtUHpZZF9sSE1tSmVmY1FlV05JRU9TYXVnOWVBQXlOSDNZ?oc=5\" target=\"_blank\">LOTI前十大重仓股占比54.2115%，第一大重仓股为JPMorgan Income ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHF0TzFHcW9ucFJ3ck1EbndUclFyZnRwOUp3ZnhDLWhna1dQb1RRZ01CMTVnQW1XVTlpQ0JfTUJFMUNRcHloZ0hiTjBYSFB3RnJvdWhwaVZqcUNtakVRV3B1TUFmOWRpMllHdkRvOFJqMlRVUlVtUHpZZF9sSE1tSmVmY1FlV05JRU9TYXVnOWVBQXlOSDNZ?oc=5",
+      "published": "Fri, 25 Dec 2026 23:14:44 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "SPYT前十大重仓股占比99.9999%，第一大重仓股为iShares Core S&P 500 ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQZi1NQ2V0cFBjVVpXT2pVQ3dlMWNHOGU0Q3FTTmFFSm9mdlhuTG1xRENwcTViQnNJdkVBazNaVlEzNXNYck9jV3NjeHRuOEFlZHJRWXlVcWpfclpwdVBUREpGT1Q4VDlWVTJyYzloS2NPUDh4WkNrX0UyNjFlbzlvRm56eWNFbWJjaGdhajZYXy1nT01nc1RN?oc=5\" target=\"_blank\">SPYT前十大重仓股占比99.9999%，第一大重仓股为iShares Core S&amp;P 500 ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZi1NQ2V0cFBjVVpXT2pVQ3dlMWNHOGU0Q3FTTmFFSm9mdlhuTG1xRENwcTViQnNJdkVBazNaVlEzNXNYck9jV3NjeHRuOEFlZHJRWXlVcWpfclpwdVBUREpGT1Q4VDlWVTJyYzloS2NPUDh4WkNrX0UyNjFlbzlvRm56eWNFbWJjaGdhajZYXy1nT01nc1RN?oc=5",
+      "published": "Fri, 25 Dec 2026 23:21:11 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "巴西ETF-iShares MSCI前十大重仓股占比57.1241%，第一大重仓股为Nu Holdings Ltd. ORD - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlYtZTVyYmt0QUdhVUpvYm5PeXlYMlI1T0lKckZRcVQ4THZGLVV4dFpiRVVEUHRqcXE3OXJBQnR6UU5uMGdiTTVuNk1oSDBCY2I0aFpkLU1vT1FQWUlpMzhaaGhHeHpZdG5zWlFqMnQzeFN1Y3N6YUFzb0YxcVpvTUVnMllfWXE2S0Z3VDBocE4wOEhLZlZR?oc=5\" target=\"_blank\">巴西ETF-iShares MSCI前十大重仓股占比57.1241%，第一大重仓股为Nu Holdings Ltd. ORD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSlYtZTVyYmt0QUdhVUpvYm5PeXlYMlI1T0lKckZRcVQ4THZGLVV4dFpiRVVEUHRqcXE3OXJBQnR6UU5uMGdiTTVuNk1oSDBCY2I0aFpkLU1vT1FQWUlpMzhaaGhHeHpZdG5zWlFqMnQzeFN1Y3N6YUFzb0YxcVpvTUVnMllfWXE2S0Z3VDBocE4wOEhLZlZR?oc=5",
+      "published": "Fri, 25 Dec 2026 23:08:30 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "XLEM前十大重仓股占比99.9999%，第一大重仓股为State Street Energy Select Sector SPDR ETFA - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPa09nSjJMV2pRQ1BzWEE1dDY5d09WWmhvdExuTjlzNnByTWtlY2p1dmg3VVJ1eG1QcXI4eS1Fc0dVOENHcnNUb3lBa1g3ekJybDFSbXp0aHJNeWdUNEdVWHduemVYVE1OVnpWNllHQUtuR2VaNF84ZUZvaUxVV0NTVjA2ZHNtXzk4QmxQYkpuRUxaWEJSY2hF?oc=5\" target=\"_blank\">XLEM前十大重仓股占比99.9999%，第一大重仓股为State Street Energy Select Sector SPDR ETFA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa09nSjJMV2pRQ1BzWEE1dDY5d09WWmhvdExuTjlzNnByTWtlY2p1dmg3VVJ1eG1QcXI4eS1Fc0dVOENHcnNUb3lBa1g3ekJybDFSbXp0aHJNeWdUNEdVWHduemVYVE1OVnpWNllHQUtuR2VaNF84ZUZvaUxVV0NTVjA2ZHNtXzk4QmxQYkpuRUxaWEJSY2hF?oc=5",
+      "published": "Fri, 25 Dec 2026 23:24:46 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "新兴高息股ETF前十大重仓股占比23.0956%，第一大重仓股为China Construction Bank Corp ORD - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzVuU0xxNWNpUUhMU1ZaaEdJV193TG9KNThrbjVZRnRBem1QZGhfZ2NqYkZsSk5tVVRQcGtFOU9lQWp1Yk83QzVEck9tT3dZUThrQ2ZndFlIVElSR0s1cUpkMi1kRWx4cDhTWmJvcTBGYURudU85NnZtZDU2Z2RXUWxKNkh4bEk2QWhjSWRQaktKRkhqcjJn?oc=5\" target=\"_blank\">新兴高息股ETF前十大重仓股占比23.0956%，第一大重仓股为China Construction Bank Corp ORD</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzVuU0xxNWNpUUhMU1ZaaEdJV193TG9KNThrbjVZRnRBem1QZGhfZ2NqYkZsSk5tVVRQcGtFOU9lQWp1Yk83QzVEck9tT3dZUThrQ2ZndFlIVElSR0s1cUpkMi1kRWx4cDhTWmJvcTBGYURudU85NnZtZDU2Z2RXUWxKNkh4bEk2QWhjSWRQaktKRkhqcjJn?oc=5",
+      "published": "Fri, 25 Dec 2026 23:05:16 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "iShares Currency Hedged MSCI Emerging Markets ETF前十大重仓股占比101.6818%，第一大重仓股为iShares MSCI Emerging Markets ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmNPNXZGNUlfSXE1TlBmR0NEMC1rZnNqQXBwb0NhQWlPWWZfQUdVaW5DdV9aMVQwRmdqV3FpNjVITldDRi1pdE5yQ18ycEpMY3FxNmhLeHRPdWdvbEE1c05EREZFclNRNEdocndKcjZDbjloR0NMckJnakFFTVZFb2NKdlBKdkF4eUJjaEhVamd3d2JzUmc0?oc=5\" target=\"_blank\">iShares Currency Hedged MSCI Emerging Markets ETF前十大重仓股占比101.6818%，第一大重仓股为iShares MSCI Emerging Markets ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmNPNXZGNUlfSXE1TlBmR0NEMC1rZnNqQXBwb0NhQWlPWWZfQUdVaW5DdV9aMVQwRmdqV3FpNjVITldDRi1pdE5yQ18ycEpMY3FxNmhLeHRPdWdvbEE1c05EREZFclNRNEdocndKcjZDbjloR0NMckJnakFFTVZFb2NKdlBKdkF4eUJjaEhVamd3d2JzUmc0?oc=5",
+      "published": "Fri, 25 Dec 2026 23:11:25 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "URSP前十大重仓股占比143.248%，第一大重仓股为Bank of America NA/S&P 500 Equal Weight Index TRS - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQRW0tQjM2c0NrQktmVlVXVE95M1gxUmxUbnc1cjV6eXN0NEp4NDl2alpNQmpjcWNSd19KX3FtSmEzS1ZYWndMWnlsX2Z2RUVxeFllenNDSVNXVDhCTm03MDRMenJ2STBPRWFYX0NOeG9temdzR29meEt4aS1JVFRidFpsZWxWOU4zYU1ranRWaGlKMTNjNFBr?oc=5\" target=\"_blank\">URSP前十大重仓股占比143.248%，第一大重仓股为Bank of America NA/S&amp;P 500 Equal Weight Index TRS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRW0tQjM2c0NrQktmVlVXVE95M1gxUmxUbnc1cjV6eXN0NEp4NDl2alpNQmpjcWNSd19KX3FtSmEzS1ZYWndMWnlsX2Z2RUVxeFllenNDSVNXVDhCTm03MDRMenJ2STBPRWFYX0NOeG9temdzR29meEt4aS1JVFRidFpsZWxWOU4zYU1ranRWaGlKMTNjNFBr?oc=5",
+      "published": "Fri, 25 Dec 2026 23:22:49 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "iShares Russell 2500 ETF前十大重仓股占比77.4619%，第一大重仓股为iShares Russell 2000 ETF - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2U0Nk9yZWJlYUVlLUFGQy1mdDVCU3ZPTzJZZzcyZFlrZ3FjTVRpVnlKNml1TkpqaURCNlBWOEMzQkUxU2o1YjM0UHVtTk9URUdZUldrbVBRRllGRWpwQzZrWTh2Mkd2Rk5kRGJUdkZTR1Y4QjgxV2pZeWpJMS1XUXptWmZQRzM5WjZnY1U0LUxtMlJNUjlz?oc=5\" target=\"_blank\">iShares Russell 2500 ETF前十大重仓股占比77.4619%，第一大重仓股为iShares Russell 2000 ETF</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2U0Nk9yZWJlYUVlLUFGQy1mdDVCU3ZPTzJZZzcyZFlrZ3FjTVRpVnlKNml1TkpqaURCNlBWOEMzQkUxU2o1YjM0UHVtTk9URUdZUldrbVBRRllGRWpwQzZrWTh2Mkd2Rk5kRGJUdkZTR1Y4QjgxV2pZeWpJMS1XUXptWmZQRzM5WjZnY1U0LUxtMlJNUjlz?oc=5",
+      "published": "Fri, 25 Dec 2026 23:20:37 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "FRANKLIN LIBERTY SYSTEMATIC STYLE PREMIA ETF前十大重仓股占比156.6441%，第一大重仓股为CA 10YR BND MAR7 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkdmTTRVS050VmdDQ1Q0UFNuV1BFLWwxTGVtNjExLVNpcmI5d1laRUVuUnBOd1NhZFlkNjJZS2t1U0I2cDViaUVMWU9hSE92VGE5S3R0el8wV191YzNRMXBpU18wSHkwcjRNWU8xeC1xSnVmNFEtYW9xMjYxcHZLTk5BNHpCaDN0Q0Y4RVF3TGdORGxCOGVr?oc=5\" target=\"_blank\">FRANKLIN LIBERTY SYSTEMATIC STYLE PREMIA ETF前十大重仓股占比156.6441%，第一大重仓股为CA 10YR BND MAR7</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkdmTTRVS050VmdDQ1Q0UFNuV1BFLWwxTGVtNjExLVNpcmI5d1laRUVuUnBOd1NhZFlkNjJZS2t1U0I2cDViaUVMWU9hSE92VGE5S3R0el8wV191YzNRMXBpU18wSHkwcjRNWU8xeC1xSnVmNFEtYW9xMjYxcHZLTk5BNHpCaDN0Q0Y4RVF3TGdORGxCOGVr?oc=5",
+      "published": "Fri, 25 Dec 2026 23:09:30 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "ESOTERICA NEXTG ECONOMY ETF前十大重仓股占比63.8353%，第一大重仓股为亚马逊 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNaENJVDQ0alFXa0VvS0FVbWJlbkZZS01sbTV5bnI1STBaQTRWbGU3ejVJUHlVOGZfTFNIRDF1TTJod3o4c1RpanZndDBEbEFPNFFwb283cWJjeXJIa3hoTVVZTlYxbGhxV0NtYUd4TlRQR1ZPOEJ6RU0tM1cwdzFxNVkzakxIWTVwVE5fLVJuLXg1OGk5Z3pJ?oc=5\" target=\"_blank\">ESOTERICA NEXTG ECONOMY ETF前十大重仓股占比63.8353%，第一大重仓股为亚马逊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaENJVDQ0alFXa0VvS0FVbWJlbkZZS01sbTV5bnI1STBaQTRWbGU3ejVJUHlVOGZfTFNIRDF1TTJod3o4c1RpanZndDBEbEFPNFFwb283cWJjeXJIa3hoTVVZTlYxbGhxV0NtYUd4TlRQR1ZPOEJ6RU0tM1cwdzFxNVkzakxIWTVwVE5fLVJuLXg1OGk5Z3pJ?oc=5",
+      "published": "Fri, 25 Dec 2026 23:24:30 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "AFLR前十大重仓股占比37.129%，第一大重仓股为大峡谷教育 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPWG9OUnFGY0JNNjdMRVFpUm1kc3loRVJjSXpvX19jSWJvdUN6cGxuaUVJc3BWdlhfMTUzREZ3dXJDS1kzSEVnTTYzM081TGhiT2YwNk1qc2ttaThYTFNxUHhmaVZaVUNDUzVLaTVCMTZwcTZ4dDBHN1pmZERma3dCR1MxWi1Wa21pUDVxbUR1N1JYcVBEcUlV?oc=5\" target=\"_blank\">AFLR前十大重仓股占比37.129%，第一大重仓股为大峡谷教育</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWG9OUnFGY0JNNjdMRVFpUm1kc3loRVJjSXpvX19jSWJvdUN6cGxuaUVJc3BWdlhfMTUzREZ3dXJDS1kzSEVnTTYzM081TGhiT2YwNk1qc2ttaThYTFNxUHhmaVZaVUNDUzVLaTVCMTZwcTZ4dDBHN1pmZERma3dCR1MxWi1Wa21pUDVxbUR1N1JYcVBEcUlV?oc=5",
+      "published": "Fri, 25 Dec 2026 23:00:34 GMT"
+    },
     {
       "source": "东方财富",
       "title": "国内期交所同步下调有价证券保证金成本！手续费归零，国债折扣比率提至90% - 东方财富",
@@ -13,10 +153,10 @@
     },
     {
       "source": "东方财富",
-      "title": "【ETF观察】12月25日股票指数ETF净流入199.35亿元 - 财富号",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBwOGtBN0FSMmNQT29zV1o3a2NNbnZubmlkWWlPYks4NXNOWUlwdDk3SG5nNldjYUlGd3c4LW1EbU5PTWw2SHhQWnNZOFY2LWdTdlEwRTFlSi1ZV2htUE4xbnIwaXFOVGRUYTkw?oc=5\" target=\"_blank\">【ETF观察】12月25日股票指数ETF净流入199.35亿元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwOGtBN0FSMmNQT29zV1o3a2NNbnZubmlkWWlPYks4NXNOWUlwdDk3SG5nNldjYUlGd3c4LW1EbU5PTWw2SHhQWnNZOFY2LWdTdlEwRTFlSi1ZV2htUE4xbnIwaXFOVGRUYTkw?oc=5",
-      "published": "Fri, 25 Dec 2026 22:20:00 GMT"
+      "title": "艾图科技人形机器人落地太平鸟产线 单日可加工约1800件羽绒服 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pZXRGUGxNWmw5dmg4OUVkQlBmak00TUkxVWhuTVBNWHFsbzFRQndoMHE1cm0zQTRCMGk2V2NwbWk1ZDRNUUNTRW5aNm1JMnQ1THBSclROUU9QdHBpWXdyV1BBaw?oc=5\" target=\"_blank\">艾图科技人形机器人落地太平鸟产线 单日可加工约1800件羽绒服</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pZXRGUGxNWmw5dmg4OUVkQlBmak00TUkxVWhuTVBNWHFsbzFRQndoMHE1cm0zQTRCMGk2V2NwbWk1ZDRNUUNTRW5aNm1JMnQ1THBSclROUU9QdHBpWXdyV1BBaw?oc=5",
+      "published": "Sat, 26 Dec 2026 00:36:49 GMT"
     },
     {
       "source": "东方财富",
@@ -24,6 +164,90 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZ3JnWncxMVJEOVRRUFhIbWllN29NSzJIU0NKRkZ0VHJRbWViN2hqUi1YTDZRN3loVWtIekxCMFEtUXQ2RHplaklQTXBHX2Y4eUNWV21qV2JkdWppSEdaSVRhVXlwZw?oc=5\" target=\"_blank\">从展台演示走向实景作业 机器人产业商业化进程提速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZ3JnWncxMVJEOVRRUFhIbWllN29NSzJIU0NKRkZ0VHJRbWViN2hqUi1YTDZRN3loVWtIekxCMFEtUXQ2RHplaklQTXBHX2Y4eUNWV21qV2JkdWppSEdaSVRhVXlwZw?oc=5",
       "published": "Fri, 25 Dec 2026 23:26:15 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "昨日ETF资金整体净流入218.52亿元",
+      "summary": "据同花顺iFinD数据，2026年12月25日，ETF资金整体净流入218.52亿元，股票型净流入198.13亿元，宽基型净流入200.94亿元。当日ETF资金净流入榜单排名前3依次为：广发科创50ETF（588060）净流入80.33亿元，华夏沪深300ETF（510330）净流入76.13亿元，易方达创业板ETF（159915）净流入32.71亿元。",
+      "link": "https://news.10jqka.com.cn/20261226/c683302156.shtml",
+      "published": "Sat, 26 Dec 2026 00:51:03 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "北京印发“十五五”金融业发展规划 部署8方面30项任务",
+      "summary": "近日，《北京市“十五五”时期金融业发展规划》正式印发，《规划》立足北京金融业发展实际，聚焦八个方面系统部署了“十五五”时期北京金融业发展的30项重点任务。其中提到，健全现代金融市场体系。包括4项任务：积极发展多层次股权市场，加强北股交与新三板、新三板与北交所的衔接；强化债券市场融资功能，健全支撑首都战略需求的债券融资服务体系；更好发挥货币、外汇市场功能；稳步发展期货和衍生品市场。推动北京证券交易所深化改革。包括3项任务：推动优化发行上市制度；加快丰富产品体系；全面优化市场生态，营造良好市场氛围。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302151.shtml",
+      "published": "Sat, 26 Dec 2026 00:48:39 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "11月全国PM2.5平均浓度同比下降13.0%",
+      "summary": "记者今日获悉，11月，全国339个地级及以上城市PM2.5平均浓度为29.4微克/立方米，同比下降13.0%；PM10平均浓度为50微克/立方米，同比下降15.3%；O3平均浓度为90微克/立方米，同比下降6.2%；SO2平均浓度为8微克/立方米，同比持平；NO2平均浓度为21微克/立方米，同比下降16.0%；CO平均浓度为0.9毫克/立方米，同比持平。11月，全国339个地级及以上城市平均空气质量优良天数比例为88.9%，同比上升8.1个百分点；平均重度及以上污染天数比例为0.4%，同比下降0.3个百分点。由沙尘天气导致的平均超标天数比例为3.0%，其中重度及以上污染天数比例为0.2%。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302142.shtml",
+      "published": "Sat, 26 Dec 2026 00:46:54 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "供需缺口扩大 中国变压器企业订单火爆",
+      "summary": "中国变压器出海，正在经历难得的窗口期。新能源产业发展、算力中心建设、海外老旧设备更新，多重因素将全球变压器需求推到高点。据中国电力企业联合会披露的数据，我国面向算力中心的特种变压器订单排期紧张，不少订单已经排到一两年后。面对接踵而至的订单，中国变压器企业一边开足马力忙交付，一边加快把产能往前推——国内新增产线接连落地，海外工厂相继投产，一张排到2027年的产能时间表正在成形。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302102.shtml",
+      "published": "Sat, 26 Dec 2026 00:38:38 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "2026年A股结构性特征凸显 红利赛道成最大赢家",
+      "summary": "2026年接近尾声，A股市场年内先扬后抑，整体出现调整，主要指数不同程度下跌，上证指数、科创50指数在主要宽基指数中相对抗跌。从主要行业板块表现来看，据统计口径，若按照申万一级行业划分，年内多个板块出现不同程度调整，其中国防军工、美容护理、钢铁、电力设备等板块跌幅超过三成。红利赛道成为年内A股市场最大赢家，整体跑赢市场，其中银行板块整体涨幅超过10%。煤炭、公用事业等板块年内表现亦居于前列，相关板块防御性凸显。个股方面的分化更为明显。数据显示，年内A股市场合计有超过140只股票累计涨幅逾50%。从年内翻倍股所属行业来看，电子行业数量最多，机械设备、计算机、医药生物、建筑材料、汽车、纺织服饰等行业也较多。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302081.shtml",
+      "published": "Sat, 26 Dec 2026 00:32:42 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "本周125家A股上市公司接受机构调研 中际旭创最受青睐",
+      "summary": "本周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益，其中，恒锋工具涨39.59%；天融信8天4板，本周累计涨23.47%；麦加芯彩涨11.9%。热门调研标的方面，中际旭创接受百家以上机构投资者调研，华锐精密接受70家机构调研，TCL中环、威胜信息、中航重机、百利天恒等接受40家以上机构调研。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302071.shtml",
+      "published": "Sat, 26 Dec 2026 00:30:47 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "保险“开门红”激战正酣：大单频现 银保发力",
+      "summary": "保险业2027年“开门红”激战正酣。近日，记者自保险业内了解到，分红险是险企主推产品，保险代理人忙着跟进大额保单，银行渠道也在加紧对接高净值客户，竞争热度持续攀升。分析人士表示，存款利率持续走低，部分风险偏好较低的客户开始重视保险的长期储蓄、养老规划和财富传承功能。但随着银保渠道费用约束趋严，险企的服务、权益、长期价值等能力也受到了考验。 (上证报)",
+      "link": "https://news.10jqka.com.cn/20261226/c683302064.shtml",
+      "published": "Sat, 26 Dec 2026 00:28:17 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "南方气温将降至低点 新疆西藏局地有强降雪",
+      "summary": "今天（12月26日），随着寒潮南下影响，南方气温将降至本次过程的低点，长江中下游地区最高气温只有5℃上下，多地将刷新今年下半年来新低。明天，寒潮影响将趋于结束，南北方气温陆续回升。同时，今起三天我国大部地区雨雪稀少，新疆、西藏局地将有强降雪。",
+      "link": "https://news.10jqka.com.cn/20261226/c683302049.shtml",
+      "published": "Sat, 26 Dec 2026 00:24:41 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "经济大省密集部署2027年经济工作：扩内需 发展新质生产力",
+      "summary": "近期，广东、江苏、山东、浙江、四川、湖北、湖南、安徽、北京等经济大省相继召开会议，部署2027年经济工作。各省份普遍把“实施扩大内需战略”与“就业优先战略”摆在更加突出的位置；产业层面则以“人工智能（AI）+”为抓手，谋划加快构建现代产业体系，因地制宜发展新质生产力。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261226/c683302047.shtml",
+      "published": "Sat, 26 Dec 2026 00:24:28 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "航行警告 东海海域有火箭残骸掉落",
+      "summary": "据中国海事局网站消息，舟山海事局发布航行警告，12月26日19时40分至20时17分，东海部分海域有火箭残骸掉落，禁止驶入。",
+      "link": "https://news.10jqka.com.cn/20261226/c683302015.shtml",
+      "published": "Sat, 26 Dec 2026 00:15:57 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "扩内需政策持续加码 机构开始重新定价消费板块",
+      "summary": "近期，“扩内需”成为系列重要会议中的高频词，随着相关政策逐渐加码，其也越来越成为机构看好的后市投资主线之一。从近期机构调研上市公司情况看，数据显示，截至12月25日记者发稿时，周大生、飞亚达、学大教育、张家界、绝味食品等多家内需消费方向标的获得机构调研，关注度相对较高，如何应对行业变化、主营业务进展、在新兴行业的布局等话题被关注。就投资而言，业内人士认为，A股市场2027年的超额收益来自对市场大类风格的把握，具备估值低、预期低、仓位低特征的内需板块将成为全年最重要的胜负手，家电、食品饮料、黄金珠宝等行业的投资机遇值得重视。（中国证券报）",
+      "link": "https://news.10jqka.com.cn/20261226/c683300243.shtml",
+      "published": "Fri, 25 Dec 2026 23:58:36 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "前11月全国新注册机器人相关经营主体突破22.6万家",
+      "summary": "记者从全国组织机构统一社会信用代码数据服务中心获悉，今年前11个月，全国新注册机器人相关经营主体突破22.6万家，同比增长7.8%，产业发展基本面持续夯实。（经济日报）",
+      "link": "https://news.10jqka.com.cn/20261226/c683300242.shtml",
+      "published": "Fri, 25 Dec 2026 23:58:05 GMT"
     },
     {
       "source": "同花顺",
@@ -40,74 +264,18 @@
       "published": "Fri, 25 Dec 2026 23:15:24 GMT"
     },
     {
-      "source": "同花顺",
-      "title": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
-      "summary": "乌兹别克斯坦总统米尔济约耶夫25日在发表年度国情咨文时表示，乌方将继续致力于同上海合作组织密切合作。米尔济约耶夫向议会两院和全国人民发表这一讲话时说，乌方将继续本着睦邻友好、兄弟情谊、开放和互信的原则发展同中亚国家的关系，并将继续拓展同全球各地区主要国家的关系，同时继续致力于同联合国、上海合作组织、伊斯兰合作组织以及其他国际组织发展密切合作。米尔济约耶夫指出，乌兹别克斯坦明年将出任不结盟运动主席国，任期内将重点推动全球层面建设性对话，维护全球南方国家的利益。他还指出，“经济外交”仍然是乌外交政策和驻外使团工作的重要方向。有关乌国内发展，米尔济约耶夫提出未来10年将国内生产总值提高至4600亿美元、人均国内生产总值提高至1万美元的发展目标。他宣布2027年为乌兹别克斯坦“优质教育和先进科学年”。他还说，乌方将推动成立塔什干国际黄金交易所，使乌兹别克斯坦发展成为贵金属交易和金融服务中心。（央视新闻）",
-      "link": "https://news.10jqka.com.cn/20261226/c683300030.shtml",
-      "published": "Fri, 25 Dec 2026 22:49:44 GMT"
+      "source": "证券时报",
+      "title": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行 - 证券时报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lUkh3YjdmUklyRXVYSzMwZXFMTnhuLU9hRk9MRG0wSGNGU2lZcU9UdlZfQjMtWE1UY1Y3Q1JXTGtpN3pzSXZIWEJmWUh4UkJJekhoVnAxQS0zZ1Nj?oc=5\" target=\"_blank\">2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lUkh3YjdmUklyRXVYSzMwZXFMTnhuLU9hRk9MRG0wSGNGU2lZcU9UdlZfQjMtWE1UY1Y3Q1JXTGtpN3pzSXZIWEJmWUh4UkJJekhoVnAxQS0zZ1Nj?oc=5",
+      "published": "Sat, 26 Dec 2026 00:37:00 GMT"
     },
     {
-      "source": "同花顺",
-      "title": "秘鲁泥石流冲击公路死亡人数升至73人",
-      "summary": "据秘鲁媒体25日报道，秘鲁南部普诺省圣加班区21日晚发生的泥石流冲击公路事故已造成73人死亡、71人受伤。(新华社)",
-      "link": "https://news.10jqka.com.cn/20261226/c683300009.shtml",
-      "published": "Fri, 25 Dec 2026 22:44:23 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "美国想动欧洲的奶酪？意大利农民协会谴责美国“窃取农产品身份”",
-      "summary": "美国总统特朗普12月23日签署一项近千页的法案，其中有条款责令美国农业部协助贸易代表通过双边、多边谈判等方式，争取美国相关农产品或食品能在海外使用意大利火腿、法国卡蒙贝尔奶酪和布里奶酪、德国黑森林火腿和十月节啤酒等欧洲知名产品名称。欧洲食品生产商24日谴责这项法案。意大利农民协会谴责美国将“窃取意大利和欧洲农产品身份”的行为合法化。（环球时报）",
-      "link": "https://news.10jqka.com.cn/20261226/c683299930.shtml",
-      "published": "Fri, 25 Dec 2026 22:31:31 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "伊拉克武装组织称袭击美军驻科威特基地",
-      "summary": "伊拉克什叶派武装组织“真主旅”25日发表声明说，该组织24日袭击一处美军驻科威特基地，以回应美军近日从该基地发动对伊拉克的袭击。声明说，此次袭击使用“适当武器”，达成既定目标。科威特外交部25日发表声明，强烈谴责伊拉克境内武装24日晚使用无人机对科威特发动袭击，称此举公然侵犯科威特主权。据伊拉克通讯社报道，一辆汽车21日在伊拉克南部济加尔省高速公路起火，造成4名乘客死亡、司机受伤。据美国《华盛顿邮报》21日报道，美军当天在伊拉克境内对伊朗支持的民兵武装人员发动打击。“真主旅”22日发表声明，指责美国和以色列发动“背信弃义的罪恶袭击”。(新华社)",
-      "link": "https://news.10jqka.com.cn/20261226/c683299912.shtml",
-      "published": "Fri, 25 Dec 2026 22:28:02 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
-      "summary": "当地时间25日晚，伊朗军队海军称当天21时40分至22时45分之间，两艘油轮在霍尔木兹海峡以东海域起火。伊朗海军强调，维护霍尔木兹海峡的海上安全、遵守既定法规与指令，是一项不可推卸的责任。伊朗军方敦促各船只避免进入禁航区，并确保其航线与武装部队保持协调，同时符合相关法规要求。伊朗伊斯兰革命卫队海军表示，25日晚还有两艘油轮在霍尔木兹海峡以西海域触雷爆炸并起火。而据革命卫队海军稍早前消息，25日清晨，两艘油轮，一艘位于霍尔木兹海峡以东，另一艘位于盖奈姆岛以北海域，发生触雷爆炸并起火。（央视新闻）",
-      "link": "https://news.10jqka.com.cn/20261226/c683299865.shtml",
-      "published": "Fri, 25 Dec 2026 22:13:37 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "乌克兰基辅响起爆炸声",
-      "summary": "据总台记者消息，当地时间26日，乌克兰基辅响起爆炸声。(央视新闻)",
-      "link": "https://news.10jqka.com.cn/20261226/c683299863.shtml",
-      "published": "Fri, 25 Dec 2026 22:13:21 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "离岸人民币兑美元夜盘收盘报6.6846，较上一交易日下跌37点",
-      "summary": "离岸人民币兑美元夜盘收盘报6.6846，较上一交易日下跌37点。",
-      "link": "https://news.10jqka.com.cn/20261226/c683299843.shtml",
-      "published": "Fri, 25 Dec 2026 22:07:11 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "印度尼西亚帕卢以北199公里处发生5.5级地震",
-      "summary": "据美国地质调查局，印度尼西亚帕卢以北199公里处发生5.5级地震。（财联社）",
-      "link": "https://news.10jqka.com.cn/20261226/c683299841.shtml",
-      "published": "Fri, 25 Dec 2026 22:06:26 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "润泽科技成立私募公司注册资本21.63亿元",
-      "summary": "据同花顺快查APP显示，近日，深圳市红土星舰二号私募股权投资基金合伙企业（有限合伙）成立，经营范围包含：一般经营项目是：无，许可经营项目是：以私募基金从事股权投资、投资管理、资产管理等活动（须在中国证券投资基金业协会完成登记备案后方可从事经营活动）。（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以相关部门批准文件或许可证件为准）等。快查股权穿透显示，该公司由深创投红土私募股权投资基金管理（深圳）有限公司共同持股。",
-      "link": "https://news.10jqka.com.cn/20261226/c683299838.shtml",
-      "published": "Fri, 25 Dec 2026 22:06:15 GMT"
-    },
-    {
-      "source": "同花顺",
-      "title": "比特币重回5万美元",
-      "summary": "比特币重回5万美元，24小时涨超3%。",
-      "link": "https://news.10jqka.com.cn/20261226/c683299832.shtml",
-      "published": "Fri, 25 Dec 2026 22:05:26 GMT"
+      "source": "证券时报",
+      "title": "2026年A股结构性特征凸显 红利赛道跑赢市场 - 证券时报",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySG9kb0ZvVjhNR09nMWRwOTZYNzlBbkl2cFh1LWNvZG1GZTlIck1URF9zc3NuTHN5TzlYZERJWDJGMExHSWxvRHZmMHBYOW5VTEhMeEtYNk1VTXBV?oc=5\" target=\"_blank\">2026年A股结构性特征凸显 红利赛道跑赢市场</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySG9kb0ZvVjhNR09nMWRwOTZYNzlBbkl2cFh1LWNvZG1GZTlIck1URF9zc3NuTHN5TzlYZERJWDJGMExHSWxvRHZmMHBYOW5VTEhMeEtYNk1VTXBV?oc=5",
+      "published": "Sat, 26 Dec 2026 00:29:00 GMT"
     }
   ]
 }
