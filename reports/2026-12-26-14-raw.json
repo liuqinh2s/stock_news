@@ -1,29 +1,92 @@
 {
   "date": "2026-12-26",
   "hour": "14",
-  "total": 3,
-  "fetched_at": "2026-12-26T14:01:02.270014+08:00",
+  "total": 12,
+  "fetched_at": "2026-12-26T14:51:57.484763+08:00",
   "news": [
     {
-      "source": "同花顺",
-      "title": "中银证券：12月24日获融资买入1667.12万元 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZLTJqcm0wdmJ1VnYtZWM5Z1Y2eTJ5STFqcEozc3ZMVXJNNmRWV0xvMEtIeEJMMEoyWlRQbWkwQlBCX0JDam1tRHVZaEdteklIM21EQ2hPNHJLU09KdFByQ0JR?oc=5\" target=\"_blank\">中银证券：12月24日获融资买入1667.12万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZLTJqcm0wdmJ1VnYtZWM5Z1Y2eTJ5STFqcEozc3ZMVXJNNmRWV0xvMEtIeEJMMEoyWlRQbWkwQlBCX0JDam1tRHVZaEdteklIM21EQ2hPNHJLU09KdFByQ0JR?oc=5",
-      "published": "Sat, 26 Dec 2026 05:49:08 GMT"
+      "source": "东方财富",
+      "title": "一周至少4家券商及从业人员被监管点名，国泰海通遭自律调查、华龙证券被罚66万元 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJNG90eUJZTGdxNXkzaU9GYjlUTEZlb3puRUJuT1BuZThTdktESkFxTnBuUW5YaFBwMGxUcHdmM2pDaVhtb1BzYWRnbFd2dXBFQU9MbkU0RHczUm1aQVZ3MEdjaVVHZw?oc=5\" target=\"_blank\">一周至少4家券商及从业人员被监管点名，国泰海通遭自律调查、华龙证券被罚66万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJNG90eUJZTGdxNXkzaU9GYjlUTEZlb3puRUJuT1BuZThTdktESkFxTnBuUW5YaFBwMGxUcHdmM2pDaVhtb1BzYWRnbFd2dXBFQU9MbkU0RHczUm1aQVZ3MEdjaVVHZw?oc=5",
+      "published": "Sat, 26 Dec 2026 05:08:30 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "凯大催化被中国证监会立案 两个银行账户同时被冻结 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kWWdXM3hmZDl6SkJOSkExZk15NUM3cG0wd0hlY0NPdFdQNXp0WlFETHdhNHl6RUJZanZlZVd0c2dObjZUMncweFJ6ZXVkRzNDb3YyWWdKWDUxbFFqYWxicEpVcjIwdw?oc=5\" target=\"_blank\">凯大催化被中国证监会立案 两个银行账户同时被冻结</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kWWdXM3hmZDl6SkJOSkExZk15NUM3cG0wd0hlY0NPdFdQNXp0WlFETHdhNHl6RUJZanZlZVd0c2dObjZUMncweFJ6ZXVkRzNDb3YyWWdKWDUxbFFqYWxicEpVcjIwdw?oc=5",
+      "published": "Sat, 26 Dec 2026 05:08:49 GMT"
     },
     {
       "source": "同花顺",
-      "title": "北京：建设高水平证券业机构，支持打造一流投资银行和投资机构 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE41M1dCWVR4YVpieS1sVUVDTUZadHZOaERFNEw3dU1SQTBaeFJtWlotRGNJenN5UXZFQ3FmMnlnU3BaQmN4X0Y1RFFiM3JjZFBMQ1AxRksxUVN0cXM4N0gyMFRB?oc=5\" target=\"_blank\">北京：建设高水平证券业机构，支持打造一流投资银行和投资机构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41M1dCWVR4YVpieS1sVUVDTUZadHZOaERFNEw3dU1SQTBaeFJtWlotRGNJenN5UXZFQ3FmMnlnU3BaQmN4X0Y1RFFiM3JjZFBMQ1AxRksxUVN0cXM4N0gyMFRB?oc=5",
-      "published": "Sat, 26 Dec 2026 04:11:21 GMT"
+      "title": "韩国出版文化协会：近1/4受访的韩国出版社收到疑似AI训练“焚书”大单",
+      "summary": "大量购买实体图书，将书页切割下来逐一扫描，用于人工智能（AI）模型训练，随后将原书销毁——美国AI公司Anthropic的这一做法正持续引发争议。据韩联社报道，受Anthropic“巴拿马计划”的影响，韩国出版文化协会近日针对AI企业大规模采购韩国图书的情况展开调查，发现近1/4的受访出版社曾收到疑似用于AI训练的大宗图书订单。（环球时报）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303556.shtml",
+      "published": "Sat, 26 Dec 2026 06:51:20 GMT"
     },
     {
       "source": "同花顺",
-      "title": "中信证券：维持对信息安全行业景气度持续上行的判断 - 同花顺财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LZTJSVTVYbFd6amhWVmZUcFpNVlAzMC1XbFA0RllIdHBZSDV1NFNaTzRWNkF6Si1HTFRiM2w3Tm95ZEdFcHVySlFCcUVEemk4Q2puVFFiOUJrSTMtLUE?oc=5\" target=\"_blank\">中信证券：维持对信息安全行业景气度持续上行的判断</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LZTJSVTVYbFd6amhWVmZUcFpNVlAzMC1XbFA0RllIdHBZSDV1NFNaTzRWNkF6Si1HTFRiM2w3Tm95ZEdFcHVySlFCcUVEemk4Q2puVFFiOUJrSTMtLUE?oc=5",
-      "published": "Sat, 26 Dec 2026 05:45:30 GMT"
+      "title": "大唐发电：潮州三期项目全容量投产",
+      "summary": "据大唐发电消息，12月25日，潮州发电公司三期2×100万千瓦扩建工程项目6号机组顺利通过168小时满负荷试运行，正式移交生产并投入商业运营。继11月28日5号机组投运后，该项目实现“年内双投”，标志着三期项目全容量投产。至此，该公司在役总装机容量达到526万千瓦，成为中国大唐在南方区域装机规模最大的火力发电企业。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303519.shtml",
+      "published": "Sat, 26 Dec 2026 06:38:45 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "工业和信息化部：将建立保持制造业合理比重投入机制",
+      "summary": "记者从今天（12月26日）在北京举行的全国工业和信息化工作会议上了解到，2027年，工业和信息化部将建立保持制造业合理比重投入机制，全力保持工业经济平稳增长。工业和信息化部相关负责人表示，2026年，我国工业经济运行总体平稳，产业科技创新能力不断提升，产业结构进一步优化，优质企业群体不断壮大，产业链供应链安全韧性不断增强，全年主要目标任务顺利完成，“十五五”实现良好开局。2027年，要加快发展新一代智能制造。推进“人工智能+制造”行动，打造高质量数据集和工业可信数据空间。实施新一代智能制造工程，加强智能工厂梯度培育，完善制造业数智化转型服务体系。实施工业互联网创新发展工程，培育发展智能体互联网。工业和信息化部将推动工业领域大规模设备更新，扎实推进产业链供应链自主可控。实施新一轮制造业重点产业链高质量发展行动，突破一批零部件、元器件、材料、工艺和软件。打造一批世界级先进制造业集群。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303408.shtml",
+      "published": "Sat, 26 Dec 2026 06:03:16 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "伊朗议长：美国已无力实现军事目标",
+      "summary": "伊朗议会议长卡利巴夫近日在接受采访时指出，如果美国能够通过军事手段解决问题，早就会毫不犹豫地再次发动战争。他称，美国目前没有发动全面军事战争，并非出于善意，而是因为其已无力通过军事手段实现预定目标。美国总统特朗普12月22日在会见以色列新任总理埃森科特后表示，目前没有立即对伊朗采取军事行动的计划。伊朗伊斯兰革命卫队发言人侯赛因·穆赫比12月25日警告美方称，如果美国针对伊朗发动任何攻击，该地区的石油和天然气出口将中断数年。他还警告称，美国的人工智能数据中心也将成为伊朗的打击目标。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303397.shtml",
+      "published": "Sat, 26 Dec 2026 05:56:55 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "中信证券：维持对信息安全行业景气度持续上行的判断",
+      "summary": "中信证券认为，AI不仅加速网络攻防迭代，更通过改变企业网络架构及业务交互模式，持续催生身份管理、网络访问、应用防护及安全运营等新增需求。预算供给方面，常规IT预算向安全领域倾斜、AI专项预算增加及存量安全服务支出向软件产品转移，将共同支撑行业增长。此外，随着安全需求由集中漏洞排查向持续防护及自动化处置延伸，具备完善产品矩阵、丰富安全数据及深度模型合作能力的头部厂商有望获取更多增量价值。展望2027年，中信证券维持对信息安全行业景气度持续上行的判断，但考虑到当前板块估值已提前反映部分中长期增长预期，建议关注业绩兑现节奏，择机在更具性价比的时点布局。（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303363.shtml",
+      "published": "Sat, 26 Dec 2026 05:43:23 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "广西东盟天然药物研究院揭牌成立",
+      "summary": "广西壮族自治区科学技术厅26日介绍，广西东盟天然药物研究院揭牌仪式日前在南宁举行。据介绍，研究院将重点围绕广西中药(壮瑶药)、海洋药物及东盟传统药物等特色资源，开展资源发掘、活性发现、医疗机构制剂开发、中成药二次开发和新药研发的全链条创新，攻关广西天然药物产业的共性关键技术，搭建成果转化与产业化平台。（中国新闻网）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303321.shtml",
+      "published": "Sat, 26 Dec 2026 05:24:23 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "霍尔果斯口岸前11月出入境人员162万人次",
+      "summary": "据霍尔果斯出入境边防检查站数据，今年1至11月，口岸累计查验出入境人员162万人次，同比增长8.2%。查验出入境交通运输工具59万辆次，同比增长13.7%。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303282.shtml",
+      "published": "Sat, 26 Dec 2026 05:16:53 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "第一阶段节日停火结束 俄称对乌实施集群打击",
+      "summary": "当地时间12月26日，俄罗斯国防部通报称，随着停火期限结束，俄军当天凌晨使用陆基高精度武器对乌克兰实施了集群打击。俄国防部称，俄军打击了位于乌首都基辅、为乌军工企业提供能源保障的一座热电厂。此外，俄军还打击了一艘正在海上航行、向敖德萨港运送军用物资的干货船。另据总台记者消息，当地时间26日凌晨，乌克兰首都基辅响起爆炸声。俄罗斯和乌克兰此前达成协议，在2027年新年前后，实施三个时段停火，每次持续两天，其中第一阶段停火时间为莫斯科时间2026年12月24日零时1分至26日零时1分。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303260.shtml",
+      "published": "Sat, 26 Dec 2026 05:07:41 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "厦门翔安国际机场完成第四次全流程综合演练",
+      "summary": "今天（12月26日），厦门翔安国际机场完成投运前第四次综合演练。经过四轮综合演练，机场对航班运行、旅客服务、口岸联检、综合交通和应急处置等环节进行了系统检验，为机场安全投运进行最后冲刺。本次演练围绕航班运行、旅客服务、口岸联检、中转换乘、综合交通、应急处置等重点环节，开展全流程、全要素检验，启用机场各运行区域及配套设施设备，共模拟航班78架次、进出港旅客1万人次、托运行李6800件次。此次还增加厦门至台北模拟航班，测试台胞出行便利性，检验台胞旅客出入境通关流程，覆盖值机、海关、边检、安检、行李提取等环节。飞行区作业保障也是此次演练的重点，重点检验航空器地面运行、机坪作业保障、突发情况处置以及各驻场单位之间的协同联动能力。综合交通保障演练同步开展。现场设置大巴车120辆、小客车90辆，并组织约500辆私家车参与通行测试；同时模拟约600名旅客通过地铁抵达机场，经地面交通中心完成换乘，重点检验多种交通方式接驳、车辆疏导和旅客分流引导保障能力。厦门翔安国际机场计划于2027年1月21日零时起正式投入运营。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261226/c683303230.shtml",
+      "published": "Sat, 26 Dec 2026 04:52:38 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费",
+      "summary": "<figure><img alt=\"扩内需促消费｜上海“随申GO”样本：一张票根激活全城消费\" src=\"https://imgcdn.yicai.com/uppics/images/ios/yicai/D9B05D3A-EA6D-43DC-A611-50947D3A301E.jpg\" /></figure><p>如何跑出一条文商旅体展深度融合的促消费全新路径？</p><p>一年超4亿人次机场铁路客流、逾6万场演出、近200场赛事、近千个展览的千万级线下流量，在离场后不再“一次性消散”，而是顺着一张薄薄的票根重新串联起全城的吃住行游购娱。</p><p>近日，由上海文商旅体展融合发展协调小组指导、应帆科技依托8大AI智能体开发运营的上海文商旅体展融合票根联动官方服务平台“随申GO”正式上线，以“扫一扫，票根变福利”为核心逻辑，把演出、电影、赛事、展览、景区及抵沪车票、机票、船票等十余种票根，转化为连接线下体验与全城消费的数字入口，为票根经济给出了城市级的全新解法。上海正在跑出一条文商旅体展深度融合的促消费全新路径。</p><p class=\"image-blot\"><img alt=\"\"",
+      "link": "https://www.yicai.com/news/103508075.html",
+      "published": "Sat, 26 Dec 2026 06:05:12 GMT"
     }
   ]
 }
