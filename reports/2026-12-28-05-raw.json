@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "hour": "05",
-  "total": 1,
-  "fetched_at": "2026-12-28T05:01:07.465969+08:00",
+  "total": 2,
+  "fetched_at": "2026-12-28T05:10:49.345549+08:00",
   "news": [
     {
       "source": "东方财富",
@@ -10,6 +10,13 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1kVndnX2xpTldXLVh2TFlWRmFDbXJ2N1FGa3VIM29mbnNXcTJYRm5wUjlRXzROTDF6TUw4YTFlS2p3Q3Ruay1od3hBMjlLNFM2bTFrREY5TmRDTVA3V01GRnY2dFhEdFI4aTZv?oc=5\" target=\"_blank\">股市必读：方正证券新发布《2026年第三季度利润分配方案公告》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kVndnX2xpTldXLVh2TFlWRmFDbXJ2N1FGa3VIM29mbnNXcTJYRm5wUjlRXzROTDF6TUw4YTFlS2p3Q3Ruay1od3hBMjlLNFM2bTFrREY5TmRDTVA3V01GRnY2dFhEdFI4aTZv?oc=5",
       "published": "Sun, 27 Dec 2026 19:44:00 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "股市必读：华西证券新发布《关于董事会延期换届的公告》 - 财富号",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9uOWtvaW5YQ0Q3NGJfelJkcEljRFFWNlN1cER4Zl9CdVFQM1NJNlBJN1JKYUxMTFozYWs2enVCbHlqRmZ6SHpMYlRoQnVxYXA4SHd4d1FGUjB0NmplSTlZUUZ2RWFlYkI2c1Z3?oc=5\" target=\"_blank\">股市必读：华西证券新发布《关于董事会延期换届的公告》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财富号</font>",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uOWtvaW5YQ0Q3NGJfelJkcEljRFFWNlN1cER4Zl9CdVFQM1NJNlBJN1JKYUxMTFozYWs2enVCbHlqRmZ6SHpMYlRoQnVxYXA4SHd4d1FGUjB0NmplSTlZUUZ2RWFlYkI2c1Z3?oc=5",
+      "published": "Sun, 27 Dec 2026 20:38:00 GMT"
     }
   ]
 }
