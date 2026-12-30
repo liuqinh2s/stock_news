@@ -1,148 +1,309 @@
 {
   "date": "2026-12-30",
   "hour": "21",
-  "total": 72,
-  "fetched_at": "2026-12-30T21:01:03.675635+08:00",
+  "total": 92,
+  "fetched_at": "2026-12-30T21:20:14.331352+08:00",
   "news": [
     {
-      "source": "同花顺",
-      "title": "俄乌开始新一轮战俘交换",
-      "summary": "据俄罗斯方面12月30日消息，俄乌开始新一轮战俘交换。此前，俄罗斯人权事务专员兰特拉托娃与乌克兰最高拉达（议会）人权事务专员卢比涅茨在白乌边境会面。有白俄罗斯方面消息称，俄罗斯和乌克兰30日至31日将在白俄罗斯戈梅利州“新古塔”检查站进行新年前战俘交换。（央视新闻）",
-      "link": "https://news.10jqka.com.cn/20261230/c683445369.shtml",
-      "published": "Wed, 30 Dec 2026 12:56:11 GMT"
+      "source": "新浪财经",
+      "title": "农业银行：完成A股发行 募资净额1599.30亿元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNa2VSN1dHNXJTclNDaHhrSEtJemNGdHJsczBCQ05xSU0yOFF2bWtTZFJZeGhTendsZHc4al9VY08taHRjdm1pZV9aZzJLdk5NUXdiOTQ1OVF4OEFBSEdXNGx3Ymx1VkJOS0o4WWtLRUlrUzUtb0sxT1Nna0tqUHBtZ3hrZ0UwVkE?oc=5\" target=\"_blank\">农业银行：完成A股发行 募资净额1599.30亿元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa2VSN1dHNXJTclNDaHhrSEtJemNGdHJsczBCQ05xSU0yOFF2bWtTZFJZeGhTendsZHc4al9VY08taHRjdm1pZV9aZzJLdk5NUXdiOTQ1OVF4OEFBSEdXNGx3Ymx1VkJOS0o4WWtLRUlrUzUtb0sxT1Nna0tqUHBtZ3hrZ0UwVkE?oc=5",
+      "published": "Wed, 30 Dec 2026 11:30:06 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "吉视传媒(601929.SH)：部分董事、高级管理人员拟合计增持30万元-60万股A股股份 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXJkYm9mY1I4UlVXaHNaeGo5TF91NlNnSi10SmpFZm9QR1hvWVlocU04djd3ZlJ5Z2pFNDBVSkZLSlczclFydjh2d3c5cEFuWlB2LUFwY2lIcTlIMGxmM3RQaXJZRkE1TnZWWE9fTWhpU3RtLWw5QkEzV3lVMGhoNw?oc=5\" target=\"_blank\">吉视传媒(601929.SH)：部分董事、高级管理人员拟合计增持30万元-60万股A股股份</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXJkYm9mY1I4UlVXaHNaeGo5TF91NlNnSi10SmpFZm9QR1hvWVlocU04djd3ZlJ5Z2pFNDBVSkZLSlczclFydjh2d3c5cEFuWlB2LUFwY2lIcTlIMGxmM3RQaXJZRkE1TnZWWE9fTWhpU3RtLWw5QkEzV3lVMGhoNw?oc=5",
+      "published": "Wed, 30 Dec 2026 11:22:58 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "鑫铂股份：控股股东、实际控制人解除质押11500000股 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUkhQZE5UM3pvcEhld3NnUlFjeS1FVVB6RDgwNHAyNFlSZDVYWHpMM3p6YmZ5eUdVWi1oVnFlT3FGNTlfMkg1b29CYTB5Vi0wWHBJSy12M2lfZDhwMHpzdG9fRUZLdw?oc=5\" target=\"_blank\">鑫铂股份：控股股东、实际控制人解除质押11500000股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUkhQZE5UM3pvcEhld3NnUlFjeS1FVVB6RDgwNHAyNFlSZDVYWHpMM3p6YmZ5eUdVWi1oVnFlT3FGNTlfMkg1b29CYTB5Vi0wWHBJSy12M2lfZDhwMHpzdG9fRUZLdw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:45:12 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "楚天高速：拟使用不超过400000万元闲置自有资金进行现金管理 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tb1NITXdFWThlZmxMM0NxZmpYX1RqWl9QWDNETlJRamlxMjZ2em85cVM3Sm9XelBOdURxdklCWTNLczVLVFRQWTFFdF9MLVExZklBX2FRUkVBS1Q1OUJfUl9jb29uZw?oc=5\" target=\"_blank\">楚天高速：拟使用不超过400000万元闲置自有资金进行现金管理</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tb1NITXdFWThlZmxMM0NxZmpYX1RqWl9QWDNETlJRamlxMjZ2em85cVM3Sm9XelBOdURxdklCWTNLczVLVFRQWTFFdF9MLVExZklBX2FRUkVBS1Q1OUJfUl9jb29uZw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:23:50 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "高新兴：将于2027年1月15日召开2027年第一次临时股东会 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBa3Vsb1RFNkk2MGZGR0RNYVB3cXl5VS12YVJUaGxHTWlHemstZFVzSzg5Smw4QjdrQ2VfX1oybVF2QXE4alZyZVp5cXVWSUZ2WHYwZFZoTDl5T0lQWm05Z0xyUnhCZw?oc=5\" target=\"_blank\">高新兴：将于2027年1月15日召开2027年第一次临时股东会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBa3Vsb1RFNkk2MGZGR0RNYVB3cXl5VS12YVJUaGxHTWlHemstZFVzSzg5Smw4QjdrQ2VfX1oybVF2QXE4alZyZVp5cXVWSUZ2WHYwZFZoTDl5T0lQWm05Z0xyUnhCZw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:28:19 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "格尔软件龙虎榜数据（12月30日） - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EdldDeS1vci04Y3llM2I3NFAwRTRIalA1OGdNWnBYOEwwUy1yVEMzSW1XQmp4VmhvazA3eTYxYnBGQVJiSTdvVXVEYXlqQ1dPZlplWUZmLThfQUR3azV1emlKcDcwdw?oc=5\" target=\"_blank\">格尔软件龙虎榜数据（12月30日）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EdldDeS1vci04Y3llM2I3NFAwRTRIalA1OGdNWnBYOEwwUy1yVEMzSW1XQmp4VmhvazA3eTYxYnBGQVJiSTdvVXVEYXlqQ1dPZlplWUZmLThfQUR3azV1emlKcDcwdw?oc=5",
+      "published": "Wed, 30 Dec 2026 13:13:28 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "东方雨虹：控股股东李卫国质押2756.00万股、解押3072.00万股 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yejVDRFl1c2JIUWNWa3VrWEY4MmhIWWpjb3hURERtdzlRNUtOVzRMY2wyYWtEbEdjWEZ2VkFKMVJRSXAxb2JpRVBlU1o1R0ZlM3R3Ynpka2ZIb0llN0xfNw?oc=5\" target=\"_blank\">东方雨虹：控股股东李卫国质押2756.00万股、解押3072.00万股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yejVDRFl1c2JIUWNWa3VrWEY4MmhIWWpjb3hURERtdzlRNUtOVzRMY2wyYWtEbEdjWEZ2VkFKMVJRSXAxb2JpRVBlU1o1R0ZlM3R3Ynpka2ZIb0llN0xfNw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:21:44 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "20CM三连板股，明起停牌核查 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNEpLazV6WF92dVZPX3dTWlFWSW5nVjl4d2YyOGY2Q2hvMWw4OHJpN0xKY095V013U0tMcXNOc0VQdHJqdl9zZkdMSEl2SjFTQ1JKX2Yyc1ZIbDVFTDNuNw?oc=5\" target=\"_blank\">20CM三连板股，明起停牌核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNEpLazV6WF92dVZPX3dTWlFWSW5nVjl4d2YyOGY2Q2hvMWw4OHJpN0xKY095V013U0tMcXNOc0VQdHJqdl9zZkdMSEl2SjFTQ1JKX2Yyc1ZIbDVFTDNuNw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:38:05 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "新华制药：董事会审议通过《关于公司2021年A股股票期权激励计划预留授予第三个行权期行权条件成就的议案》等议案 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE80MEFXc3dQajlQZmpqVFZZeGhQNDQ0YV9nNVY4SG4xc0QtZEtSU25DbEhkQ3Q3TklzQWRwTDFhblU2UEpwTGgyUUJsWThQSDFXVTgxLTZKSWIxRWd1UWxZTnloZU5WQQ?oc=5\" target=\"_blank\">新华制药：董事会审议通过《关于公司2021年A股股票期权激励计划预留授予第三个行权期行权条件成就的议案》等议案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80MEFXc3dQajlQZmpqVFZZeGhQNDQ0YV9nNVY4SG4xc0QtZEtSU25DbEhkQ3Q3TklzQWRwTDFhblU2UEpwTGgyUUJsWThQSDFXVTgxLTZKSWIxRWd1UWxZTnloZU5WQQ?oc=5",
+      "published": "Wed, 30 Dec 2026 11:28:06 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "金隅集团：控股股东12月30日首次增持5080000股 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE83bWJMZmdYQWlxaXdmckdHNFFyNFlmZWFRamZPWE1lZXJwajVEcEppVVhMSzhzdVlYYjZfQmdSWEd1VVU3X1BHTHJZY0hxVHhFT3EyNGZwa1k4UjhqTDNGM1Rabk1Odw?oc=5\" target=\"_blank\">金隅集团：控股股东12月30日首次增持5080000股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83bWJMZmdYQWlxaXdmckdHNFFyNFlmZWFRamZPWE1lZXJwajVEcEppVVhMSzhzdVlYYjZfQmdSWEd1VVU3X1BHTHJZY0hxVHhFT3EyNGZwa1k4UjhqTDNGM1Rabk1Odw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:57:01 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "宝信软件：预计2027年度日常关联交易金额为926000万元 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hVkh1LWs4TzFydHBNUURBVm5MejBCbFBUT3NVYzdNcU9NMnJ0aDcteV9SSmxtc3pIWlFvM2Y3dy15Rjd5ZUZBWHVXMTlIQS1EcVpsTVFHcVhnbzRibGVZQk01eG9FZw?oc=5\" target=\"_blank\">宝信软件：预计2027年度日常关联交易金额为926000万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hVkh1LWs4TzFydHBNUURBVm5MejBCbFBUT3NVYzdNcU9NMnJ0aDcteV9SSmxtc3pIWlFvM2Y3dy15Rjd5ZUZBWHVXMTlIQS1EcVpsTVFHcVhnbzRibGVZQk01eG9FZw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:53:24 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "汇成真空：向特定对象发行A股股票申请获深交所审核通过 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4aXQ1ZWE2azRyNURSeWV1ZFUyelMyUnhqX2JFZjdKRlJEbndCbldFMkFXZ1pLT3FyazZtd041bVY4VlNmdENZZmtZTTkzZVZHQUY5NDhvaEhVVF92SmhoYUQyTmZHZw?oc=5\" target=\"_blank\">汇成真空：向特定对象发行A股股票申请获深交所审核通过</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4aXQ1ZWE2azRyNURSeWV1ZFUyelMyUnhqX2JFZjdKRlJEbndCbldFMkFXZ1pLT3FyazZtd041bVY4VlNmdENZZmtZTTkzZVZHQUY5NDhvaEhVVF92SmhoYUQyTmZHZw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:52:22 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "大东方：12月31日将注销1100.41万股回购股份 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5jX0sxRU1jem51RWZXcVQtUDlGWG9OVTJXLUpBdmZPSGcySkQtSWw3dW10alhyQWpFUnF1NmZ1UkpRVFQ4ZlFoaGJUa0Y5Zkp2cVlCMU45eXlCdjdpMEd4NUxEY1ZySDJxczVwUXRCaw?oc=5\" target=\"_blank\">大东方：12月31日将注销1100.41万股回购股份</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jX0sxRU1jem51RWZXcVQtUDlGWG9OVTJXLUpBdmZPSGcySkQtSWw3dW10alhyQWpFUnF1NmZ1UkpRVFQ4ZlFoaGJUa0Y5Zkp2cVlCMU45eXlCdjdpMEd4NUxEY1ZySDJxczVwUXRCaw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:24:03 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "海天股份：控股股东质押1500.00万股、解押1500.00万股 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VmgxaHNZeUFuTWV2c2thTVZwbTlZY3FNTHBKMVF2MVA4VmplY05LQ3JSVXNObjJ3ZFU1V05OWGh5a0tDM2FyNTFIX1Noa2JHYV9CNjN2YmcwRVM0Ni1wLQ?oc=5\" target=\"_blank\">海天股份：控股股东质押1500.00万股、解押1500.00万股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VmgxaHNZeUFuTWV2c2thTVZwbTlZY3FNTHBKMVF2MVA4VmplY05LQ3JSVXNObjJ3ZFU1V05OWGh5a0tDM2FyNTFIX1Noa2JHYV9CNjN2YmcwRVM0Ni1wLQ?oc=5",
+      "published": "Wed, 30 Dec 2026 12:08:04 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "宏柏新材12月30日龙虎榜数据 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE12V212OFBTNGxzWlFrQjBOWTN0OXNhdHVNRU5udENla1JOdGNwbFR3VFEtTjFNb3BJOG5lNTBsNVBseXRkZlVsTWV6NDNXai0xSGF6a1ZJLXhqbC1GX0g3WVZuOXppdw?oc=5\" target=\"_blank\">宏柏新材12月30日龙虎榜数据</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12V212OFBTNGxzWlFrQjBOWTN0OXNhdHVNRU5udENla1JOdGNwbFR3VFEtTjFNb3BJOG5lNTBsNVBseXRkZlVsTWV6NDNXai0xSGF6a1ZJLXhqbC1GX0g3WVZuOXppdw?oc=5",
+      "published": "Wed, 30 Dec 2026 13:13:28 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "华瓷股份：使用18800万元闲置募集资金和7200万元自有资金进行现金管理 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkS2YwVldZM25wQ3djRUpQR2tPbG8tUmhsN2ZtZ2NlMkdpN1Q5VnFqZUhMUWdOYjVYTHoyRWoxdS16XzYyTkdMSTFzaGVGbGhNeUlSYXVBM0lBcXRHOXd1dFBpQXc0dw?oc=5\" target=\"_blank\">华瓷股份：使用18800万元闲置募集资金和7200万元自有资金进行现金管理</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkS2YwVldZM25wQ3djRUpQR2tPbG8tUmhsN2ZtZ2NlMkdpN1Q5VnFqZUhMUWdOYjVYTHoyRWoxdS16XzYyTkdMSTFzaGVGbGhNeUlSYXVBM0lBcXRHOXd1dFBpQXc0dw?oc=5",
+      "published": "Wed, 30 Dec 2026 13:16:14 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "华友钴业：将于2027年1月15日召开2027年第一次临时股东会 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Z1JmTVpzZ3hKVkdDOHp5RUdLR2tZSjMyVXJRRzNBMjQxYy1YMjdFVWdSMldqQWJvc3lFbnp1cFl2a3F1M0lyTnZ1MlB3WVJKcDhFeUptamhnMGZndHJkWVN1ZDUtZw?oc=5\" target=\"_blank\">华友钴业：将于2027年1月15日召开2027年第一次临时股东会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Z1JmTVpzZ3hKVkdDOHp5RUdLR2tZSjMyVXJRRzNBMjQxYy1YMjdFVWdSMldqQWJvc3lFbnp1cFl2a3F1M0lyTnZ1MlB3WVJKcDhFeUptamhnMGZndHJkWVN1ZDUtZw?oc=5",
+      "published": "Wed, 30 Dec 2026 12:47:27 GMT"
     },
     {
       "source": "同花顺",
-      "title": "玉渊潭天：智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，就会有好消息发布",
-      "summary": "玉渊潭天：智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，就会有好消息发布。",
-      "link": "https://news.10jqka.com.cn/20261230/c683445288.shtml",
-      "published": "Wed, 30 Dec 2026 12:51:56 GMT"
+      "title": "汇成真空：向特定对象发行A股股票申请获深交所审核通过 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE05am1CTW1wNVlCVFJMcGZKTjNPQWJhNzZNbVoycUxqZUI0TGw2ejlrdzRfQVdVdXhtWDdoS1VTNFNsVUZHZVJmZnNxYXlaUjV0SUh4YURKU1p6Z1hpQlE?oc=5\" target=\"_blank\">汇成真空：向特定对象发行A股股票申请获深交所审核通过</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05am1CTW1wNVlCVFJMcGZKTjNPQWJhNzZNbVoycUxqZUI0TGw2ejlrdzRfQVdVdXhtWDdoS1VTNFNsVUZHZVJmZnNxYXlaUjV0SUh4YURKU1p6Z1hpQlE?oc=5",
+      "published": "Wed, 30 Dec 2026 12:52:27 GMT"
     },
     {
       "source": "同花顺",
-      "title": "汇成真空：向特定对象发行A股股票申请获深交所审核通过",
-      "summary": "汇成真空公告，公司于2026年12月30日收到深交所上市审核中心出具的《关于广东汇成真空科技股份有限公司申请向特定对象发行股票的审核中心意见告知函》，深交所发行上市审核机构对公司向特定对象发行股票的申请文件进行了审核，认为公司符合发行条件、上市条件和信息披露要求，后续深交所将按规定报中国证监会履行相关注册程序。本次向特定对象发行股票事项尚需获得中国证监会同意注册后方可实施。",
-      "link": "https://news.10jqka.com.cn/20261230/c683445185.shtml",
-      "published": "Wed, 30 Dec 2026 12:49:40 GMT"
+      "title": "翔宇医疗：股东会审议通过《关于公司符合向特定对象发行A股股票条件的议案》等多项议案 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fdTNBLXcyRVdjRVVFd0R3SXFVa1Q0dU8wU0NZb0NyQUNHSDZmSU02LXVYVkpsbUYxWnZUSnFMSm1aSWR2bm5aLXRBWmNMMGVxcHlzVUhxTXFwNmZzcm9laEF3?oc=5\" target=\"_blank\">翔宇医疗：股东会审议通过《关于公司符合向特定对象发行A股股票条件的议案》等多项议案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fdTNBLXcyRVdjRVVFd0R3SXFVa1Q0dU8wU0NZb0NyQUNHSDZmSU02LXVYVkpsbUYxWnZUSnFMSm1aSWR2bm5aLXRBWmNMMGVxcHlzVUhxTXFwNmZzcm9laEF3?oc=5",
+      "published": "Wed, 30 Dec 2026 13:15:23 GMT"
     },
     {
       "source": "同花顺",
-      "title": "天地源：收购高科物业100%股权进展，高科集团已全额偿还非经营性占用资金",
-      "summary": "天地源公告，公司此前披露拟以2.6亿元交易对价收购高科集团持有的西安高科物业服务管理有限公司100%股权。截至审议本次交易的公司2026年第一次临时股东会召开前，高科集团及相关方已全额偿还高科物业非经营性占用资金；高科物业已解除对西安高科智慧保安服务有限公司的担保事宜。",
-      "link": "https://news.10jqka.com.cn/20261230/c683445180.shtml",
-      "published": "Wed, 30 Dec 2026 12:49:30 GMT"
+      "title": "斩获三连板！*ST航图12月31日起停牌核查 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zWWhDbmlFRk45V0s5SlNmNkdxQ0Z2b0N1ck1kNndEVVR2TGIzaHF5c0NycEVickFEbS0zRVJmc3lPQy04TVZZVlZwVEpvMno3em1zQ3ZJMjktb2tIVjdKV0lR?oc=5\" target=\"_blank\">斩获三连板！*ST航图12月31日起停牌核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zWWhDbmlFRk45V0s5SlNmNkdxQ0Z2b0N1ck1kNndEVVR2TGIzaHF5c0NycEVickFEbS0zRVJmc3lPQy04TVZZVlZwVEpvMno3em1zQ3ZJMjktb2tIVjdKV0lR?oc=5",
+      "published": "Wed, 30 Dec 2026 12:35:41 GMT"
     },
     {
       "source": "同花顺",
-      "title": "广汇能源：2027年度投资框架总额24.85亿元，拟净新增融资不超40亿元",
-      "summary": "广汇能源公告，公司2027年度投资框架总额合计24.85亿元，包含公司及所属子公司日常经营运作等方面的投资性支出，在投资总额未突破的前提下，具体项目投资金额可内部调剂平衡使用。2027年公司拟净新增融资总额不超过40亿元，其中含存量融资置换，用于优化存量债务成本与期限结构。该计划已于2026年12月30日经董事会审议通过，尚需提交公司股东会审议。",
-      "link": "https://news.10jqka.com.cn/20261230/c683445175.shtml",
-      "published": "Wed, 30 Dec 2026 12:49:24 GMT"
+      "title": "*ST航图：股价自12月28日以来连续3个交易日涨幅较大 明起停牌核查 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yTnNwamFwOXIteUxnWmdTWDMyZE1oc3d1Slh1VnhtMEIzV0gxYjVZQmY0bEZ1TERrUnBNMnFFeVF3U0prR2NwWmFCY1ZMbDV5dDlralhLRFNwcjRsdWhxNUtn?oc=5\" target=\"_blank\">*ST航图：股价自12月28日以来连续3个交易日涨幅较大 明起停牌核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yTnNwamFwOXIteUxnWmdTWDMyZE1oc3d1Slh1VnhtMEIzV0gxYjVZQmY0bEZ1TERrUnBNMnFFeVF3U0prR2NwWmFCY1ZMbDV5dDlralhLRFNwcjRsdWhxNUtn?oc=5",
+      "published": "Wed, 30 Dec 2026 12:01:39 GMT"
     },
     {
       "source": "同花顺",
-      "title": "甘肃省住房和城乡建设厅原党组成员、副厅长蔡林峥接受审查调查",
-      "summary": "甘肃省纪委监委30日通报，甘肃省住房和城乡建设厅原党组成员、副厅长蔡林峥涉嫌严重违纪违法，主动投案，目前正接受甘肃省纪委监委纪律审查和监察调查。（新华社）",
-      "link": "https://news.10jqka.com.cn/20261230/c683445072.shtml",
-      "published": "Wed, 30 Dec 2026 12:44:19 GMT"
+      "title": "3连20%涨停，存在重大退市风险！这只A股，停牌核查！ - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kQmpDSlZ3Ml9IOFB3V2ZCYTFUbTZja3p3MWxWS2R1YVVubURXZnROaWV1RmlIYXhGUWdtcUdJSVd0aExBeFFjTE9FTmhBVi1BMFdlYVp1MVVvRjVSM0U1UTdB?oc=5\" target=\"_blank\">3连20%涨停，存在重大退市风险！这只A股，停牌核查！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kQmpDSlZ3Ml9IOFB3V2ZCYTFUbTZja3p3MWxWS2R1YVVubURXZnROaWV1RmlIYXhGUWdtcUdJSVd0aExBeFFjTE9FTmhBVi1BMFdlYVp1MVVvRjVSM0U1UTdB?oc=5",
+      "published": "Wed, 30 Dec 2026 11:59:51 GMT"
     },
     {
       "source": "同花顺",
-      "title": "美团：元旦假期景区门票预订超五成集中在1月1日",
-      "summary": "美团数据显示，截至12月30日，元旦假期景区门票预订超五成集中在2027年1月1日，单日预订量达12月普通周末（周五至周日）三日总和的2.4倍；其中，30岁及以下用户占比近七成。新年第一天，正成为年轻人开启旅程的重要选择。（人民财讯）",
-      "link": "https://news.10jqka.com.cn/20261230/c683444952.shtml",
-      "published": "Wed, 30 Dec 2026 12:43:41 GMT"
+      "title": "20CM三连板股，明起停牌核查 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSnFUVF9nNVFDVXNpODh1ZXJVUktfRmx0blZ0TGNTQUpkaVQ2VGpTMXIyNkVxaDIyZkJhcVQ4R09EVTZ1eTNoX2Fud1lKaDZxaC03NXZ6cHBqZ1RQQTdRanV3?oc=5\" target=\"_blank\">20CM三连板股，明起停牌核查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSnFUVF9nNVFDVXNpODh1ZXJVUktfRmx0blZ0TGNTQUpkaVQ2VGpTMXIyNkVxaDIyZkJhcVQ4R09EVTZ1eTNoX2Fud1lKaDZxaC03NXZ6cHBqZ1RQQTdRanV3?oc=5",
+      "published": "Wed, 30 Dec 2026 11:54:51 GMT"
     },
     {
       "source": "同花顺",
-      "title": "特斯拉上海超级工厂年产量首次突破百万辆",
-      "summary": "记者30日从特斯拉中国获悉，特斯拉上海超级工厂2026年产量创下新高，首次突破百万辆。(新华社)",
-      "link": "https://news.10jqka.com.cn/20261230/c683444810.shtml",
-      "published": "Wed, 30 Dec 2026 12:42:54 GMT"
+      "title": "众泰汽车股价首次跌破1元，存在退市风险 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1UHJWdVoweXhLeVJ5aXJJZDBTeU05clJOQTA0cFdlWUQydF9pak5NenhYb3NVdl81S3AxNndRQ3QyUTN1THVWY1FPZGIyV0FpTm1XaGdWcGpRakNIZE96V0Fn?oc=5\" target=\"_blank\">众泰汽车股价首次跌破1元，存在退市风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1UHJWdVoweXhLeVJ5aXJJZDBTeU05clJOQTA0cFdlWUQydF9pak5NenhYb3NVdl81S3AxNndRQ3QyUTN1THVWY1FPZGIyV0FpTm1XaGdWcGpRakNIZE96V0Fn?oc=5",
+      "published": "Wed, 30 Dec 2026 11:39:49 GMT"
     },
     {
       "source": "同花顺",
-      "title": "豆包：最新国产算力并未用于Seedance推理，主要用老旧芯片和低端卡",
-      "summary": "12月30日，针对报道“字节近期拿到的昇腾950芯片主要用于Seedance推理”“Seedance ARR一度接近45亿美元”，豆包公关负责人刘星回应称上述说法不实：Seedance推理主要由老旧型号芯片完成，ARR接近45亿美元的信息也完全错误，与实际情况差距较大。刘星进一步表示，Seedance作为DiT模型，推理并不使用高端卡，主要采用此前为搜索、推荐等业务设计的旧芯片以及其他低端卡。字节对国产卡的适配和使用开始得很早：2024年已使用国产卡在豆包进行大规模推理，2025年又使用国产卡完成大语言模型的大规模训练，应该是中国最早完成国产卡大规模推理和训练的公司。字节Seed大模型后训练相关负责人朱文佳此前曾公开表示，字节很早便在国产卡上开展探索，2025年开源的Seed-OSS系列模型，其预训练就是在国产卡上完成的。这一过程积累了大量经验，也将助力公司在下一代国产卡上开展更大规模的训练。（界面）",
-      "link": "https://news.10jqka.com.cn/20261230/c683444262.shtml",
-      "published": "Wed, 30 Dec 2026 12:39:18 GMT"
+      "title": "潮宏基：董事会审议通过《关于终止发行H股股票并在香港联合交易所有限公司上市的议案》 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmX0tSYXhwMElsc3RlczFjbWwxUENmbm03X2hBZEdyRGpBLUYxQkFObzZ5aFJQRjRaX0s0QkpBbXVLcFlXWkF1SF9pWDg3cFJqV1N2MEgybndWa0M0OTEzVQ?oc=5\" target=\"_blank\">潮宏基：董事会审议通过《关于终止发行H股股票并在香港联合交易所有限公司上市的议案》</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmX0tSYXhwMElsc3RlczFjbWwxUENmbm03X2hBZEdyRGpBLUYxQkFObzZ5aFJQRjRaX0s0QkpBbXVLcFlXWkF1SF9pWDg3cFJqV1N2MEgybndWa0M0OTEzVQ?oc=5",
+      "published": "Wed, 30 Dec 2026 12:52:15 GMT"
     },
     {
       "source": "同花顺",
-      "title": "中赋科技：公开挂牌出售固废板块股权完成工商变更及控制权交割",
-      "summary": "中赋科技公告，公司此前审议通过公开挂牌出售固废板块四家标的公司100%股权，并于2026年12月1日与意向受让方泰达股份、泰达环保签署股权转让协议，转让价格为5.95亿元。截至本公告披露日，各方已签署股权转让协议之补充协议等协议，泰达股份已支付相应股权转让价款并完成交易标的与公司及上海康尊之间往来欠款的支付，双方已完成四家标的公司的工商登记变更及实际控制权交割手续。交割完成后，上海康尊不再持有四家标的公司股权，四家标的公司及其下属项目公司不再纳入公司合并报表范围。",
-      "link": "https://news.10jqka.com.cn/20261230/c683444218.shtml",
-      "published": "Wed, 30 Dec 2026 12:39:01 GMT"
+      "title": "泰诺麦博拟推2026年限制性股票激励计划 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ycEw3Q21nVENtRnhXVm83VzVJUUw5ckZDb0F6NGt6RmN1WXNsMWRuZDdybEpjWVNkX29kRk1YSGNsRUw1RGRNaTVHSTdweHJTMnJPNWt1bHpiMzBHbHlMTE9R?oc=5\" target=\"_blank\">泰诺麦博拟推2026年限制性股票激励计划</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ycEw3Q21nVENtRnhXVm83VzVJUUw5ckZDb0F6NGt6RmN1WXNsMWRuZDdybEpjWVNkX29kRk1YSGNsRUw1RGRNaTVHSTdweHJTMnJPNWt1bHpiMzBHbHlMTE9R?oc=5",
+      "published": "Wed, 30 Dec 2026 11:54:51 GMT"
     },
     {
       "source": "同花顺",
-      "title": "河南：实施文旅旗舰企业培育计划 推动优质文旅企业上市",
-      "summary": "河南省政府印发《河南省文化和旅游发展“十五五”规划》。规划提出，建强文旅市场主体。实施文旅旗舰企业培育计划，发展具有核心竞争力的大型文旅集团，扶持新型文旅企业，打造特色小微企业，形成龙头引领、骨干支撑、基础稳固的文旅产业发展雁阵。实施促进民营经济高质量发展行动计划，建好支撑性、引领性文旅项目，推动优质文旅企业上市，盘活存量文旅项目，帮扶管理运营不善的文旅企业，充分激发文旅市场活力。(人民财讯)",
-      "link": "https://news.10jqka.com.cn/20261230/c683444138.shtml",
-      "published": "Wed, 30 Dec 2026 12:38:36 GMT"
+      "title": "*ST利达：股票可能被终止上市的风险提示公告 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4N1BfcEplRDg0bHBxbENZb09wRm5aN2FQWmNOWWJueXIwZXhQYktTTUMySVVZYUIwc3I5aERRdkdlejFGd1R1Ykx2YzFzNGVGYWtQLVJ2UWdVQk8ybjhvQnd3?oc=5\" target=\"_blank\">*ST利达：股票可能被终止上市的风险提示公告</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4N1BfcEplRDg0bHBxbENZb09wRm5aN2FQWmNOWWJueXIwZXhQYktTTUMySVVZYUIwc3I5aERRdkdlejFGd1R1Ykx2YzFzNGVGYWtQLVJ2UWdVQk8ybjhvQnd3?oc=5",
+      "published": "Wed, 30 Dec 2026 11:48:41 GMT"
     },
     {
       "source": "同花顺",
-      "title": "河南：力争到2030年 文旅产业成为支柱产业、民生产业、幸福产业",
-      "summary": "河南省政府印发《河南省文化和旅游发展“十五五”规划》。规划提出，力争到2030年，文明探源工程纵深推进，重点文物考古研究机构建设成效明显，全省博物馆体系更加完善。中原文化持续繁荣兴盛，豫剧等艺术创作勇攀高峰，优质文化资源通过线上线下直达基层，公共文化服务均等化水平有效提升。市场主体发展壮大，产业链群初具规模，文旅产业成为支柱产业、民生产业、幸福产业。中华文化新地标打造扎实推进，“行走河南·读懂中国”和老家河南、天下黄河、华夏古都、中国功夫等文化IP品牌影响力持续提升。（人民财讯）",
-      "link": "https://news.10jqka.com.cn/20261230/c683444027.shtml",
-      "published": "Wed, 30 Dec 2026 12:37:57 GMT"
+      "title": "联域股份：首次回购19.15万股 成交金额1173.44万元 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE51TUloMFdmU3dRZjZmRGFJclZPemVsWHJzUGxQVGlnZ3pRUC1uZ0pTYTN0MndlMnppaHFfa1dEX2tPM2JsanBJSHdOaWFqQnhyNjczbURCRUpTaU9MY2l2clVn?oc=5\" target=\"_blank\">联域股份：首次回购19.15万股 成交金额1173.44万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51TUloMFdmU3dRZjZmRGFJclZPemVsWHJzUGxQVGlnZ3pRUC1uZ0pTYTN0MndlMnppaHFfa1dEX2tPM2JsanBJSHdOaWFqQnhyNjczbURCRUpTaU9MY2l2clVn?oc=5",
+      "published": "Wed, 30 Dec 2026 13:11:35 GMT"
     },
     {
       "source": "同花顺",
-      "title": "现货黄金失守3530美元/盎司",
-      "summary": "现货黄金失守3530美元/盎司，日内跌0.39%。同花顺黄金现货价格报757.95元/克，现跌0.49%。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442831.shtml",
-      "published": "Wed, 30 Dec 2026 12:28:00 GMT"
+      "title": "华联股份：公司首次回购股份9841000股 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5ZWV0cUhVMkMtbzdCYnJub0J6ajlrTjh2Q0JyMGRxTkgtRFBJTUJJcFE5RTNSQV9pM3FmeE1NLXVjbV91NnBPd1pEeDdPTGRadWh5b1VlbXZCbGtvOTZHTlN3?oc=5\" target=\"_blank\">华联股份：公司首次回购股份9841000股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5ZWV0cUhVMkMtbzdCYnJub0J6ajlrTjh2Q0JyMGRxTkgtRFBJTUJJcFE5RTNSQV9pM3FmeE1NLXVjbV91NnBPd1pEeDdPTGRadWh5b1VlbXZCbGtvOTZHTlN3?oc=5",
+      "published": "Wed, 30 Dec 2026 13:00:44 GMT"
     },
     {
       "source": "同花顺",
-      "title": "11月我国国际收支货物和服务贸易进出口规模56741亿元",
-      "summary": "国家外汇管理局12月30日发布数据显示，2026年11月，我国国际收支口径的货物和服务贸易进出口规模56741亿元，顺差7062亿元。按美元计值，2026年11月，我国国际收支货物和服务贸易出口4752亿美元，进口3700亿美元，顺差1052亿美元。（新华社）",
-      "link": "https://news.10jqka.com.cn/20261230/c683442829.shtml",
-      "published": "Wed, 30 Dec 2026 12:27:56 GMT"
+      "title": "*ST晶华收盘市值2.998亿元首次低于3亿元，叠加财务造假面临双重退市风险 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaZ2l4VTlkZjNBRnlJNTJIaDV2SHA1X1FKMHRjOWtDNEhJQzN1S1FCSEwtZ05iVjVhaWd6RWRncVQxR0RoSWNpMjNBQWpIZl80bnRxMmlVZU5maWxCT0hZTUp3?oc=5\" target=\"_blank\">*ST晶华收盘市值2.998亿元首次低于3亿元，叠加财务造假面临双重退市风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaZ2l4VTlkZjNBRnlJNTJIaDV2SHA1X1FKMHRjOWtDNEhJQzN1S1FCSEwtZ05iVjVhaWd6RWRncVQxR0RoSWNpMjNBQWpIZl80bnRxMmlVZU5maWxCT0hZTUp3?oc=5",
+      "published": "Wed, 30 Dec 2026 12:19:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "上海首个绿电直连项目并网落地",
-      "summary": "上海首个绿电直连项目“冠华崇明风电绿电直连项目”今天（30日）完成并网、顺利落地。据国家电网上海市电力公司介绍，该项目风电装机规模16.68兆瓦，采用单用户并网型绿电直连模式，预计年发电量约为4000万千瓦时，相当于每年减少二氧化碳排放2.12万吨。（上观新闻）",
-      "link": "https://news.10jqka.com.cn/20261230/c683442819.shtml",
-      "published": "Wed, 30 Dec 2026 12:26:52 GMT"
+      "title": "宝色股份：回购注销106.35万股限制性股票完成，注册资本减少106.35万元 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHV2dDWlF4eXZFZzYxaFUzdGJhS05UZkJVMVpuanNtTjJSN1FubVUxUUJmeUxnVndNWGZyV25hSXFNOE5tSy1XbV9kSS12V0tlNzBoX1JTZVRUR1hoSWc?oc=5\" target=\"_blank\">宝色股份：回购注销106.35万股限制性股票完成，注册资本减少106.35万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHV2dDWlF4eXZFZzYxaFUzdGJhS05UZkJVMVpuanNtTjJSN1FubVUxUUJmeUxnVndNWGZyV25hSXFNOE5tSy1XbV9kSS12V0tlNzBoX1JTZVRUR1hoSWc?oc=5",
+      "published": "Wed, 30 Dec 2026 11:47:13 GMT"
     },
     {
       "source": "同花顺",
-      "title": "雷赛智能：更正2025年年报第四季度扣非净利润及2026年三季报变动比例",
-      "summary": "雷赛智能公告，因工作人员失误，公司对《2025年年度报告》及《2026年第三季度报告》中个别数据进行更正。其中，2025年年报第四季度归属于上市公司股东的扣除非经常性损益的净利润由5755.65万元更正为6159.83万元，全年扣非净利润2.17亿元不变；2026年三季报因变动比例计算公式设置有误，对资产负债表项目“同期增减”比例进行更正，如交易性金融资产由-59.95%更正为-37.48%。本次更正不影响营业收入、归属于上市公司股东的净利润、经营活动产生的现金流量净额、归属于上市公司股东的净资产、总资产等主要财务数据。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442804.shtml",
-      "published": "Wed, 30 Dec 2026 12:26:18 GMT"
+      "title": "*ST国中：股票连续7个交易日收盘价跌破1元/股 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xNno3ZFlkanY4UUdLTVNTTloydGN4aEIxZ1llUGFBOEVUeC1PeVVPNk4yWlZmYmZ3Q3hoMUhQY19FQXc3cEJUelllajlUTkt2d1BmdmNDZm45dHM1UWc?oc=5\" target=\"_blank\">*ST国中：股票连续7个交易日收盘价跌破1元/股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xNno3ZFlkanY4UUdLTVNTTloydGN4aEIxZ1llUGFBOEVUeC1PeVVPNk4yWlZmYmZ3Q3hoMUhQY19FQXc3cEJUelllajlUTkt2d1BmdmNDZm45dHM1UWc?oc=5",
+      "published": "Wed, 30 Dec 2026 11:47:15 GMT"
     },
     {
       "source": "同花顺",
-      "title": "国海证券：第十一届董事会选举王海河为董事长并聘任度万中为总裁",
-      "summary": "国海证券公告，公司于2026年12月30日召开第十一届董事会第一次会议，选举王海河为公司第十一届董事会董事长，任期三年；同意聘任度万中为公司总裁，聘任谭志华为副总裁兼财务总监，郎蒙、汪成接、殷传陆为副总裁，覃力为合规总监兼董事会秘书，张宁为首席信息官，高菲为首席风险官，何如文为证券事务代表，上述人员任期三年，自本次董事会会议审议通过之日起至第十一届董事会届满之日止。会议应到董事9人，实到董事9人，各项议案均获同意9票、反对0票、弃权0票。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442801.shtml",
-      "published": "Wed, 30 Dec 2026 12:26:14 GMT"
+      "title": "永泰能源收盘价0.95元首次低于1元，触发面值退市风险 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WQzE4ZVZMZ01YYUJ0dzdOQmxSZWZLcy1vTnZ1YnN6VGJoOV9sVzgyYmJGajAxcXFUcmVnd1FiQnhNc2JkN3RLNC1MVzF0SVd6dGlRdTFheExVNmgtWWpXTENB?oc=5\" target=\"_blank\">永泰能源收盘价0.95元首次低于1元，触发面值退市风险</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WQzE4ZVZMZ01YYUJ0dzdOQmxSZWZLcy1vTnZ1YnN6VGJoOV9sVzgyYmJGajAxcXFUcmVnd1FiQnhNc2JkN3RLNC1MVzF0SVd6dGlRdTFheExVNmgtWWpXTENB?oc=5",
+      "published": "Wed, 30 Dec 2026 12:19:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "云煤能源：拟以7290万元为底价挂牌转让大西洋焊接45%股权",
-      "summary": "云煤能源公告，公司第十届董事会第二十三次临时会议审议通过多项议案：同意公开挂牌转让持有的云南大西洋焊接材料有限公司45%股权，以评估值7290万元为挂牌转让底价；同意打包转让全资子公司师宗煤焦化工有限公司100%股权及相关债权，股权转让底价以经备案的评估结果为依据确定；同意与云南昆钢集团财务有限公司续签《金融服务协议》，每日最高存款余额不超过3亿元，每日最高贷款余额不超过3亿元；同意于2027年1月15日召开2026年第四次临时股东会。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442797.shtml",
-      "published": "Wed, 30 Dec 2026 12:26:08 GMT"
+      "title": "中航沈飞：控股股东200.00万股限售股将于1月8日上市流通 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2TVlQLVRTemxoSzVDNExJUjdyOWNnSVlEWTlIdWY0STlfUUw1S3k0R19pQ3JsNW5NZlpoLXN2XzhpUWliOTNyQUFObEZUbzc4YVQySVlfQjJLTHJUV05DQ1FR?oc=5\" target=\"_blank\">中航沈飞：控股股东200.00万股限售股将于1月8日上市流通</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2TVlQLVRTemxoSzVDNExJUjdyOWNnSVlEWTlIdWY0STlfUUw1S3k0R19pQ3JsNW5NZlpoLXN2XzhpUWliOTNyQUFObEZUbzc4YVQySVlfQjJLTHJUV05DQ1FR?oc=5",
+      "published": "Wed, 30 Dec 2026 12:19:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "泰达股份：收购四家公司100%股权完成交割，交易价格5.95亿元",
-      "summary": "泰达股份公告，公司此前披露拟以公开摘牌方式收购上海康尊所属上海泷蝶、德江中环、惠民中环及郸城中环四家公司100%股权，交易价格为5.95亿元。截至本公告披露日，公司已签署股权转让协议之补充协议，已按约定支付相应股权转让款项，四家公司已完成工商变更登记并取得新的《营业执照》，收购事项已完成实际控制权交割工作，已完成交易标的与中赋科技及上海康尊之间往来欠款的支付。交割完成后，公司将持有上述四家公司100%股权，并将其纳入合并报表范围。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442796.shtml",
-      "published": "Wed, 30 Dec 2026 12:26:03 GMT"
+      "title": "东方雨虹：控股股东李卫国质押2756.00万股、解押3072.00万股 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNDRVcTNNNjNtY0NwSUt1aTRtTWlxV0dRZDdydGt5QmNwNmhybThwNEZPcHE2LTJKSGVxZWVyZzFvd0xpOGxxLVVBb040TWgwOGhKWlEzM255aEh1dHkyYWNB?oc=5\" target=\"_blank\">东方雨虹：控股股东李卫国质押2756.00万股、解押3072.00万股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNDRVcTNNNjNtY0NwSUt1aTRtTWlxV0dRZDdydGt5QmNwNmhybThwNEZPcHE2LTJKSGVxZWVyZzFvd0xpOGxxLVVBb040TWgwOGhKWlEzM255aEh1dHkyYWNB?oc=5",
+      "published": "Wed, 30 Dec 2026 12:24:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "招商蛇口：第四届董事会2026年第十三次临时会议审议通过经理层成员薪酬清算方案",
-      "summary": "招商蛇口公告，公司第四届董事会2026年第十三次临时会议于2026年12月30日以通讯方式举行，应到董事9人，实到董事9人。会议审议并通过《经理层成员薪酬清算方案》的议案，董事长朱文凯，董事、总经理聂黎明回避了表决，董事会以7票同意，0票反对，0票弃权的表决结果审议通过。上述议案已经公司第四届董事会薪酬与考核委员会第十一次会议审议通过。",
-      "link": "https://news.10jqka.com.cn/20261230/c683442795.shtml",
-      "published": "Wed, 30 Dec 2026 12:25:59 GMT"
+      "title": "*ST易录重整转增10.8亿股实施完毕 12月31日复牌 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obXNvMWhGWFFsVkc3aHkwamxmdWdEMVo2TnpGQUFmYVh2WThxNUt2dnFjTVVxMzRWYVN4NTBuNnRWaW9rd0U3bUtxZEdrS3EtaXpxd0QtcmVIakR2SWdmb01n?oc=5\" target=\"_blank\">*ST易录重整转增10.8亿股实施完毕 12月31日复牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obXNvMWhGWFFsVkc3aHkwamxmdWdEMVo2TnpGQUFmYVh2WThxNUt2dnFjTVVxMzRWYVN4NTBuNnRWaW9rd0U3bUtxZEdrS3EtaXpxd0QtcmVIakR2SWdmb01n?oc=5",
+      "published": "Wed, 30 Dec 2026 11:49:51 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "金融街：公司目前日常生产经营活动正常 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdVd5WFpta0phaWVhN3dZcklOOU9QcnY1aVVURHZlSkN1bjhSRkhmVmZMd3cyYkRxbmxsUDcxOHVJT3BLT29ockl2bHFZNEtNbDJra1JCZ1BNSDJNbnc?oc=5\" target=\"_blank\">金融街：公司目前日常生产经营活动正常</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdVd5WFpta0phaWVhN3dZcklOOU9QcnY1aVVURHZlSkN1bjhSRkhmVmZMd3cyYkRxbmxsUDcxOHVJT3BLT29ockl2bHFZNEtNbDJra1JCZ1BNSDJNbnc?oc=5",
+      "published": "Wed, 30 Dec 2026 12:22:15 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社12月30日电，波罗的海干散货指数涨3.95%，报1746.41点。",
+      "summary": "财联社12月30日电，波罗的海干散货指数涨3.95%，报1746.41点。",
+      "link": "https://www.cls.cn/detail/2577664",
+      "published": "Wed, 30 Dec 2026 13:12:00 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社12月30日电，美元指数向上触及107，为2025年2月来首次，日内涨0.19%。",
+      "summary": "财联社12月30日电，美元指数向上触及107，为2025年2月来首次，日内涨0.19%。<br /><img src=\"https://image.cls.cn/images/20261230/zoyMy6VPH5_1274x580.png\" />",
+      "link": "https://www.cls.cn/detail/2577652",
+      "published": "Wed, 30 Dec 2026 13:07:13 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "【财联社早知道】天津市量子科技产业联盟成立，量子密码服务平台同步发布，机构称AI+量子威胁加速密码迁移，它主要研发后量子安全密码产品和服务",
+      "summary": "",
+      "link": "https://www.cls.cn/detail/2577091",
+      "published": "Wed, 30 Dec 2026 13:05:00 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "国家邮政局：加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展",
+      "summary": "【国家邮政局：加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展】财联社12月30日电，国家邮政局召开局长办公会议。会议强调，要强化责任意识，结合岁末年初行业运行特点，认真做好元旦春节期间寄递服务保障工作。加强值班值守，强化风险防范和应对，开展重大风险隐患排查和消防隐患整治，严格落实寄递安全“三项制度”，严防烟花爆竹等各类禁寄物品流入寄递渠道，坚决防范遏制重特大事故发生。扎实做好快递员群体合法权益保障工作。要持续做好正风肃纪工作，营造风清气正节日氛围。&nbsp;会议要求，要加快发展新质生产力，加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展，推动科技创新和产业创新深度融合，建设现代寄递物流体系。要强化企业科技创新主体地位，促进产学研合作，加强行业技术人才队伍建设，推动创新成果加快转化为现实生产力。",
+      "link": "https://www.cls.cn/detail/2577615",
+      "published": "Wed, 30 Dec 2026 13:04:09 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "以色列外长召回以驻阿联酋大使",
+      "summary": "【以色列外长召回以驻阿联酋大使】财联社12月30日电，总台记者12月30日获悉，以色列外交部长拉皮德召回以色列驻阿联酋大使约西·沙利，并审议是否继续其任期。 (央视新闻)",
+      "link": "https://www.cls.cn/detail/2577610",
+      "published": "Wed, 30 Dec 2026 13:03:16 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社12月30日电，国内商品期货夜盘开盘涨跌不一，纯碱涨0.68%，pvc涨0.68%，焦煤涨0.58%，原油跌3.5%，甲醇跌2.96%，沪银跌2.22%，燃油跌2.12%。",
+      "summary": "财联社12月30日电，国内商品期货夜盘开盘涨跌不一，纯碱涨0.68%，pvc涨0.68%，焦煤涨0.58%，原油跌3.5%，甲醇跌2.96%，沪银跌2.22%，燃油跌2.12%。",
+      "link": "https://www.cls.cn/detail/2577606",
+      "published": "Wed, 30 Dec 2026 13:00:02 GMT"
     },
     {
       "source": "财联社",
@@ -243,46 +404,11 @@
       "published": "Wed, 30 Dec 2026 12:26:36 GMT"
     },
     {
-      "source": "财联社",
-      "title": "ST易购：第二次回购股份方案回购金额增至2.5亿元至5亿元",
-      "summary": "【ST易购：第二次回购股份方案回购金额增至2.5亿元至5亿元】财联社12月30日电，ST易购(002024.SZ)公告称，公司拟将第二次回购股份方案的回购资金总额由“不低于1.5亿元且不超过2.5亿元”调整为“不低于2.5亿元且不超过5亿元”，回购价格上限仍为1.56元/股，回购期限等其他内容不变。按调整后回购金额下限2.5亿元测算，预计回购股份约1.60亿股，约占总股本的1.73%；按上限5亿元测算，预计回购约3.21亿股，约占总股本的3.46%。本次调整已经公司第九届董事会第九次会议审议通过，无需提交股东会审议。",
-      "link": "https://www.cls.cn/detail/2577564",
-      "published": "Wed, 30 Dec 2026 12:23:15 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "【电报解读】重磅！两大央企相继表态将加大力度支持央企科技上市公司，机构称资本市场投资正向循环有望助推央企快步进入价值兑现阶段，快速梳理央企科技相关标的...",
-      "summary": "",
-      "link": "https://www.cls.cn/detail/2577557",
-      "published": "Wed, 30 Dec 2026 12:18:55 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "深交所终止艺感科技创业板发行上市审核",
-      "summary": "【深交所终止艺感科技创业板发行上市审核】财联社12月30日电，因深圳市艺感科技股份有限公司、保荐人广发证券股份有限公司撤回发行上市申请，根据《深圳证券交易所股票发行上市审核规则》第六十二条，深交所决定终止其创业板发行上市审核。",
-      "link": "https://www.cls.cn/detail/2577562",
-      "published": "Wed, 30 Dec 2026 12:16:56 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "消息称本月死于汽车爆炸的伊朗科学家系遭以色列暗杀",
-      "summary": "【消息称本月死于汽车爆炸的伊朗科学家系遭以色列暗杀】财联社12月30日电，据伊朗方面30日消息，本月20日死于汽车爆炸的伊朗科学家系遭以色列暗杀。 (央视新闻)",
-      "link": "https://www.cls.cn/detail/2577561",
-      "published": "Wed, 30 Dec 2026 12:16:14 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "佰仁医疗：因解除婚姻关系进行股份分割 实控人金磊拟向李凤玲合计转让总股本31.98%",
-      "summary": "【佰仁医疗：因解除婚姻关系进行股份分割 实控人金磊拟向李凤玲合计转让总股本31.98%】财联社12月30日电，佰仁医疗(688198.SH)公告称，公司控股股东、实控人金磊因解除婚姻关系进行股份分割，拟分两批将其直接持有的44,083,291股(占总股本31.9844%)转让给李凤玲，双方已签署《一致行动协议》，李凤玲就公司所有重大事项的决议与金磊保持一致意见。本次权益变动后，金磊及一致行动人合计控制公司股份101,006,051股，持股比例73.2845%，未发生变化，不会导致公司控股股东、实控人发生变化，不涉及控制权变更。本次权益变动尚未完成股份过户登记等相关手续。",
-      "link": "https://www.cls.cn/detail/2577560",
-      "published": "Wed, 30 Dec 2026 12:15:46 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "财联社12月30日电，纳斯达克100指数期货上涨0.5%，触及盘中高点。",
-      "summary": "财联社12月30日电，纳斯达克100指数期货上涨0.5%，触及盘中高点。",
-      "link": "https://www.cls.cn/detail/2577558",
-      "published": "Wed, 30 Dec 2026 12:13:10 GMT"
+      "source": "华尔街见闻",
+      "title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布",
+      "summary": "<p style=\"text-align: justify;\">最近，围绕中国人工智能的发展，有一种担忧：</p>\n<p style=\"text-align: justify;\">如果以后先进算力越来越难获得，中国的人工智能，还能跟得上美国吗？</p>\n<p style=\"text-align: justify;\">引发这轮讨论的，是美国国会最近审议通过的《2026年出口管制现代化法案》。</p>\n<p style=\"text-align: justify;\">此前，美国国会参众两院一致通过了法案。随后，美国总统在社交媒体上表示，将“允许这项错误的立法继续推进”，但不会签署它。按照美国的立法程序，这意味着，法案仍将于明年1月初正式生效。</p>\n<p style=\"text-align: justify;\">美国限制中国购买先进芯片，大家已经不陌生了。但这一次，美国要管得更宽：</p>\n<p style=\"text-align: justify;\">除了不卖，中国企业想租用海外的算力，美国要管；中国企业想自己生产先进芯片，美国还要管其他国家向中国出口生产芯片所需要的设备，甚至是提供这些",
+      "link": "https://wallstreetcn.com/articles/3789243",
+      "published": "Wed, 30 Dec 2026 12:49:25 GMT"
     },
     {
       "source": "华尔街见闻",
@@ -390,11 +516,11 @@
       "published": "Wed, 30 Dec 2026 11:21:01 GMT"
     },
     {
-      "source": "华尔街见闻",
-      "title": "抖音系再调AI剧分账，提高版权及首发合作收益",
-      "summary": "<p style=\"text-align: left;\">12月30日，抖音集团短剧版权中心宣布调整AI剧分成系数，提高部分全版权作品及非全版权首发作品的分成收益。</p><p style=\"text-align: left;\">根据现行规则，单部AI剧的免费分成由当月新增有效时长、时长单价、AI剧类型系数及版权系数共同决定。本次调整主要涉及版权系数。</p><p style=\"text-align: left;\">其中，单部有效时长为60至120分钟的全版权作品，版权系数由1.2上调至1.5，120分钟以上的全版权作品维持最高档系数2。</p><p style=\"text-align: left;\">7月底，抖音集团短剧版权中心曾将AI剧全版权合作的时长门槛从120分钟降至60分钟。</p><p style=\"text-align: left;\">此次调整进一步缩小两个时长档位的分成差距，减少制作方为获得更高分成而人为拉长剧集的动力。</p><p style=\"text-align: left;\">与此同时，60分钟以上非全版权首发作品的版权系数由1上调至1.2，其余非全版权合作模式",
-      "link": "https://wallstreetcn.com/articles/3789229",
-      "published": "Wed, 30 Dec 2026 11:09:36 GMT"
+      "source": "第一财经",
+      "title": "“远航者”巫鸿｜第一财经年度人文面孔",
+      "summary": "<blockquote>\n<p>【编者按】我们，第一财经，决定从2026年年末起，每年集中采访数张“人文面孔”——那些颇有建树、过去几年亦有重要新作的文化界人士，将他们推介到更宏阔的公众视野中，让更多人了解他们的领域，他们的作品，他们的人生。</p>\n\n<p>这是每个人用自己的方式与介质汲取文化养分的时代。这个时代，应该谨言“大师”，但我们认为，仍然有一些思想者——美术史家、历史学家、社会学学者、电影人……他们的研究、创作和行动，在不断开掘人们目光所及的文化养分背后的源泉。他们的文化人格仍然像前贤那样，散发动人的光亮。于是，我们去到各地与他们交谈。这样的推选与记录，并非纸质时代的挣扎，而是始终相信，人文精神的传递与重光，是人类历久而不竭的需求。</p>\n</blockquote>\n\n<hr />\n<p style=\"text-align: center;\"><strong>人物简介</strong></p>\n\n<p>巫鸿，国际知名艺术史家、艺术批评家、策展人，芝加哥大学教授。其研究主线是中国古代美术与视觉文化，同时延伸到中国当代艺术、展览研究与策展实践，并致力于把中国艺术纳入全球艺术史",
+      "link": "https://www.yicai.com/news/103514284.html",
+      "published": "Wed, 30 Dec 2026 13:04:19 GMT"
     },
     {
       "source": "第一财经",
@@ -402,6 +528,13 @@
       "summary": "<p>岁聿云暮，三朝无远。</p>\n\n<p>对于即将过去的2026年，你有怎样的感受？第一财经杂志年末刊的封面用了“超纲了”三个字，在这个变动不居的时代，我觉得很贴切。无论是年初突如其来的中东危局，还是全球AI产业链股价令人瞠目结舌的过山车行情，再加上年底“全球AI教主”黄仁勋突然塌房，2026这张考卷，似乎每一题都是附加题。</p>\n\n<p>但是仔细回想过去的这几年，超纲几成常态：俄乌冲突持续多年无解，全球贸易战，巴以冲突，欧洲多国极右翼势力抬头，委内瑞拉总统甚至直接被外国特种部队掳走。很多考题都在多年复习的提纲之外，问题出在哪里？</p>\n\n<p>最近看到一篇对政治学家福山的采访，他在冷战结束之后，提出的著名论断“历史的终结”，一度被奉为圭臬，广为流传。但是数十年后，福山的思想轨迹发生了巨大转变，几乎放弃了原先的结论，开始信奉税收、再分配、公共福利，保障底层基本生活，削弱财富集中。</p>\n\n<p>福山的变化并非孤例，因为历史绝非线性发展，一时的潮流未见得必然成为规律，何况人类社会发展完全不同于科学研究，科研讲究以绝对的理性来寻找和服从物理世界的真理，而人类社会发展存在太多的前提条",
       "link": "https://www.yicai.com/news/103514227.html",
       "published": "Wed, 30 Dec 2026 12:48:09 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "AI进化速递丨阿里发布新一代语音模型Qwen-Audio-4",
+      "summary": "<p>①阿里发布新一代语音模型Qwen-Audio-4；<br /><br />②上纬新材启元机器人将发布H系列产品；<br /><br />③智元开源AGIBOT WORLD 2026空间智能数据集；<br /><br />④MAGI-2.5首发上线京东云灵境AIGC；<br /><br />⑤甲骨文借款至多160亿美元，用于购买OpenAI的数据中心芯片；<br /><br />⑥支付清算协会回应黑客借AI攻击银企直连账户：支付机构未接入银企直连付款通道 全面排查风险隐患；<br /><br />⑦马斯克等五大科技公司CEO将于明年2月9日出席美国众议院AI安全听证会。</p>",
+      "link": "https://www.yicai.com/news/103514229.html",
+      "published": "Wed, 30 Dec 2026 12:47:21 GMT"
     },
     {
       "source": "第一财经",
@@ -507,6 +640,13 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yejVDRFl1c2JIUWNWa3VrWEY4MmhIWWpjb3hURERtdzlRNUtOVzRMY2wyYWtEbEdjWEZ2VkFKMVJRSXAxb2JpRVBlU1o1R0ZlM3R3Ynpka2ZIb0llN0xfNw?oc=5\" target=\"_blank\">东方雨虹：控股股东李卫国质押2756.00万股、解押3072.00万股</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yejVDRFl1c2JIUWNWa3VrWEY4MmhIWWpjb3hURERtdzlRNUtOVzRMY2wyYWtEbEdjWEZ2VkFKMVJRSXAxb2JpRVBlU1o1R0ZlM3R3Ynpka2ZIb0llN0xfNw?oc=5",
       "published": "Wed, 30 Dec 2026 12:21:44 GMT"
+    },
+    {
+      "source": "央行政策",
+      "title": "明年房贷利率会降吗 降准降息预期增加 - 中华网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWlR5LUwtQmViNDhUTE5TeEdBSVpHYmJBYUdqeHgwUWptTC1KZWlqRUZvVG14Y1RRSGE4STRFeXFRUkRFbnJXZWdEWUpheWlnaE1lWlNXaURpc19lQUhfQ2tVMjY4aEZib09qaHpLdUc?oc=5\" target=\"_blank\">明年房贷利率会降吗 降准降息预期增加</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中华网</font>",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWlR5LUwtQmViNDhUTE5TeEdBSVpHYmJBYUdqeHgwUWptTC1KZWlqRUZvVG14Y1RRSGE4STRFeXFRUkRFbnJXZWdEWUpheWlnaE1lWlNXaURpc19lQUhfQ2tVMjY4aEZib09qaHpLdUc?oc=5",
+      "published": "Wed, 30 Dec 2026 13:07:55 GMT"
     }
   ]
 }
