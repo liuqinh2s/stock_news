@@ -1,22 +1,22 @@
 {
   "date": "2026-12-31",
   "hour": "16",
-  "total": 97,
-  "fetched_at": "2026-12-31T16:00:59.704306+08:00",
+  "total": 72,
+  "fetched_at": "2026-12-31T16:45:16.174855+08:00",
   "news": [
-    {
-      "source": "新浪财经",
-      "title": "午评：创业板指半日涨0.47% 软件开发板块涨幅居前 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVHNVlMV0Jranh5NDZ0SWlKdVg1ZGM0TmtCUGlRLXF4dzlVNWE4OXZwV3k5UGptWjRFTC1RNDBMVmhmakpaYU9UQnFkN0V6Y3NWRDhxUkl3UU1lemh6dFB4SEk1WGo3cUdoakRNZmczQlk2dzlpN3FucU80WDRJcUwyelFaanM?oc=5\" target=\"_blank\">午评：创业板指半日涨0.47% 软件开发板块涨幅居前</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVHNVlMV0Jranh5NDZ0SWlKdVg1ZGM0TmtCUGlRLXF4dzlVNWE4OXZwV3k5UGptWjRFTC1RNDBMVmhmakpaYU9UQnFkN0V6Y3NWRDhxUkl3UU1lemh6dFB4SEk1WGo3cUdoakRNZmczQlk2dzlpN3FucU80WDRJcUwyelFaanM?oc=5",
-      "published": "Thu, 31 Dec 2026 06:44:00 GMT"
-    },
     {
       "source": "新浪财经",
       "title": "A股-研报详情 - 新浪网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOMU9aUV9Ba2RMWjRsQnlDN2hqdHMwQW1lbEVSYm96Ny0ydWNiNmVrVDZpdG90ZUNQTy1tZ2NHbndoUHltandlN3VKOGJVVUtjS1NaZ3hhZmt3ekYzX3hjX3hpdjhnYm5maW9FS3ZaenliZlZ6aEt3bDk0YTBSMHVKUUVXOXFVRzk4azlaeEdRaUpRdFE5eWUzb0Y2bFM3bTNqQWhPWg?oc=5\" target=\"_blank\">A股-研报详情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMU9aUV9Ba2RMWjRsQnlDN2hqdHMwQW1lbEVSYm96Ny0ydWNiNmVrVDZpdG90ZUNQTy1tZ2NHbndoUHltandlN3VKOGJVVUtjS1NaZ3hhZmt3ekYzX3hjX3hpdjhnYm5maW9FS3ZaenliZlZ6aEt3bDk0YTBSMHVKUUVXOXFVRzk4azlaeEdRaUpRdFE5eWUzb0Y2bFM3bTNqQWhPWg?oc=5",
       "published": "Thu, 31 Dec 2026 06:51:45 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "A股-研报详情 - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3BvOXRsb3BOMGVwZG1JXzU1M0REXzBQMnlicWRRVzA3ZFRXdGtQWnFrTW9lN253VHloZzJzTUxDdVNsaTJyVy1HVVluVUdQTG51LUhaaHVjREJaYkt1TzlZT2l6eU1pbGtUeUpINEVWQnJrWS1rRkt5aW5EWGgyQ0prU3ZyM1RpcnlGQ2sxYWFEMnRhTTdaNVlhVG1XUjVHeHJ2Tg?oc=5\" target=\"_blank\">A股-研报详情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3BvOXRsb3BOMGVwZG1JXzU1M0REXzBQMnlicWRRVzA3ZFRXdGtQWnFrTW9lN253VHloZzJzTUxDdVNsaTJyVy1HVVluVUdQTG51LUhaaHVjREJaYkt1TzlZT2l6eU1pbGtUeUpINEVWQnJrWS1rRkt5aW5EWGgyQ0prU3ZyM1RpcnlGQ2sxYWFEMnRhTTdaNVlhVG1XUjVHeHJ2Tg?oc=5",
+      "published": "Thu, 31 Dec 2026 08:32:28 GMT"
     },
     {
       "source": "新浪财经",
@@ -34,20 +34,6 @@
     },
     {
       "source": "新浪财经",
-      "title": "博迈科股价涨3.09%，长信基金旗下2只基金重仓，合计持有59.03万股浮盈赚取34.24万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU4tVUdjdmQwYjlOcENxdFp6bVdQMHpSM2NwcXJYU2JVdkZQVFpOZlNlbmphOVNCeDctV3ctRWZoLW1UR2JnT0RidzZUblgtdTFzdmVQbXhmTzlndDFYczhXOWlFMk1DQ0xsRVo1TU96WmFOYURDQXJHOWpYYXdUUllZaTZ3MHc1SFc2Z3d5Q3JVY1FTZ3lDd0swbU01d0ZfZXNTOHRfdw?oc=5\" target=\"_blank\">博迈科股价涨3.09%，长信基金旗下2只基金重仓，合计持有59.03万股浮盈赚取34.24万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU4tVUdjdmQwYjlOcENxdFp6bVdQMHpSM2NwcXJYU2JVdkZQVFpOZlNlbmphOVNCeDctV3ctRWZoLW1UR2JnT0RidzZUblgtdTFzdmVQbXhmTzlndDFYczhXOWlFMk1DQ0xsRVo1TU96WmFOYURDQXJHOWpYYXdUUllZaTZ3MHc1SFc2Z3d5Q3JVY1FTZ3lDd0swbU01d0ZfZXNTOHRfdw?oc=5",
-      "published": "Thu, 31 Dec 2026 06:21:29 GMT"
-    },
-    {
-      "source": "新浪财经",
-      "title": "盐湖股份股价涨3.15%，民生加银基金旗下3只基金重仓，合计持有23.69万股浮盈赚取18万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTU16QXR5STVhOG5lTV9PZzJpUTlTT1paUFJBWk5pd1hjbUZZTS1aVURwakwxbjhzdXF1WG9PRDRBeDdmSDRMbTBPa29oamZ3cVM2VG5qTnBReEgyRTMzRk0zR05KNGdwU3ZZN1ZENWZHQzVwUm5nWkJNc3VWOG5iNFc4ckJVSVJ2YjlZZjd1SmVuY0xoWnFoLXcwRHFyaTg0c01XbENjSQ?oc=5\" target=\"_blank\">盐湖股份股价涨3.15%，民生加银基金旗下3只基金重仓，合计持有23.69万股浮盈赚取18万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTU16QXR5STVhOG5lTV9PZzJpUTlTT1paUFJBWk5pd1hjbUZZTS1aVURwakwxbjhzdXF1WG9PRDRBeDdmSDRMbTBPa29oamZ3cVM2VG5qTnBReEgyRTMzRk0zR05KNGdwU3ZZN1ZENWZHQzVwUm5nWkJNc3VWOG5iNFc4ckJVSVJ2YjlZZjd1SmVuY0xoWnFoLXcwRHFyaTg0c01XbENjSQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:16:03 GMT"
-    },
-    {
-      "source": "新浪财经",
       "title": "A股-研报详情 - 新浪网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPSE5scFdwN0xWREpoNVgyMGk4SVlHRmhGSTMxazlTWEJ3N1Q3OUQ3NU9Ob0N3MUM0dlB1S2pXVF9ERlpudXNKZzRjcTA2QVdBUFVGUllLMVlqdjkwc1hQYXB2Qk9ZY0pPRGNpQTlRd2Uxa0ZybXE3eTZiYlRzQUlaNFZZbFdwU2lvTng1azZ5a2tWbWFVWjRhNnZGcUtzX3lNR0pjcA?oc=5\" target=\"_blank\">A股-研报详情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSE5scFdwN0xWREpoNVgyMGk4SVlHRmhGSTMxazlTWEJ3N1Q3OUQ3NU9Ob0N3MUM0dlB1S2pXVF9ERlpudXNKZzRjcTA2QVdBUFVGUllLMVlqdjkwc1hQYXB2Qk9ZY0pPRGNpQTlRd2Uxa0ZybXE3eTZiYlRzQUlaNFZZbFdwU2lvTng1azZ5a2tWbWFVWjRhNnZGcUtzX3lNR0pjcA?oc=5",
@@ -62,20 +48,6 @@
     },
     {
       "source": "新浪财经",
-      "title": "航天电器股价涨3.41%，申万菱信基金旗下1只基金重仓，持有6.06万股浮盈赚取10.18万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWpUNE9CT0xGTFVTajIyV25nRUhNZlNheUtqbl9HTzJvclNYRmVKcWlrVFRQOURUd0ZJVmtUcUN5alB3c3Bpdk1mSEVjbEtyS1hRaGxQSDlYZ01xZTVNSHg5V05nME1rc3d1WVlpNC1UbDEyVjlWaTdMdlRwbmV5bWR2eG9sa2FQNFB6Mkx0OW9LTnhiN1JRNG4wNlJ0VDE2V0UzYkh3SQ?oc=5\" target=\"_blank\">航天电器股价涨3.41%，申万菱信基金旗下1只基金重仓，持有6.06万股浮盈赚取10.18万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWpUNE9CT0xGTFVTajIyV25nRUhNZlNheUtqbl9HTzJvclNYRmVKcWlrVFRQOURUd0ZJVmtUcUN5alB3c3Bpdk1mSEVjbEtyS1hRaGxQSDlYZ01xZTVNSHg5V05nME1rc3d1WVlpNC1UbDEyVjlWaTdMdlRwbmV5bWR2eG9sa2FQNFB6Mkx0OW9LTnhiN1JRNG4wNlJ0VDE2V0UzYkh3SQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:08:38 GMT"
-    },
-    {
-      "source": "新浪财经",
-      "title": "聚辰股份股价涨3.53%，长盛基金旗下1只基金重仓，持有1773股浮盈赚取4290.66元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxITTdtcDJTZC1LSTdJX1BFNzJZanlsLTkxeEg0d3MtRDFWOVlMUFd0V20zRTEzMVRIaHA0anlYRFlOZW14Ynk0ZWxlajE2WkhRT2NVX1I4ZmpUUXhjMGRSU2NMbl9wRG9FMWVJbEFBRDdlWVl0Nm83TFN3a3hRSHlYUEZuaXU2T25rd2NEa1hSVGpiYjYxa1VaV19hV0pmVnI5cUdZRQ?oc=5\" target=\"_blank\">聚辰股份股价涨3.53%，长盛基金旗下1只基金重仓，持有1773股浮盈赚取4290.66元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUxITTdtcDJTZC1LSTdJX1BFNzJZanlsLTkxeEg0d3MtRDFWOVlMUFd0V20zRTEzMVRIaHA0anlYRFlOZW14Ynk0ZWxlajE2WkhRT2NVX1I4ZmpUUXhjMGRSU2NMbl9wRG9FMWVJbEFBRDdlWVl0Nm83TFN3a3hRSHlYUEZuaXU2T25rd2NEa1hSVGpiYjYxa1VaV19hV0pmVnI5cUdZRQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:08:10 GMT"
-    },
-    {
-      "source": "新浪财经",
       "title": "中船防务股价连续5天上涨累计涨幅7.53%，创金合信基金旗下1只基金持29.98万股，浮盈赚取51.87万元 - 新浪财经",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjVQN1JVcmthV1FBYWdRbFRZSlVxNVBlNFUtbk9RVkZzRU9taTc0WUdNZE9HQ3l5OXhMOVJaTEZZdTFaMGUyUFlrMkpRSXJhdF9IbFlXRV9qNkc5T3RDOUo3bkFFYy1SczlwdmJDS3BBYVpFRE43Vy1sRXMzZWMwU24yX2h2R0FJTGxuUFJsU2dRSVdvbjg5UUduZExDZndfT2VsRVJ6WQ?oc=5\" target=\"_blank\">中船防务股价连续5天上涨累计涨幅7.53%，创金合信基金旗下1只基金持29.98万股，浮盈赚取51.87万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjVQN1JVcmthV1FBYWdRbFRZSlVxNVBlNFUtbk9RVkZzRU9taTc0WUdNZE9HQ3l5OXhMOVJaTEZZdTFaMGUyUFlrMkpRSXJhdF9IbFlXRV9qNkc5T3RDOUo3bkFFYy1SczlwdmJDS3BBYVpFRE43Vy1sRXMzZWMwU24yX2h2R0FJTGxuUFJsU2dRSVdvbjg5UUduZExDZndfT2VsRVJ6WQ?oc=5",
@@ -87,13 +59,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEI0b21fNnhMS2lXeVk4TVpyd0tjTTl2bmVoRkJOQ3pZdnhIck9YQWQwU29laU5xTTNEUzFtV1JHNmdzdFMzTS10TTFZOW83aEJmdHF3UWRPOFd2Ukc0dlB6bEZ3NFZyRDdfdnpORXY4RW9reXFxd2tqdEFuc0FEYjVjck82MEFBRmNrMW5weW04X244RlZRRk5reTJ3aU1ZeGtDd3hZdw?oc=5\" target=\"_blank\">中集集团股价连续3天上涨累计涨幅5.51%，大成基金旗下1只基金持9.54万股，浮盈赚取5.44万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEI0b21fNnhMS2lXeVk4TVpyd0tjTTl2bmVoRkJOQ3pZdnhIck9YQWQwU29laU5xTTNEUzFtV1JHNmdzdFMzTS10TTFZOW83aEJmdHF3UWRPOFd2Ukc0dlB6bEZ3NFZyRDdfdnpORXY4RW9reXFxd2tqdEFuc0FEYjVjck82MEFBRmNrMW5weW04X244RlZRRk5reTJ3aU1ZeGtDd3hZdw?oc=5",
       "published": "Thu, 31 Dec 2026 07:00:52 GMT"
-    },
-    {
-      "source": "新浪财经",
-      "title": "指南针股价涨3.05%，前海开源基金旗下1只基金重仓，持有7.06万股浮盈赚取9.32万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXRvcVktdVJjYjBMQTNMNmNGMkdCdDg1SEQzdHNzbTNqel8zclRDcTNkTmZJRVJwLU1EdDduX2I4Z2l3dnRCZ3RmNEREUXFEU1B3bnl2bnhoWGppTzJreDJYNUpQN1EydW9SVzFnQ3dWNEtCM3Q5MXlmV0ZmaTFLcm5uamJKSGc5Yi1VUG1sSC1BeXFZOWFTbk4wTC1zenExRDlQOWxIaw?oc=5\" target=\"_blank\">指南针股价涨3.05%，前海开源基金旗下1只基金重仓，持有7.06万股浮盈赚取9.32万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXRvcVktdVJjYjBMQTNMNmNGMkdCdDg1SEQzdHNzbTNqel8zclRDcTNkTmZJRVJwLU1EdDduX2I4Z2l3dnRCZ3RmNEREUXFEU1B3bnl2bnhoWGppTzJreDJYNUpQN1EydW9SVzFnQ3dWNEtCM3Q5MXlmV0ZmaTFLcm5uamJKSGc5Yi1VUG1sSC1BeXFZOWFTbk4wTC1zenExRDlQOWxIaw?oc=5",
-      "published": "Thu, 31 Dec 2026 06:09:04 GMT"
     },
     {
       "source": "新浪财经",
@@ -118,20 +83,6 @@
     },
     {
       "source": "新浪财经",
-      "title": "正帆科技股价涨3.21%，海富通基金旗下2只基金重仓，合计持有68.29万股浮盈赚取111.32万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkhadnhTQi1ZbUZSTnQ3LVNVV1Q0WjNRWl92dEtQRkF4NUY3Y241Q1laOVlSb1U4enpiOFlWdFFiVEVPaU5Mc285ZE1YR0dQQ1YwTlhUZUR1OTVEQ2FFSjZqcWpDSWQ4RWYtTUtIdVFxcDBFSng1QXVSTGxnYjVBY1psVDFZdzduVGs3eW9CWmtzd1ZiRVNHaXY0N1JNTXEtQVBfN2dKTQ?oc=5\" target=\"_blank\">正帆科技股价涨3.21%，海富通基金旗下2只基金重仓，合计持有68.29万股浮盈赚取111.32万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkhadnhTQi1ZbUZSTnQ3LVNVV1Q0WjNRWl92dEtQRkF4NUY3Y241Q1laOVlSb1U4enpiOFlWdFFiVEVPaU5Mc285ZE1YR0dQQ1YwTlhUZUR1OTVEQ2FFSjZqcWpDSWQ4RWYtTUtIdVFxcDBFSng1QXVSTGxnYjVBY1psVDFZdzduVGs3eW9CWmtzd1ZiRVNHaXY0N1JNTXEtQVBfN2dKTQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:03:40 GMT"
-    },
-    {
-      "source": "新浪财经",
-      "title": "帝尔激光股价涨3.3%，兴证全球基金旗下2只基金位居十大流通股东，合计持有469.88万股浮盈赚取897.47万元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNemtxWHNBZnBxLTVjc29NZGFCUk8waWJtaEZYZWpHVnV6bktBd3lIVmhlRmVuT0FvazJYeU1jd3hHczdxLV9xS2JEeFRWZUVjWHY2TS1Bb0NTSm5WSVFDbzJBLV9QazdYUXlKa2VjVnBVRFdoSTFkdFVfdUd6R2FmX09ndmhMcFV2aFhBQ2hPRlgwQlhnVVZ2M2xlS20tNS1qVHYxSmp6QQ?oc=5\" target=\"_blank\">帝尔激光股价涨3.3%，兴证全球基金旗下2只基金位居十大流通股东，合计持有469.88万股浮盈赚取897.47万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNemtxWHNBZnBxLTVjc29NZGFCUk8waWJtaEZYZWpHVnV6bktBd3lIVmhlRmVuT0FvazJYeU1jd3hHczdxLV9xS2JEeFRWZUVjWHY2TS1Bb0NTSm5WSVFDbzJBLV9QazdYUXlKa2VjVnBVRFdoSTFkdFVfdUd6R2FmX09ndmhMcFV2aFhBQ2hPRlgwQlhnVVZ2M2xlS20tNS1qVHYxSmp6QQ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:29:55 GMT"
-    },
-    {
-      "source": "新浪财经",
       "title": "招商南油股价连续5天上涨累计涨幅6.4%，国泰基金旗下1只基金持800.2万股，浮盈赚取176.04万元 - 新浪财经",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDluU3Fpc0dXRW9lY21qcWxCaVZPNnQ4d0dsWDJVTGhqV08wNUFnc3RidGt2aTVHUDBLSXh6RjJGSVpOcml0X1NXaVc1QUpoUXplT3NxV2N1bnVYX1IwQVplUXBpRTBvV2pQTVBHMXhWMUhYcWhqUm5wQU5NVUxvRm52VHBOZzNsUmd6ODNBS2RrQ1V6dGtCb2xkMnFWaUJTcFRxcFA3VQ?oc=5\" target=\"_blank\">招商南油股价连续5天上涨累计涨幅6.4%，国泰基金旗下1只基金持800.2万股，浮盈赚取176.04万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDluU3Fpc0dXRW9lY21qcWxCaVZPNnQ4d0dsWDJVTGhqV08wNUFnc3RidGt2aTVHUDBLSXh6RjJGSVpOcml0X1NXaVc1QUpoUXplT3NxV2N1bnVYX1IwQVplUXBpRTBvV2pQTVBHMXhWMUhYcWhqUm5wQU5NVUxvRm52VHBOZzNsUmd6ODNBS2RrQ1V6dGtCb2xkMnFWaUJTcFRxcFA3VQ?oc=5",
@@ -143,6 +94,20 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3JsQzhXbFNtWTBNVE9iTms5TWN3TTVDMDJ5alRYYUt5U1F4RllJbnl4alhqM05IN2JoX2RPZDF3djlaWnpwXzl0T3NOV0tTLXB6NmNtWUlNd2M0ZERHR3k4QV8yVkRqMmZ0Y1BHZ1Z5S1E1THF1ZVF1dUxUc2RTeUN3WnpVY0EyeUljbHNpaXpsT3ByVzlhYmUzdFA5ZWZqNnpCX3A1aw?oc=5\" target=\"_blank\">中国重汽股价连续10天上涨累计涨幅17.8%，宝盈基金旗下1只基金持100.69万股，浮盈赚取348.39万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR3JsQzhXbFNtWTBNVE9iTms5TWN3TTVDMDJ5alRYYUt5U1F4RllJbnl4alhqM05IN2JoX2RPZDF3djlaWnpwXzl0T3NOV0tTLXB6NmNtWUlNd2M0ZERHR3k4QV8yVkRqMmZ0Y1BHZ1Z5S1E1THF1ZVF1dUxUc2RTeUN3WnpVY0EyeUljbHNpaXpsT3ByVzlhYmUzdFA5ZWZqNnpCX3A1aw?oc=5",
       "published": "Thu, 31 Dec 2026 07:01:04 GMT"
+    },
+    {
+      "source": "新浪财经",
+      "title": "深南电路股价涨3%，永赢基金旗下8只基金重仓，合计持有699.31万股浮盈赚取3685.34万元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg4bWMwR0NlNFFBSURRVzVvcDNnZWtvcUQ5RDlPMEZTWFRhTUo0VlRHWlVyOUVXcEVYS3hiQTFjVkhoeDZxYVViRzlvbmk1ejdxd1B2bHlRSjVFa0FQVDJGd1dBTmhVRzV0RVZLa190VEV2UllsZFR5cE5PZUFXbVlTVXBTUmt2TEo5VHlQMXItMEt0SzVCeU9rWTliSGlCV2lMclZDYw?oc=5\" target=\"_blank\">深南电路股价涨3%，永赢基金旗下8只基金重仓，合计持有699.31万股浮盈赚取3685.34万元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg4bWMwR0NlNFFBSURRVzVvcDNnZWtvcUQ5RDlPMEZTWFRhTUo0VlRHWlVyOUVXcEVYS3hiQTFjVkhoeDZxYVViRzlvbmk1ejdxd1B2bHlRSjVFa0FQVDJGd1dBTmhVRzV0RVZLa190VEV2UllsZFR5cE5PZUFXbVlTVXBTUmt2TEo5VHlQMXItMEt0SzVCeU9rWTliSGlCV2lMclZDYw?oc=5",
+      "published": "Thu, 31 Dec 2026 06:57:16 GMT"
+    },
+    {
+      "source": "东方财富",
+      "title": "A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdXhHU3hoYmFWQXNYTklwQW5qQjB0Y2xaRG9Yd2tJQUhFVk4yY3dJTHhEa0szc2VmN00wM0d0OExpSnNLa0VMd203QnFMNWZPOE5JaWlndU81MldiS0tSVQ?oc=5\" target=\"_blank\">A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdXhHU3hoYmFWQXNYTklwQW5qQjB0Y2xaRG9Yd2tJQUhFVk4yY3dJTHhEa0szc2VmN00wM0d0OExpSnNLa0VMd203QnFMNWZPOE5JaWlndU81MldiS0tSVQ?oc=5",
+      "published": "Thu, 31 Dec 2026 07:13:26 GMT"
     },
     {
       "source": "东方财富",
@@ -160,367 +125,311 @@
     },
     {
       "source": "东方财富",
-      "title": "财通证券徐近峰：创业板做市商制度落地 进一步完善资本市场稳市机制 - 东方财富",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5jeG5FMlpnejJjRkdlWkNrTFFGcXE2MTBVYmZJN0hIa250WWluMV8wb3Jkb2NBdjJFREJOaHJld05lNEtCNy12WEJUem9IeXNUaTctQXpmaTNMdmxTeXl0c2RmRlYwU3NuV1RZNA?oc=5\" target=\"_blank\">财通证券徐近峰：创业板做市商制度落地 进一步完善资本市场稳市机制</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jeG5FMlpnejJjRkdlWkNrTFFGcXE2MTBVYmZJN0hIa250WWluMV8wb3Jkb2NBdjJFREJOaHJld05lNEtCNy12WEJUem9IeXNUaTctQXpmaTNMdmxTeXl0c2RmRlYwU3NuV1RZNA?oc=5",
-      "published": "Thu, 31 Dec 2026 06:13:43 GMT"
+      "title": "宇隆科技登陆创业板 上市首日股价高开287% - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CRVQxNW54T3hPem5jOUdiN1hGaW1XWUh3RTRDTWNuVTY5LVJ2NU9XQkxUQnBzY284VHYxU0NvVWJ0MXpza3VLcWdvTFUzeUNDQTNOQ3UtYnZfQW1uREhiNGxQaGNaZw?oc=5\" target=\"_blank\">宇隆科技登陆创业板 上市首日股价高开287%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CRVQxNW54T3hPem5jOUdiN1hGaW1XWUh3RTRDTWNuVTY5LVJ2NU9XQkxUQnBzY284VHYxU0NvVWJ0MXpza3VLcWdvTFUzeUNDQTNOQ3UtYnZfQW1uREhiNGxQaGNaZw?oc=5",
+      "published": "Thu, 31 Dec 2026 07:46:25 GMT"
     },
     {
       "source": "同花顺",
-      "title": "国防部：任何阻挠中国实现统一的图谋都不会得逞",
-      "summary": "12月31日下午，国防部举行例行记者会，国防部新闻发言人张晓刚大校发布消息。记者：美国国会近日通过《豪猪法案》，拟将台湾纳入美国《武器出口管制法》相关条款的适用范围，将重大对台军售的国会审查期由30天缩短至15天，并将国会通知门槛提高至2500万美元。此外，法案还提出评估建立美国盟友向台湾转让美制武器的加快审批机制。请问对此有何评论？张晓刚：台湾问题纯属中国内政，不容任何外来干涉。我们敦促美方恪守一个中国原则和中美三个联合公报，停止与中国台湾地区开展任何形式的官方往来和军事联系，停止武装台湾，将不支持“台独”落到实处。任何在台湾问题上的越线挑衅都将遭到坚决回应，任何阻挠中国实现统一的图谋都不会得逞。（新华社）",
-      "link": "https://news.10jqka.com.cn/20261231/c683472306.shtml",
-      "published": "Thu, 31 Dec 2026 07:53:12 GMT"
+      "title": "山鹰国际：公司股票连续20个交易日收盘价低于1元触及交易类强制退市，自2027年1月4日起停牌",
+      "summary": "山鹰国际公告，截至2026年12月31日，公司股票收盘价0.34元，已连续20个交易日每日股票收盘价均低于1元，触及《股票上市规则》规定的交易类强制退市情形，公司股票可能被上交所终止上市。公司股票自2027年1月4日开市起停牌，上交所将在公告终止上市决定之日后5个交易日内予以摘牌，交易类强制退市公司股票不进入退市整理期。此外，收购人程俊先生向公司全体股东发出部分要约，要约收购股份数量为3.1亿股，要约收购价格为1.18元/股，要约收购期限为2026年12月4日至2027年2月1日；截至2026年12月30日，公司股份总数为62.05亿股，本次要约收购预受要约股份总数为13.89亿股，占公司股份总数的22.38%。",
+      "link": "https://news.10jqka.com.cn/20261231/c683480828.shtml",
+      "published": "Thu, 31 Dec 2026 08:44:04 GMT"
     },
     {
       "source": "同花顺",
-      "title": "吉华集团：信托诉讼一审获判赔偿2746.77万元",
-      "summary": "吉华集团公告，公司此前购买陆家嘴信托－华鼎18号集合资金信托计划5000万元，到期未收到本金及部分理财收益，于2025年10月21日提起诉讼。公司于2026年12月29日收到上海市浦东新区人民法院一审判决书，判决被告陆家嘴国际信托有限公司赔偿公司损失2746.77万元，驳回公司其余诉讼请求；案件受理费34.97万元，由公司负担13.99万元，被告负担20.98万元。截至公告披露日，公司已计提减值准备金额4102.77万元。本次判决为一审判决，尚未生效。",
-      "link": "https://news.10jqka.com.cn/20261231/c683472269.shtml",
-      "published": "Thu, 31 Dec 2026 07:51:46 GMT"
+      "title": "成都公布智能网联汽车发展促进办法",
+      "summary": "成都市正式公布了《成都市智能网联汽车发展促进办法》，2027年2月1日起正式实施。《办法》共六章三十八条，从推动产业发展、强化基础设施建设、支持推广应用、筑牢安全保障等方面，为智能网联汽车产业高质量发展提供政策支持和保障。（人民财讯）",
+      "link": "https://news.10jqka.com.cn/20261231/c683480803.shtml",
+      "published": "Thu, 31 Dec 2026 08:43:54 GMT"
     },
     {
       "source": "同花顺",
-      "title": "光智科技：控股子公司签署6.01亿美元磷化铟衬底长期供货协议",
-      "summary": "光智科技公告，公司控股子公司VITAL ADVANCED MATERIALS INTERNATIONAL CO.,LIMITED（香港光智）与Coherent Corp.签署长期供货协议，约定香港光智在2027–2029年期间为Coherent Corp.位于欧洲的工厂提供6英寸磷化铟衬底，协议总金额为6.01亿美元，三年预付款合计1.65亿美元。协议自双方最终签署之日起生效，于2029年12月31日终止。截至公告披露日，香港光智已收到本协议项下约定的2027年部分6英寸磷化铟衬底采购订单与部分预付款。本协议金额占公司最近一个会计年度经审计主营业务收入的比例超过100%，且绝对金额超过2亿元。协议需取得6英寸磷化铟衬底出口许可证，实际交易金额以采购订单及出口许可证批准数量为准，履约效果存在不达预期的风险。",
-      "link": "https://news.10jqka.com.cn/20261231/c683472260.shtml",
-      "published": "Thu, 31 Dec 2026 07:51:35 GMT"
+      "title": "新加坡近期发生多起网络安全事件",
+      "summary": "近期，新加坡接连发生多起网络安全事件，部分事件涉及超百万人的个人信息安全。马来亚银行新加坡分行近日表示，正在处理一起涉及旗下网上银行平台的网络安全事件，超过一千名客户受到影响，客户被转走资金总额达22.7万新加坡元（约合人民币116万元）。本月稍早时候，新加坡樟宜机场集团发布声明称，云端计算环境遭到未经授权的访问，约170万名乘客的护照资料被窃取。此外，新加坡电信和医疗卫生领域也接连发生网络安全事件。短期内密集发生的网络安全事件，引发外界对数据安全和个人信息保护的关注。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261231/c683480463.shtml",
+      "published": "Thu, 31 Dec 2026 08:41:51 GMT"
     },
     {
       "source": "同花顺",
-      "title": "逸豪新材：向特定对象发行股票申请获深交所受理",
-      "summary": "逸豪新材公告，公司于2026年12月30日收到深交所出具的《关于受理赣州逸豪新材料股份有限公司向特定对象发行股票申请文件的通知》，深交所对公司报送的向特定对象发行股票的申请文件进行了核对，认为申请文件齐备，决定予以受理。本次向特定对象发行股票事项尚需通过深交所审核，并经中国证监会同意注册后方可实施。",
-      "link": "https://news.10jqka.com.cn/20261231/c683472228.shtml",
-      "published": "Thu, 31 Dec 2026 07:50:09 GMT"
+      "title": "商务部：自贸试验区第八批改革试点经验在全国推广",
+      "summary": "在商务部今天（12月31日）举行的例行新闻发布会上，新闻发言人介绍，近日，第八批共23项自由贸易试验区改革试点经验发布，在全国范围和特定区域推广，进一步释放改革开放政策红利。商务部新闻发言人黄玲表示，改革试点经验中，“生物医药进境便利化模式”等19项向全国复制推广，“优化海域资源要素配置机制”等4项向沿海地区等特定区域复制推广。这些改革试点经验的复制推广，有利于实现改革成果共享，形成更加普惠公平的营商环境。截至目前，国家层面已累计复制推广508项自贸试验区改革创新成果。下一步，商务部将继续支持各自贸试验区深化改革探索，及时总结推广“试得好、看得准、风险可控”的创新成果。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261231/c683480120.shtml",
+      "published": "Thu, 31 Dec 2026 08:39:46 GMT"
     },
     {
       "source": "同花顺",
-      "title": "易事特：董事黄浩、徐前权因非本公司事项收到行政处罚决定书，各被罚50万元",
-      "summary": "易事特公告，公司此前于2026年12月17日披露董事黄浩、独立董事徐前权因非本公司事项收到湖北监管局《行政处罚事先告知书》。公司今日收到二人通知，因同一事项，其正式收到湖北监管局下发的《行政处罚决定书》（[2026]31号），湖北监管局决定对黄浩、徐前权给予警告，并分别处以50万元罚款。上述行政处罚事项系二人在湖北能特任职期间发生，与公司无关，预计不会对公司的日常经营活动产生不利影响。",
-      "link": "https://news.10jqka.com.cn/20261231/c683472179.shtml",
-      "published": "Thu, 31 Dec 2026 07:48:11 GMT"
+      "title": "国家铁路元旦假期运输预计发送旅客7800万人次",
+      "summary": "记者31日从中国国家铁路集团有限公司获悉，铁路元旦假期运输自2026年12月31日启动，至2027年1月4日结束，为期5天，国家铁路预计发送旅客7800万人次，其中1月1日为客流最高峰。据国铁集团客运部有关负责人介绍，铁路部门将加大客运能力供给，在12月28日实施2027年一季度列车运行图的基础上实行高峰运行图，日均计划开行旅客列车1.3万列，安排加开跨铁路局集团公司旅客列车518列。（新华社）",
+      "link": "https://news.10jqka.com.cn/20261231/c683480070.shtml",
+      "published": "Thu, 31 Dec 2026 08:39:26 GMT"
     },
     {
       "source": "同花顺",
-      "title": "乐心股份：控股子公司2项医疗器械注册证延续申请获受理",
-      "summary": "乐心股份公告，公司控股子公司深圳市瑞康宏业科技开发有限公司近日收到广东省药品监督管理局通知，其申请的数字式多道心电图机医疗器械注册证和心电工作站医疗器械注册证延续事宜均已获得受理。其中，数字式多道心电图机注册证原到期日为2027年7月17日，现申请延续至2032年7月17日；心电工作站注册证原到期日为2027年7月4日，现申请延续至2032年7月4日。上述延续事宜目前尚处于受理阶段，后续仍需相关机构进一步核准认证。",
-      "link": "https://news.10jqka.com.cn/20261231/c683472178.shtml",
-      "published": "Thu, 31 Dec 2026 07:48:07 GMT"
+      "title": "君实生物：授权复星万邦开发JS203，获2.18亿元首付款",
+      "summary": "君实生物公告，公司与复星医药全资子公司复星万邦签订授权许可协议，授权其在大中华地区开发、注册、生产及商业化JS203（CD20/CD3双抗）。公司将获得2.18亿元（含税）不可抵扣且不可退还的首付款，并有资格获得5300万元（含税）近期开发里程碑付款、最高达16.38亿元（含税）的开发、生产技术转移和销售里程碑付款，以及大中华地区净销售额双位数百分比的分级销售提成。协议已于签署之日起生效。",
+      "link": "https://news.10jqka.com.cn/20261231/c683479179.shtml",
+      "published": "Thu, 31 Dec 2026 08:34:08 GMT"
     },
     {
       "source": "同花顺",
-      "title": "商务部：国家层面已累计复制推广508项自贸试验区改革创新成果",
-      "summary": "12月31日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了《关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知》有关重点内容。近日，国务院印发通知，复制推广第八批23项自贸试验区改革试点经验，主要包括贸易便利化举措、政府管理服务优化提升、支持产业发展的新模式等，其中，“生物医药进境便利化模式”等19项向全国复制推广，“优化海域资源要素配置机制”等4项向沿海地区等特定区域复制推广。这23项改革试点经验集中反映了自贸试验区积极开展首创性、集成式、差别化探索的新成果新经验。主要体现四个特点：一是突出自主推动开放。如“生物医药进境便利化模式”，通过建立生物医药企业和物品“白名单”，提高通关便利水平。二是突出扩大合作共赢。如“非洲输华食品准入预评估模式”，提高准入评估工作效率，加快非洲优质食品准入进程。三是突出赋能新质生产力发展。如“技术经理人股权激励模式”，通过激发技术经理人创新积极性，提升科技成果转化效率。四是突出安全韧性。如“以供应链为单元的海关风险评估模式”，为战略性新兴产业提供更加富有弹性的监管模式，保障供应链安全畅通。这些改革试点经验的复制推广，有利于实现改革成果共享",
-      "link": "https://news.10jqka.com.cn/20261231/c683472140.shtml",
-      "published": "Thu, 31 Dec 2026 07:46:54 GMT"
+      "title": "潞安环能：子公司余吾煤业被罚没2.18亿元",
+      "summary": "潞安环能公告，全资子公司山西潞安集团余吾煤业有限责任公司收到长治市规划和自然资源局出具的《行政处罚决定书》，因其存在未经批准、超出采矿权登记开采区域开采矿产资源的行为，被没收违法所得1.68亿元，并按违法所得的30%处以罚款5040.79万元，罚没款合计2.18亿元，占公司2026年9月末货币资金余额的1.50%。经初步测算，本次处罚预计减少公司2026年度归属于上市公司股东的净利润约2.18亿元。",
+      "link": "https://news.10jqka.com.cn/20261231/c683479161.shtml",
+      "published": "Thu, 31 Dec 2026 08:34:00 GMT"
     },
     {
       "source": "同花顺",
-      "title": "国防部：敦促美方将不支持台独落到实处",
-      "summary": "针对美方对台军售问题，国防部新闻发言人张晓刚今天（12月31日）表示，中国内政不容任何外来干涉，我们敦促美方恪守一个中国原则和中美三个联合公报，停止与中国台湾地区开展任何形式的官方往来和军事联系，停止武装台湾，将不支持“台独”落到实处。任何在台湾问题上的越线挑衅都将遭到坚决回应，任何阻挠中国实现统一的图谋都不会得逞。（央视军事）",
-      "link": "https://news.10jqka.com.cn/20261231/c683472047.shtml",
-      "published": "Thu, 31 Dec 2026 07:42:27 GMT"
+      "title": "长虹华意：公司及4名相关人员因收入跨期确认等问题被江西证监局采取监管措施",
+      "summary": "长虹华意公告，公司及相关人员近日收到江西证监局行政监管措施决定书。经查，公司存在出口销售收入跨期确认问题，涉及销售数量合计65.34万台，导致2025年度营业收入少计2361.72万元，占当年营业收入比重为0.20%；利润总额少计490.39万元，占当年利润比重为0.62%。此外，公司2025年对江西美菱电器有限责任公司等关联方往来款项合计1.03亿元未纳入组合账龄法计提坏账准备，对2024年合计约3692.28万元、2025年合计约9937.04万元的在产品未测试、未计提跌价准备。江西证监局决定对公司采取责令改正的行政监管措施并记入证券期货市场诚信档案，对董事长杨秀彪、总经理肖文艺、财务总监周恩亮、时任董事会秘书史强采取出具警示函的行政监管措施并记入证券期货市场诚信档案。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478961.shtml",
+      "published": "Thu, 31 Dec 2026 08:32:49 GMT"
     },
     {
       "source": "同花顺",
-      "title": "沙特阿美下调1月液化石油气出口价格",
-      "summary": "12月31日，沙特阿美公司发布声明称，1月装船的液化石油气（LPG）出口价格将下调。其中，丙烷价格定为每吨700美元，低于12月的730美元；丁烷价格定为每吨750美元，低于12月的790美元。此次下调结束了此前连续五个月的涨价趋势。（界面新闻）",
-      "link": "https://news.10jqka.com.cn/20261231/c683472028.shtml",
-      "published": "Thu, 31 Dec 2026 07:41:22 GMT"
+      "title": "科创信息：持股5%以上股东刘星沙终止向腾龙空天协议转让5%股份",
+      "summary": "科创信息公告，公司持股5%以上股东刘星沙此前于2026年5月13日与共青城梅花腾龙空天投资合伙企业（有限合伙）签署股份转让协议，拟以协议转让方式向其转让公司无限售流通股股票12056948股（占公司总股本的5%）。2026年12月31日，公司收到刘星沙出具的告知函，因受让方腾龙空天无法按照原协议约定时限足额支付股份转让价款，双方协商一致签署终止协议，终止本次协议转让。截至公告披露日，上述拟转让股份尚未办理过户登记手续，双方权益未发生变动。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478948.shtml",
+      "published": "Thu, 31 Dec 2026 08:32:44 GMT"
     },
     {
       "source": "同花顺",
-      "title": "青茂边检站年验放出入境旅客超3900万人次，再创新高",
-      "summary": "珠海边检总站青茂边检站消息，截至12月31日，今年经青茂口岸出入境人员突破3900万人次，刷新历史纪录，同比增长约8%。持续攀升的客流，见证了粤港澳大湾区人员往来更加便捷、经贸合作更加紧密、人文交流更加热络。（大湾区之声）",
-      "link": "https://news.10jqka.com.cn/20261231/c683471934.shtml",
-      "published": "Thu, 31 Dec 2026 07:37:57 GMT"
+      "title": "昊志机电：拟以1.35亿元-2亿元回购公司股份",
+      "summary": "昊志机电公告，拟以1.35亿元-2亿元回购公司股份，回购价格不超过85元/股。回购股份的用途为维护公司价值及股东权益，所回购股份将全部通过集中竞价交易方式出售，公司将在披露回购结果暨股份变动公告之日起满12个月后开始出售，并自该公告披露之日起三年内完成出售；若未能在上述期限内完成出售，尚未出售的回购股份将予以注销。按回购金额上限2亿元、回购价格上限85元/股测算，预计回购股份数量235.29万股，约占当前公司总股本的0.76%；按回购金额下限1.35亿元测算，预计回购股份数量158.82万股，约占当前公司总股本的0.51%。回购资金来源为自有资金或自筹资金，回购期限自公司董事会审议通过本次回购方案之日起3个月内。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478934.shtml",
+      "published": "Thu, 31 Dec 2026 08:32:38 GMT"
     },
     {
       "source": "同花顺",
-      "title": "派能科技：累计回购公司股份173.11万股，支付5998.31万元",
-      "summary": "派能科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币1亿元（含）且不超过人民币2亿元（含），回购价格不超过人民币59.42元/股（含），回购股份用于股权激励或员工持股计划。截至2026年12月31日，公司已累计回购公司股份173.11万股，占公司总股本2.45亿股的比例为0.71%，回购成交最高价40元/股，最低价30.31元/股，支付资金总额5998.31万元（不含印花税、交易佣金等交易费用）。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471912.shtml",
-      "published": "Thu, 31 Dec 2026 07:37:33 GMT"
+      "title": "金盾股份：中强科技100%股权转让完成工商变更登记",
+      "summary": "金盾股份公告，公司此前披露拟终止清算注销全资子公司中强科技，并将中强科技100%股权以207.2万元转让给江阴方辰。2026年12月31日，中强科技完成上述股权转让的工商变更登记手续并取得最新营业执照，本次变更后公司不再持有中强科技股权。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478925.shtml",
+      "published": "Thu, 31 Dec 2026 08:32:33 GMT"
     },
     {
       "source": "同花顺",
-      "title": "普源精电：累计回购公司股份33.5万股，支付1029.01万元",
-      "summary": "普源精电公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币3000万元（含）且不超过人民币5000万元（含），回购股份价格不超过人民币63.75元/股，回购股份用于员工持股计划或股权激励。2026年12月，公司未通过上海证券交易所交易系统以集中竞价交易方式回购公司股份。截至2026年12月31日，公司通过上海证券交易所交易系统以集中竞价交易方式回购公司股份33.5万股，占公司总股本2.19亿股的0.15%，最高成交价为32.8元/股，最低成交价为28.44元/股，支付的资金总额为人民币1029.01万元（不含印花税、交易佣金等交易费用）。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471698.shtml",
-      "published": "Thu, 31 Dec 2026 07:32:37 GMT"
+      "title": "彩讯股份：控股子公司认缴1200万元参投半导体领域投资基金",
+      "summary": "彩讯股份公告，公司控股子公司北京彩讯智芯科技合伙企业（有限合伙）与专业投资机构海南华颖私募基金管理有限公司、北京经韬私募基金管理有限公司及其他有限合伙人共同认购嘉兴华颖鑫晖股权投资合伙企业（有限合伙）基金份额，彩讯智芯作为有限合伙人使用自有资金认缴出资1200万元，认缴出资比例为4.1365%。该投资基金认缴出资规模总计2.9亿元，拟最终投向半导体领域及半导体产业链中的新材料与器件等非上市企业股权。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478242.shtml",
+      "published": "Thu, 31 Dec 2026 08:27:42 GMT"
     },
     {
       "source": "同花顺",
-      "title": "恒力石化：累计回购公司股份1113.41万股，支付1.72亿元",
-      "summary": "恒力石化公告，公司此前审议通过第五期以集中竞价交易方式回购股份方案，回购资金总额不低于人民币2亿元（含），不超过人民币3亿元（含），回购价格不超过人民币25元/股（含），回购股份用于员工持股计划或股权激励。截至2026年12月31日，公司通过集中竞价交易方式累计回购股份数量1113.41万股，已回购股份占公司总股本的0.16%，成交的最低价格15.29元/股，成交的最高价格15.84元/股，已支付的总金额为1.72亿元（不含佣金、过户费等交易费用）。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471691.shtml",
-      "published": "Thu, 31 Dec 2026 07:32:32 GMT"
+      "title": "泰胜风能：副总裁赵建民因退休返聘合同期满辞职",
+      "summary": "泰胜风能公告，公司董事会于2026年12月31日收到副总裁赵建民提交的书面辞职报告，因退休返聘合同期满，双方不再续签，赵建民申请辞去公司副总裁职务，原定任期至2028年3月16日。辞职报告自送达董事会之日起生效，辞职后赵建民不再担任公司及子公司任何职务。截至公告披露日，赵建民未直接或间接持有公司股票，不存在未履行完毕的公开承诺，已完成工作交接手续，其离职不会影响公司正常生产经营。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478017.shtml",
+      "published": "Thu, 31 Dec 2026 08:26:13 GMT"
     },
     {
       "source": "同花顺",
-      "title": "上海凤凰：子公司金开投资100%股权完成过户，收回款项合计2.05亿元",
-      "summary": "上海凤凰公告，公司此前通过上海联合产权交易所公开挂牌转让所持全资子公司金开投资100%股权及相关债权，受让方为北芳储运，成交价格为1.38亿元。截至公告披露日，公司已全额收到股权转让价款1.38亿元，金开投资100%股权已完成产权交接及工商变更登记，公司已收回对和叶实业、和宇实业享有的6726.04万元债权，收回款项合计2.05亿元，本次交易已实施完毕，金开投资不再纳入公司合并报表范围。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471685.shtml",
-      "published": "Thu, 31 Dec 2026 07:32:19 GMT"
+      "title": "胜蓝股份：中标某机柜高速背板连接器及线缆组件项目，预计执行金额约22.7亿元",
+      "summary": "胜蓝股份公告，公司近日收到某客户《中标通知书》及《合作备忘录》，确认公司为某机柜高速背板连接器及线缆组件项目的中标单位，公司在此项目预计份额对应的执行金额约22.7亿元（含税），最终以实际订单为准。项目交付周期预计为公告之日起15个月内。截至公告披露日，公司尚未与交易对方签署正式合同。",
+      "link": "https://news.10jqka.com.cn/20261231/c683478010.shtml",
+      "published": "Thu, 31 Dec 2026 08:26:09 GMT"
     },
     {
       "source": "同花顺",
-      "title": "西安英孚瑞非制冷红外探测器封测产业化项目二期投产",
-      "summary": "据富吉瑞消息，12月29日下午，全资子公司西安英孚瑞科技有限公司非制冷红外探测器封测产业化项目二期投产。二期项目的投产，进一步提升了英孚瑞在非制冷红外探测器封装测试环节的产业化能力，也为富吉瑞红外产业链的整体布局提供了有力支撑。（人民财讯）",
-      "link": "https://news.10jqka.com.cn/20261231/c683471684.shtml",
-      "published": "Thu, 31 Dec 2026 07:32:18 GMT"
+      "title": "先河环保：拟将邢台顺科1.85亿元债务转让给河北顺德城发",
+      "summary": "先河环保公告，公司此前以公开摘牌方式收购邢台顺科100%股权，根据《股权转让协议》约定，邢台顺科特定债务共计2.01亿元由河北顺德城发收到股权转让首付款后一个月内清偿完毕，截至公告披露日河北顺德城发尚未完成清偿。为妥善解决上述债务清偿事宜，公司拟将邢台顺科应付中铁十二局工程款1.85亿元转让给河北顺德城发，债务转让协议已签署，自签订之日起生效。",
+      "link": "https://news.10jqka.com.cn/20261231/c683477998.shtml",
+      "published": "Thu, 31 Dec 2026 08:26:05 GMT"
     },
     {
       "source": "同花顺",
-      "title": "上海市新增14款已完成登记的生成式人工智能服务",
-      "summary": "12月31日，据“网信上海”微信公众号消息，截至12月31日，上海市新增14款已完成登记的生成式人工智能服务，累计已完成302款生成式人工智能服务登记。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471589.shtml",
-      "published": "Thu, 31 Dec 2026 07:28:18 GMT"
+      "title": "威胜信息：2026年12月中标合同金额合计2.69亿元",
+      "summary": "威胜信息公告，公司2026年12月中标中国南方电网有限责任公司2026年计量设备第一批框架招标项目等9个项目，中标金额合计2.69亿元，占公司2025年度经审计的营业总收入的9.05%。其中，中国南方电网有限责任公司2026年计量设备第一批框架招标项目中标金额1.56亿元。上述项目已进行中标候选人公示或结果公告，尚未与招标人签订相关正式合同。",
+      "link": "https://news.10jqka.com.cn/20261231/c683477982.shtml",
+      "published": "Thu, 31 Dec 2026 08:25:59 GMT"
     },
     {
       "source": "同花顺",
-      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
-      "summary": "近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工作时段停用等安全策略。三是全面收敛互联网暴露面，非必要禁止将办公系统、财务系统、银企直联系统等直接接入公共互联网，或采取VPN接入、限制源IP地址访问等安全隔离措施。",
-      "link": "https://news.10jqka.com.cn/20261231/c683471546.shtml",
-      "published": "Thu, 31 Dec 2026 07:25:56 GMT"
+      "title": "天益医疗：与PMG分销合同已部分发货并确认收入，整体规模未达预计年度执行规模",
+      "summary": "天益医疗公告，公司此前于2024年10月31日与ProCure Medical GmbH签订《分销合同》，合同生效时间为2026年1月1日，有效期至2030年12月31日，合同第一年金额预计4000万美元。截至本公告披露日，该合同处于正常履行状态，公司已按PMG采购订单完成部分产品发货并确认相应销售收入，目前整体发货及确认收入规模尚未达到合同基本情况中预计的年度执行规模；后续订单下达及提货节奏以客户项目推进安排为准。本公告系对合同阶段性执行情况的说明，不涉及合同变更或新签协议。",
+      "link": "https://news.10jqka.com.cn/20261231/c683477975.shtml",
+      "published": "Thu, 31 Dec 2026 08:25:57 GMT"
     },
     {
       "source": "同花顺",
-      "title": "外交部：人工智能发展得越快，越需要解决好如何发展、如何治理的问题",
-      "summary": "12月31日，外交部发言人毛宁主持例行记者会。有记者提问，临近年底许多国内外辞典期刊和机构评审的年度词汇都与AI有关，聚焦AI发展的机遇风险以及AI时代的人的主体性，认为AI逼近技术起点和失控拐点。同时，近期美国AI头部企业却曝出通过批量采购图书和破坏性扫描训练自身大模型，但限制外部用户使用大模型，这一做法在国际上遭致大量批评和抵制，发言人有何评论？毛宁表示，人工智能发展得越快，越需要解决好如何发展、如何治理的问题。中方一贯主张人工智能应当以人为本、向上向善，始终受控于人，造福于民。人工智能不是少数国家和企业的专属，人工智能的红利应由全人类共享，构筑排他性壁垒，谋求技术垄断，只会限制创新空间，加剧数字鸿沟。各方应当在联合国和世界人工智能合作组织的框架下，加强对话合作，共同探索公正合理的治理体系，确保人工智能普惠包容、安全有序地发展。（澎湃新闻）",
-      "link": "https://news.10jqka.com.cn/20261231/c683471512.shtml",
-      "published": "Thu, 31 Dec 2026 07:24:05 GMT"
+      "title": "山西前11个月煤层气产量超140亿立方米",
+      "summary": "记者近日从山西省统计局获悉，2026年前11个月，山西煤层气总产量达到144.4亿立方米，约占同期全国煤层气总产量的80%。这一数据充分体现出山西在全国煤层气生产格局中的重要地位，也反映出山西在推动清洁能源开发、保障能源供应方面持续取得的积极成效。(新华社)",
+      "link": "https://news.10jqka.com.cn/20261231/c683477909.shtml",
+      "published": "Thu, 31 Dec 2026 08:25:31 GMT"
     },
     {
       "source": "同花顺",
-      "title": "外交部：愿同包括俄罗斯在内的各国开展航天合作",
-      "summary": "12月31日，外交部发言人毛宁主持例行记者会。有记者问，俄罗斯和中国最近在航天领域开展了积极合作，请问从国家和民间外交的角度来看，中俄在这个领域的联合项目前景如何？两国的这些努力能否有助于维护和平与安全，推进在2027年及可预见的未来的国际多边合作？毛宁表示，中俄两国在航天领域保持着密切的合作，为国际航天事业作出积极贡献。探索浩瀚宇宙是人类共同的事业和梦想，中方愿在平等互利、和平利用、包容发展的基础上，同包括俄罗斯在内的各国开展航天合作。（央视新闻）",
-      "link": "https://news.10jqka.com.cn/20261231/c683471503.shtml",
-      "published": "Thu, 31 Dec 2026 07:23:53 GMT"
+      "title": "商务部：将继续深入推进中西部特色电商产业带发展",
+      "summary": "在商务部今天（12月31日）举行的例行新闻发布会上，新闻发言人介绍说，近年来，我国电子商务积极助力扩大内需、产业转型，越来越多的地方通过“电商+产业带”模式，指导企业以需定产，促进产供链高效协同。商务部新闻发言人黄玲表示，中西部特色电商产业带发展尤为亮眼，在满足消费者多元需求的同时，也促进了当地产业的发展。下一步，商务部将会同各地方继续深入中西部产业带，推动电商平台与当地中小企业对接，与快递物流企业深化合作，提升产业带集聚效应，让越来越多的特色产业能够共享电商发展红利。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261231/c683477823.shtml",
+      "published": "Thu, 31 Dec 2026 08:25:14 GMT"
     },
     {
       "source": "同花顺",
-      "title": "三部金融领域重要法律完成制定修改",
-      "summary": "12月31日，十四届全国人大常委会第二十六次会议表决通过金融法、新修订的银行业监督管理法、关于修改中国人民银行法的决定，均自2027年4月1日起施行。金融法是我国金融领域管总的基础性、综合性、统领性法律，定位于金融法律体系中的“1”，发挥指导、统领、规范作用。新修订的银行业监督管理法强化穿透式监管，完善监管举措，加强金融消费者权益保护，加强数字化监管等。修改中国人民银行法，加快完善中央银行制度，进一步健全宏观审慎制度框架，明确宏观审慎管理目标，统筹发展和安全等。立修并重，我国金融法治建设迎来重要里程碑，以法治护航金融高质量发展，更好守护百姓“钱袋子”。（新华社）",
-      "link": "https://news.10jqka.com.cn/20261231/c683471150.shtml",
-      "published": "Thu, 31 Dec 2026 07:18:02 GMT"
+      "title": "两名民主党人被曝2027年1月将宣布竞选美国总统",
+      "summary": "据美国方面当地时间12月30日消息，美国肯塔基州民主党籍州长安迪·贝希尔和加利福尼亚州民主党籍联邦众议员罗·康纳打算在2027年1月宣布竞逐总统职位。据悉，贝希尔自2019年起担任肯塔基州州长，康纳近10年来一直代表加州硅谷所在的国会众议院选区。两人分属民主党内不同派别，康纳是立场偏左的“进步”派，贝希尔的立场相对温和。多名知情人士称，康纳可能在2027年1月12日或14日出席集会活动时宣布竞选总统。他的发言人对此未明确否认，只说康纳会在1月就是否参选作出最终决定。贝希尔则可能在1月底公布参选。据了解，康纳和贝希尔先前已为正式竞选总统谋划数月。目前，多名民主党人已经开始会商竞选策略，招募顶尖人才。康纳和贝希尔宣布参选，可能对其他酝酿参选的民主党人构成压力。美国多名智库学者认为，民主党在2026年中期选举中大胜，不同派别的民主党人可能都认为自己的路线获得了验证，这可能增加2028年美国总统选举民主党内提名竞争的复杂性。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20261231/c683477722.shtml",
+      "published": "Thu, 31 Dec 2026 08:24:36 GMT"
     },
     {
       "source": "财联社",
-      "title": "2026十大熊股尘埃落定：多只地产股上榜 需警惕面值退市风险",
-      "summary": "【2026十大熊股尘埃落定：多只地产股上榜 需警惕面值退市风险】财联社12月31日电，2026年有630多股跌幅超过50%，其中70多股跌超70%。在剔除ST及退市股后，跌超70%的个股为39只，福星股份以85.33%的跌幅居首，天普股份、荣盛发展、富恒新材、淳中科技、美邦服饰也均跌超80%。跌幅排名居前的个股中，目前有多家上市公司股价低于1元，存在面值退市风险。<br /><img src=\"https://image.cls.cn/images/20261231/0Nx3CcSohL_991x3167.png\" />",
-      "link": "https://www.cls.cn/detail/2578483",
-      "published": "Thu, 31 Dec 2026 07:59:57 GMT"
+      "title": "财联社12月31日电，布伦特原油期货涨幅扩大至5%，报88.579美元/桶。",
+      "summary": "财联社12月31日电，布伦特原油期货涨幅扩大至5%，报88.579美元/桶。",
+      "link": "https://www.cls.cn/detail/2578593",
+      "published": "Thu, 31 Dec 2026 08:43:57 GMT"
     },
     {
       "source": "财联社",
-      "title": "国家金融监督管理总局召开银行业保险业高质量发展座谈会",
-      "summary": "【国家金融监督管理总局召开银行业保险业高质量发展座谈会】财联社12月31日电，金融监管总局近日分别召开银行业、保险业高质量发展座谈会，学习贯彻中央经济工作会议精神以及全国金融系统工作会议要求，听取银行保险机构对当前行业面临的形势研判和明年金融监管工作的意见建议。总局党委书记、局长丁向群主持会议。会议强调，银行保险机构要切实把思想和行动统一到党中央的决策部署上来，准确把握经济转型升级带来的金融需求变化，以自身高质量发展助力经济社会高质量发展。要全面加强风险防控，夯实资产质量，强化负债管理，牢牢守住风险底线。要将回归本源、强身健体作为转型发展的首要任务，树牢正确的经营观、业绩观、风险观，共同维护行业良好生态。要更好发挥金融对经济发展的支撑作用，进一步优化金融服务，加大对科技创新、“十五五”规划重大工程项目、“六张网”建设、民营和中小微企业、服务消费等领域的金融支持力度。会议要求，全系统全行业要做好岁末年初各项工作，优化元旦春节期间金融服务，压紧压实安全生产责任，助力营造和谐欢乐的节日氛围。",
-      "link": "https://www.cls.cn/detail/2578485",
-      "published": "Thu, 31 Dec 2026 07:59:43 GMT"
+      "title": "山鹰国际：连续20个交易日收盘价低于1元触及交易类强制退市 1月4日起停牌",
+      "summary": "【山鹰国际：连续20个交易日收盘价低于1元触及交易类强制退市 1月4日起停牌】财联社12月31日电，山鹰国际(600567.SH)公告称，截至2026年12月31日，公司股票收盘价0.34元，已连续20个交易日每日收盘价均低于1元，触及交易类强制退市情形，公司股票可能被上交所终止上市交易。根据《股票上市规则》，公司股票自2027年1月4日开市起停牌，上交所将在公司触及交易类强制退市情形停牌之日起5个交易日内发出拟终止上市的事先告知书，并在公告终止上市决定之日后5个交易日内予以摘牌。交易类强制退市公司股票不进入退市整理期。公司提示，收购人程俊部分要约收购期限为2026年12月4日至2027年2月1日，截至2026年12月30日预受要约股份占总股本22.38%。",
+      "link": "https://www.cls.cn/detail/2578591",
+      "published": "Thu, 31 Dec 2026 08:43:36 GMT"
     },
     {
       "source": "财联社",
-      "title": "两部门：中小企业发展专项资金不得用于平衡本级财政预算及偿还债务 骗取资金将收回并追责",
-      "summary": "【两部门：中小企业发展专项资金不得用于平衡本级财政预算及偿还债务 骗取资金将收回并追责】财政部、工业和信息化部印发《中小企业发展专项资金管理办法》，其中第十四条明确专项资金不得挤占、挪用，不得虚假列支，不得随意改变用途、变更支出项目和扩大使用范围。专项资金不得用于平衡本级财政预算及偿还债务，不得用于行政事业单位人员经费、机构运转经费等。第十六条明确财政部按照预算管理程序，最迟于每年中央预算得到批准后90日内将资金下达省级财政部门，并抄送财政部当地监管局。第二十四条规定对于违反国家法律、行政法规和本办法的规定，以虚报、冒领等手段骗取专项资金的，收回相关资金，依法追究相应责任。",
-      "link": "https://www.cls.cn/detail/2578480",
-      "published": "Thu, 31 Dec 2026 07:57:25 GMT"
+      "title": "中国外汇交易中心进一步降低银行间外汇市场收费标准",
+      "summary": "【中国外汇交易中心进一步降低银行间外汇市场收费标准】财联社12月31日电，为进一步贯彻国家减税降费政策精神，降低市场机构成本，经中国人民银行批准，中国外汇交易中心（以下简称外汇交易中心）进一步降低银行间外汇市场收费标准。现将2027年度收费方案通知如下。\n\n一、新增降费项目\n\n（一）外汇交易终端费\n\n1. 终端费从3000元人民币/台/月降为1000元人民币/台/月；\n\n2. 暂免每家成员机构前3台外汇交易终端费。\n\n（二）人民币外汇市场交易手续费\n\n1. 竞价交易手续费费率从万分之0.3降为万分之0.1；\n\n2. 所有模式（竞价、询价和撮合）、所有品种（即期和衍生品）交易均实行综合做市商机构7折、其他成员机构9折的交易手续费费率折扣优惠；\n\n3. 暂免人民币对非美货币交易手续费。\n\n（三）外币对市场交易手续费\n\n1. 做市商机构、其他成员机构所有模式（竞价、询价和撮合）的即期交易，手续费费率分别下调为万分之0.025、0.05；\n\n2. 远期、掉期交易手续费费率档位扩展为1周（含）以内、1周-6个月（含）、6个月以上三档，并将费率降至万分之0.0025、0.025、0.05；\n\n3.",
+      "link": "https://www.cls.cn/detail/2578590",
+      "published": "Thu, 31 Dec 2026 08:43:20 GMT"
     },
     {
       "source": "财联社",
-      "title": "12月31日连板股分析：网络安全概念全线爆发 天融信走出12天7板",
-      "summary": "【12月31日连板股分析：网络安全概念全线爆发 天融信走出12天7板】今日共77股涨停，连板股总数7只，其中三连板及以上个股3只，上一交易日共8只连板股，连板股晋级率37.5%（不含ST股、退市股）。个股方面，全市场超4700只个股上涨，短线情绪显著修复，天融信断板反包走出12天7板，此前6连跌停的天普股份反身拉出3连板，前期热门股常山北明、证通电子等反抽涨停。板块方面，网络安全概念全线爆发，中新赛克、吉大正元均晋级3连板，电科数字2连板，奇安信-U、盛邦安全走出20cm3天2板，权重紫光股份、三六零涨停，迪普科技、英方软件、邦彦技术等十余股20cm涨停；机器人概念强势反弹，征和工业6天3板，宁波华翔3天2板，福莱蒽特4天2板，粤宏远A上演“地天板”，嵘泰股份、宁波东力、能科科技等十余股涨停。<br /><img src=\"https://image.cls.cn/images/20261231/c5vZTbCHcz_1869x1167.png\" />",
-      "link": "https://www.cls.cn/detail/2578474",
-      "published": "Thu, 31 Dec 2026 07:55:23 GMT"
+      "title": "商务部：自贸试验区第八批改革试点经验在全国推广",
+      "summary": "【商务部：自贸试验区第八批改革试点经验在全国推广】财联社12月31日电，在商务部今天（12月31日）举行的例行新闻发布会上，新闻发言人介绍，近日，第八批共23项自由贸易试验区改革试点经验发布，在全国范围和特定区域推广，进一步释放改革开放政策红利。商务部新闻发言人黄玲表示，改革试点经验中，“生物医药进境便利化模式”等19项向全国复制推广，“优化海域资源要素配置机制”等4项向沿海地区等特定区域复制推广。这些改革试点经验的复制推广，有利于实现改革成果共享，形成更加普惠公平的营商环境。截至目前，国家层面已累计复制推广508项自贸试验区改革创新成果。下一步，商务部将继续支持各自贸试验区深化改革探索，及时总结推广“试得好、看得准、风险可控”的创新成果。",
+      "link": "https://www.cls.cn/detail/2578589",
+      "published": "Thu, 31 Dec 2026 08:42:17 GMT"
     },
     {
       "source": "财联社",
-      "title": "国防部回应孟加拉国宣布采购歼10CE",
-      "summary": "【国防部回应孟加拉国宣布采购歼10CE】财联社12月31日电，今天，国防部新闻发言人张晓刚表示，中方在军品出口方面一贯坚持慎重、负责的态度，愿意与友好国家分享中国装备建设成果，为地区与世界和平稳定发挥建设性作用。 (央视军事)",
-      "link": "https://www.cls.cn/detail/2578478",
-      "published": "Thu, 31 Dec 2026 07:54:56 GMT"
+      "title": "上海发布低温蓝色预警",
+      "summary": "【上海发布低温蓝色预警】财联社12月31日电，上海市气象台12月31日16时30分发布上海市低温蓝色预警信号：预计明天早晨，中心城区最低气温将降至零下1℃左右，郊区零下1℃至零下3℃，请敏感人群做好防寒保暖措施。此前发布的大风蓝色、寒潮蓝色预警维持中。",
+      "link": "https://www.cls.cn/detail/2578588",
+      "published": "Thu, 31 Dec 2026 08:41:39 GMT"
     },
     {
       "source": "财联社",
-      "title": "广汽资本有限公司增资至约36.6亿",
-      "summary": "【广汽资本有限公司增资至约36.6亿】财联社12月31日电，天眼查显示，近日，广汽资本有限公司发生工商变更，注册资本由约33.8亿人民币增至约36.6亿人民币。广汽资本有限公司成立于2013年4月，法定代表人为刘祥能，经营范围为企业自有资金投资、投资管理服务、投资咨询服务，由广州汽车集团股份有限公司全资持股。",
-      "link": "https://www.cls.cn/detail/2578476",
-      "published": "Thu, 31 Dec 2026 07:54:55 GMT"
+      "title": "大商所减免交割手续费等相关费用",
+      "summary": "【大商所减免交割手续费等相关费用】财联社12月31日电，大商所发布通知，经研究决定，自2027年1月1日起，实施如下手续费减免措施，交易所认定的高频交易者除外：1.免收期货交割手续费。2.免收标准仓单转让货款收付手续费。3.免收期转现手续费。4.减半收取套期保值交易手续费。",
+      "link": "https://www.cls.cn/detail/2578581",
+      "published": "Thu, 31 Dec 2026 08:37:58 GMT"
     },
     {
       "source": "财联社",
-      "title": "两名民主党人被曝1月将宣布竞选美国总统",
-      "summary": "【两名民主党人被曝1月将宣布竞选美国总统】财联社12月31日电，据美国《政治报》网站12月30日报道，美国肯塔基州民主党籍州长安迪·贝希尔和加利福尼亚州民主党籍联邦众议员罗·康纳打算在2027年1月宣布竞逐总统职位。据报道，贝希尔自2019年起担任肯塔基州州长，康纳近10年来一直代表加州硅谷所在的国会众议院选区。两人分属民主党内不同派别，康纳是立场偏左的“进步”派，贝希尔的立场相对温和。 (新华社)",
-      "link": "https://www.cls.cn/detail/2578469",
-      "published": "Thu, 31 Dec 2026 07:50:21 GMT"
+      "title": "君实生物：与复星万邦签订JS203授权许可协议",
+      "summary": "【君实生物：与复星万邦签订JS203授权许可协议】财联社12月31日电，君实生物(688180.SH)公告称，公司与复星医药全资子公司复星万邦签订《授权许可协议》，授权复星万邦关于JS203(CD20/CD3双抗)在大中华地区的开发、注册、生产及商业化权利。公司将获得2.18亿元(含税)首付款，并有资格获得5300万元(含税)近期开发里程碑付款、最高达16.377亿元(含税)的开发、生产技术转移和销售里程碑付款、不超过2500万元(含税)首个注册III期临床试验已产生费用付款，以及大中华地区净销售额双位数百分比的分级销售提成。本次交易不构成关联交易，亦不构成重大资产重组。",
+      "link": "https://www.cls.cn/detail/2578579",
+      "published": "Thu, 31 Dec 2026 08:34:59 GMT"
     },
     {
       "source": "财联社",
-      "title": "外资2026年卖超台股3.51兆元台币 创历史纪录",
-      "summary": "【外资2026年卖超台股3.51兆元台币 创历史纪录】财联社12月31日电，据中国台湾证交所初步数据，2026年全年外资卖超台股3.51兆元台币，创自2000年有记录以来最大年度卖超。",
-      "link": "https://www.cls.cn/detail/2578467",
-      "published": "Thu, 31 Dec 2026 07:49:45 GMT"
+      "title": "2026年基金发行量达1980只 发行份额超1.13万亿份",
+      "summary": "【2026年基金发行量达1980只 发行份额超1.13万亿份】财联社12月31日电，公募排排网数据显示，按认购起始日统计，截至2026年12月31日，全年共计有1980只新基开启认购，发行份额11327.08亿份，其中发行数量较2025年增长27.50%。",
+      "link": "https://www.cls.cn/detail/2578578",
+      "published": "Thu, 31 Dec 2026 08:34:10 GMT"
     },
     {
       "source": "财联社",
-      "title": "光智科技：控股子公司签署6.01亿美元磷化铟衬底长期供货协议",
-      "summary": "【光智科技：控股子公司签署6.01亿美元磷化铟衬底长期供货协议】财联社12月31日电，光智科技(300489.SZ)公告称，公司控股子公司香港光智与CoherentCorp.签署长期供货协议，约定2027—2029年期间为CoherentCorp.位于欧洲的工厂提供6英寸磷化铟衬底，协议总金额6.01亿美元，三年预付款合计1.65亿美元。CoherentCorp.系纽约证券交易所上市公司，为全球光子领域头部企业，具备相应履约能力。本协议金额占公司最近一个会计年度经审计主营业务收入的比例超过100%，若顺利履行预计将对公司履约年度经营成果产生积极影响。协议履行存在出口许可审批进度不及预期、客户需求及政策市场环境变化等风险，实际交易金额以采购订单及出口许可证批准数量为准。",
-      "link": "https://www.cls.cn/detail/2578466",
-      "published": "Thu, 31 Dec 2026 07:48:26 GMT"
+      "title": "昊志机电：拟1.35亿元至2亿元回购股份",
+      "summary": "【昊志机电：拟1.35亿元至2亿元回购股份】财联社12月31日电，昊志机电(300503.SZ)公告称，公司拟以集中竞价交易方式回购公司A股股份，回购资金总额不低于1.35亿元且不超过2亿元，回购价格不超过85元/股，资金来源为自有资金或自筹资金。本次回购股份用于维护公司价值及股东权益，回购期限为自董事会审议通过回购方案之日起3个月内。按回购金额上限测算，预计回购股份约235.29万股，约占公司总股本的0.76%。",
+      "link": "https://www.cls.cn/detail/2578576",
+      "published": "Thu, 31 Dec 2026 08:33:06 GMT"
     },
     {
       "source": "财联社",
-      "title": "2026十大牛股出炉：算力硬件股依旧领跑 机器人概念紧随其后",
-      "summary": "【2026十大牛股出炉：算力硬件股依旧领跑 机器人概念紧随其后】财联社12月31日电，2026年A股收官，十大牛股新鲜出炉，科技股依旧是霸榜，九州一轨以近260%的涨幅成为2026年股王，田中精机、行云科技以超200%的涨幅挤入前三。涨幅前十的个股中，近一半公司都涉及算力硬件产业链，田中精机、福赛科技则是机器人，近岸蛋白、药康生物两家医药生物股，绿盟科技年末搭上网络安全风口挤掉金安国纪进入前十。<br /><img src=\"https://image.cls.cn/images/20261231/U8PQpm72x7_990x3160.png\" />",
-      "link": "https://www.cls.cn/detail/2578461",
-      "published": "Thu, 31 Dec 2026 07:47:26 GMT"
+      "title": "北京市新增1款已完成备案的生成式人工智能服务",
+      "summary": "【北京市新增1款已完成备案的生成式人工智能服务】财联社12月31日电，根据《生成式人工智能服务管理暂行办法》，截至2026年12月31日，北京市新增1款已完成备案的生成式人工智能服务，累计已完成337款生成式人工智能服务备案。",
+      "link": "https://www.cls.cn/detail/2578575",
+      "published": "Thu, 31 Dec 2026 08:33:01 GMT"
     },
     {
       "source": "财联社",
-      "title": "利安达会计师事务所被罚没226万元 涉兰石重装年报审计未勤勉尽责",
-      "summary": "【利安达会计师事务所被罚没226万元 涉兰石重装年报审计未勤勉尽责】财联社12月31日电，甘肃证监局公布行政处罚决定书，利安达会计师事务所为兰石重装提供2024年年度财务报表审计服务未勤勉尽责，出具的标准无保留意见审计报告存在虚假记载。经查明，兰石重装2024年与控股股东兰州兰石集团发生非经营性资金占用，导致年报存在重大遗漏、半年报存在虚假记载，而利安达所在风险识别评估、货币资金审计、关联方及关联交易审计程序执行上均不到位。证监局决定对利安达所责令改正，没收业务收入1,132,075.47元并处等额罚款，合计罚没约226万元；对签字注册会计师马康乐、柏雄飞分别给予警告并各处以20万元罚款。利安达所关于扣减子公司审计收入的申辩意见被驳回。处罚决定日期为2026年12月24日。",
-      "link": "https://www.cls.cn/detail/2578463",
-      "published": "Thu, 31 Dec 2026 07:46:58 GMT"
+      "title": "财联社12月31日电，日产因债务融资条件困难考虑股权融资。",
+      "summary": "财联社12月31日电，日产因债务融资条件困难考虑股权融资。",
+      "link": "https://www.cls.cn/detail/2578573",
+      "published": "Thu, 31 Dec 2026 08:32:11 GMT"
     },
     {
       "source": "财联社",
-      "title": "大华所因兰石重装连续四年年报审计违规被罚608万元",
-      "summary": "【大华所因兰石重装连续四年年报审计违规被罚608万元】财联社12月31日电，甘肃证监局发布行政处罚决定书，大华会计师事务所因在兰石重装2020年至2023年年度财务报表审计中未勤勉尽责，未发现控股股东非经营性资金占用，导致相关年度报告存在重大遗漏，出具的审计报告存在虚假记载，被没收业务收入405.66万元，并处以608.49万元罚款。两名签字注册会计师张海英、荀英分别被罚款47万元、25万元。<br /><img src=\"https://image.cls.cn/images/20261231/5l2s7sAkHo_992x1156.png\" />",
-      "link": "https://www.cls.cn/detail/2578457",
-      "published": "Thu, 31 Dec 2026 07:43:41 GMT"
+      "title": "财联社12月31日电，钯金期货日内涨4%，现报928.50美元/盎司。",
+      "summary": "财联社12月31日电，钯金期货日内涨4%，现报928.50美元/盎司。",
+      "link": "https://www.cls.cn/detail/2578572",
+      "published": "Thu, 31 Dec 2026 08:31:19 GMT"
     },
     {
       "source": "财联社",
-      "title": "2026年十大热门板块出炉：算力硬件领跑上半年 红利接棒下半场",
-      "summary": "【2026年十大热门板块出炉：算力硬件领跑上半年 红利接棒下半场】财联社12月31日电，回望全年，A股市场整体呈现冲高回落格局，板块表现极致分化。上半年，全球AI产业创新浪潮持续发酵，科技成长主线成为市场核心主线，半导体设备板块年内最大涨幅超过170%；上游的电子化学品板块阶段高点涨幅也突破150%；算力硬件方向的CPO、光纤板块均一度涨逾8成。除科技主线外，地缘冲突扰动，油运超级周期爆发，带动港口航运板块走出独立的强势行情。此外，全球能源价格大涨，为煤炭板块提供额外弹性支撑，年内涨幅一度超40%。\n进入下半年，市场风险偏好显著收敛，科技成长赛道抱团趋于瓦解，多只核心权重年内转跌。在此背景下高股息红利资产重新获得资金追捧。其中银行板块成为核心载体，自7月低点启动后累计涨幅超20%；水电板块依托可预期的稳定现金流与低波动特质，迎来长线资金持续增持。与此同时，AI药物研发风口爆发，兼具防御属性的CXO板块在三季度暴涨超60%。<br /><img src=\"https://image.cls.cn/images/20261231/C7h7nR64mV_1508x1087.jpg\" />",
-      "link": "https://www.cls.cn/detail/2578454",
-      "published": "Thu, 31 Dec 2026 07:42:32 GMT"
+      "title": "郑商所：免收套保开仓、交割及仓单转让手续费",
+      "summary": "【郑商所：免收套保开仓、交割及仓单转让手续费】财联社12月31日电，郑商所发布通知，经研究决定，自2027年1月1日起，免收全部期货品种套保开仓、交割及仓单转让（含期转现中仓单转让）手续费，郑州商品交易所认定的高频交易者除外。",
+      "link": "https://www.cls.cn/detail/2578568",
+      "published": "Thu, 31 Dec 2026 08:30:37 GMT"
     },
     {
       "source": "财联社",
-      "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
-      "summary": "【国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动】财联社12月31日电，国防部举行例行记者会，国防部新闻发言人张晓刚大校发布消息。记者：日本高市早苗内阁18日正式通过新版“安保三文件”，未来五年的防卫费较前一个五年增长5成。中方之前已经多次警告，日本“再军事化”正在加速，对地区安全构成现实威胁。请问中方下一步会采取怎样的应对措施？\n\n张晓刚：日本政府修订“安保三文件”，妄图进一步摆脱战后体制束缚，朝着全面强军扩武、打造战时体制加速转变，对外释放极其危险的信号，这严重违背日方应遵守的国际义务，严重威胁地区和平稳定，严重挑战战后国际秩序。我们对此强烈不满，已向日方提出严正交涉。\n\n日方借煽炒“中国威胁”加速推进“再军事化”，以“专守防卫”之名行军事扩张之实，以“对等拒止”之名发展进攻性力量，以“强化韧性”之名重启战争机器，罔顾民生诉求将防卫费提升至战后新高，甚至粗暴干涉中国内政，在台湾问题上指手画脚。这些动向充分暴露出日本右翼势力重走军国主义老路的狂热和野心，撕开了其所谓“和平国家”的假面具，引发亚洲邻国和国际社会的强烈反对。\n\n忘记历史就意味着背叛，否认罪责就意味着",
-      "link": "https://www.cls.cn/detail/2578452",
-      "published": "Thu, 31 Dec 2026 07:41:10 GMT"
+      "title": "财联社12月31日电，在岸人民币兑美元收盘报6.66880，较上一交易日下降62点。",
+      "summary": "财联社12月31日电，在岸人民币兑美元收盘报6.66880，较上一交易日下降62点。",
+      "link": "https://www.cls.cn/detail/2578567",
+      "published": "Thu, 31 Dec 2026 08:30:28 GMT"
     },
     {
       "source": "财联社",
-      "title": "法国总理：法国正面临前所未有的网络攻击",
-      "summary": "【法国总理：法国正面临前所未有的网络攻击】财联社12月31日电，法国总理勒科尔尼说，法国正面临“规模和强度均前所未有的网络攻击浪潮”。人工智能（AI）正在使网络攻击“工业化”，对法国及其国际伙伴的网络防御能力构成严峻考验。他预计政府服务系统的“临时中断”今后还会出现。",
-      "link": "https://www.cls.cn/detail/2578455",
-      "published": "Thu, 31 Dec 2026 07:40:58 GMT"
+      "title": "中期协就期货公司期货经纪业务客户管理相关自律规则征求意见",
+      "summary": "【中期协就期货公司期货经纪业务客户管理相关自律规则征求意见】财联社12月31日电，为贯彻落实《关于加强监管防范风险促进期货市场高质量发展的意见》相关要求，配套细化《期货公司监督管理办法》第五十三条规定，中国期货业协会研究起草《期货公司期货经纪业务公平对待客户操作指引（征求意见稿）》《期货公司期货经纪业务客户分类操作指引（征求意见稿）》，现向社会公开征求意见。公众可以通过协会邮箱member@cfachina.org反馈意见，意见反馈截止时间为2027年1月15日。",
+      "link": "https://www.cls.cn/detail/2578564",
+      "published": "Thu, 31 Dec 2026 08:28:28 GMT"
     },
     {
       "source": "财联社",
-      "title": "青茂边检站年验放出入境旅客超3900万人次 再创新高",
-      "summary": "【青茂边检站年验放出入境旅客超3900万人次 再创新高】财联社12月31日电，记者从珠海边检总站青茂边检站获悉，截至12月31日，今年经青茂口岸出入境人员突破3900万人次，刷新历史纪录，同比增长约8%。持续攀升的客流，见证了粤港澳大湾区人员往来更加便捷、经贸合作更加紧密、人文交流更加热络。 (大湾区之声)",
-      "link": "https://www.cls.cn/detail/2578451",
-      "published": "Thu, 31 Dec 2026 07:37:48 GMT"
+      "title": "天津证监局对渤海证券采取出具警示函措施",
+      "summary": "【天津证监局对渤海证券采取出具警示函措施】财联社12月31日电，天津证监局发布关于对渤海证券股份有限公司采取出具警示函措施的决定，公司个别经纪人及员工存在以下行为：一是向机构客户的负责人、员工等利益关系人返还佣金；二是通过企业微信向投资者发送荐股信息或荐股链接，诱导投资者进行不必要证券买卖；三是通过企业微信向投资者提供北交所知识测评问题及答案。反映出公司对经纪人及员工合规管理不到位、企业微信监控管理不到位。上述行为违反了《证券经纪业务管理办法》第八条第三项、《证券期货经营机构及其工作人员廉洁从业规定》第九条第一款第一项、《证券经纪人管理暂行规定》第八条、《证券基金经营机构董事、监事、高级管理人员及从业人员监督管理办法》第三十五条、《证券期货投资者适当性管理办法》第三条、《证券公司和证券投资基金管理公司合规管理办法》第三条、第六条第四项的规定。",
+      "link": "https://www.cls.cn/detail/2578554",
+      "published": "Thu, 31 Dec 2026 08:27:23 GMT"
     },
     {
       "source": "财联社",
-      "title": "宁夏拟实施乳制品深加工优先战略 明确多项财政补贴标准",
-      "summary": "【宁夏拟实施乳制品深加工优先战略 明确多项财政补贴标准】财联社12月31日电， 宁夏回族自治区人民政府办公厅印发《关于支持宁夏奶产业高质量发展的若干政策措施》，旨在打造高附加值输出型乳品制造强区。政策提出大力实施乳制品深加工优先发展战略，支持分类布局奶油、黄油等B端高势能餐饮原料，奶酪、乳清蛋白等优质干乳制品，乳铁蛋白、婴幼儿配方奶粉等功能性食品，酪蛋白磷酸肽、低聚半乳糖等特医食品深加工产品生产线，提高产品附加值，按深加工产品层次分档给予300万元、500万元、800万元和1000万元补贴，单个主体最高支持2000万元。对自治区制造业创新平台组织实施的能力提升项目，按照提升研发能力实际发生各类费用的30%（包括购买科研仪器设备、材料试剂、研发设计与管理等专用软件；试验环境、知识产权等软硬件设施投入费用）最高给予300万元财政补贴支持。该政策自2027年1月1日起施行，有效期至2030年12月31日。",
-      "link": "https://www.cls.cn/detail/2578448",
-      "published": "Thu, 31 Dec 2026 07:36:36 GMT"
+      "title": "中证指数修订上证可转换债券指数等3条指数编制方案",
+      "summary": "【中证指数修订上证可转换债券指数等3条指数编制方案】财联社12月31日电，为进一步提升指数可投资性，上海证券交易所和中证指数有限公司决定修订上证可转换债券指数、上证可交换债券指数和上证可转债及可交换债券指数的编制方案。上述指数修订内容为：样本空间增加“正股非ST、*ST”要求。指数编制方案的其余部分保持不变。",
+      "link": "https://www.cls.cn/detail/2578550",
+      "published": "Thu, 31 Dec 2026 08:26:12 GMT"
     },
     {
       "source": "财联社",
-      "title": "财政部公布2027年第一季度国债发行有关安排",
-      "summary": "【财政部公布2027年第一季度国债发行有关安排】财联社12月31日电，据财政部官网，财政部公布2027年第一季度关键期限国债、超长期一般国债、短期国债、储蓄国债发行有关安排。执行中如有变动，以届时国债发行文件为准。<br /><img src=\"https://image.cls.cn/images/20261231/HVKS4gcIOg_526x483.png\" /><img src=\"https://image.cls.cn/images/20261231/K4kwbBgtgT_533x160.png\" /><img src=\"https://image.cls.cn/images/20261231/vvDU5P3BA1_531x504.png\" /><img src=\"https://image.cls.cn/images/20261231/HQZ5iFXr0Z_499x132.png\" />",
-      "link": "https://www.cls.cn/detail/2578447",
-      "published": "Thu, 31 Dec 2026 07:36:12 GMT"
+      "title": "胜蓝股份：中标某机柜高速背板连接器及线缆组件项目 预计执行金额约22.70亿元",
+      "summary": "【胜蓝股份：中标某机柜高速背板连接器及线缆组件项目 预计执行金额约22.70亿元】财联社12月31日电，胜蓝股份(300843.SZ)公告称，公司近日收到某客户《中标通知书》及《合作备忘录》，确认公司为某机柜高速背板连接器及线缆组件项目中标单位，预计份额对应执行金额约22.70亿元(含税)，最终以实际订单为准。项目交付周期预计为公告之日起15个月内。若项目顺利实施，预计将对公司未来两个年度经营业绩产生积极影响。本次中标的供货产品为高速背板连接器及线缆组件，随着数据中心基建对高密度、低损耗及高可靠性高速互连需求的持续攀升，公司正加速推进高速背板连接器的技术迭代与产能布局。",
+      "link": "https://www.cls.cn/detail/2578551",
+      "published": "Thu, 31 Dec 2026 08:26:12 GMT"
     },
     {
       "source": "财联社",
-      "title": "国防部：中方支持古巴捍卫国家主权",
-      "summary": "【国防部：中方支持古巴捍卫国家主权】财联社12月31日电，针对近期美方向古巴发动袭击。国防部新闻发言人张晓刚大校表示，中方谴责一切公然违反国际法的行径，支持古巴捍卫国家主权和尊严，美方应当立即停止对古巴的军事行动，避免紧张局势进一步升级。 (央视军事)",
-      "link": "https://www.cls.cn/detail/2578445",
-      "published": "Thu, 31 Dec 2026 07:33:36 GMT"
+      "title": "投资日历：1月资本市场大事提醒",
+      "summary": "【投资日历：1月资本市场大事提醒】<br /><img src=\"https://image.cls.cn/images/20261231/03r004sg47_750x3454.jpg\" />",
+      "link": "https://www.cls.cn/detail/2578542",
+      "published": "Thu, 31 Dec 2026 08:24:06 GMT"
     },
     {
       "source": "财联社",
-      "title": "国防部回应中印两军关系问题",
-      "summary": "【国防部回应中印两军关系问题】财联社12月31日电，针对藏南地区和中印两军关系的问题。国防部新闻发言人张晓刚大校今天表示，藏南地区是中国领土，2026年中印双方通过外交、军事渠道保持着沟通。希望印方同中方相向而行，共同落实两国领导人达成的重要共识，以实际行动维护地区和平安宁，推动两国两军关系行稳致远。 (央视军事)",
-      "link": "https://www.cls.cn/detail/2578444",
-      "published": "Thu, 31 Dec 2026 07:33:15 GMT"
+      "title": "黄金料录得2013年以来最差年度表现 战争与加息拖累行情",
+      "summary": "【黄金料录得2013年以来最差年度表现 战争与加息拖累行情】财联社12月31日电，受全球货币政策转向收紧等因素影响，黄金或将创下2013年以来最大年度跌幅。美联储已经两次加息，并释放后续加息信号；高能源价格与通胀压力，令抗通胀的紧迫性进一步上升。部分投资者认为当前黄金抛售行情或为买入窗口，各国央行持续增持黄金，同时有预测认为金价后续有望回升。",
+      "link": "https://www.cls.cn/detail/2578543",
+      "published": "Thu, 31 Dec 2026 08:24:02 GMT"
     },
     {
-      "source": "华尔街见闻",
-      "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
-      "summary": "<p>近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。\n\n建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工作时段停用等安全策略。三是全面收敛互联网暴露面，非必要禁止将办公系统、财务系统、银企直联系统等直接接入公共互联网，或采取VPN接入、限制源IP地址访问等安全隔离措施。</p><div style=\"color: #666; margin-bottom: 15px;\">风险提示及免责条款</div>\n          <div>\n            市场有风险，投资需谨慎。本文不构成个人投资建",
-      "link": "https://wallstreetcn.com/articles/3789312",
-      "published": "Thu, 31 Dec 2026 07:25:43 GMT"
+      "source": "第一财经",
+      "title": "自贸试验区新一批23项改革试点经验来了，都有哪些？",
+      "summary": "<p>近日，国务院印发《关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知》（以下简称《通知》），在全国范围和特定区域推广第八批共23项自由贸易试验区改革试点经验，进一步释放改革开放政策红利。</p><p><strong>12月31日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍称，相关内容主要包括贸易便利化举措、政府管理服务优化提升、支持产业发展的新模式等，其中，“生物医药进境便利化模式”等19项向全国复制推广，“优化海域资源要素配置机制”等4项向沿海地区等特定区域复制推广。</strong></p><p><img alt=\"第一财经记者/摄\" height=\"360\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/a1606ae5f74780e994dd385e964df8a7.jpg\" width=\"640\" /></p><p>根据《通知》，在全国范围内复制推广的19项经验涵盖四大领域。其中，贸易便利化领域有5项，包括“生物医药进境便利化模式”“进口食用‘药食同源’商品通关模式”“非洲输华食品准入预评估模式”",
+      "link": "https://www.yicai.com/news/103515578.html",
+      "published": "Thu, 31 Dec 2026 08:18:34 GMT"
     },
     {
-      "source": "华尔街见闻",
-      "title": "2027年全国两会召开时间来了",
-      "summary": "<p>十四届全国人大常委会第二十六次会议今天表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议将于2027年3月5日在北京召开。\n\n日前召开的政协第十四届全国委员会第五十九次主席会议，审议通过了关于召开政协第十四届全国委员会第五次会议的决定（草案），建议全国政协十四届五次会议于2027年3月4日在北京召开。（新华社）</p><div style=\"color: #666; margin-bottom: 15px;\">风险提示及免责条款</div>\n          <div>\n            市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。\n          </div>",
-      "link": "https://wallstreetcn.com/articles/3789310",
-      "published": "Thu, 31 Dec 2026 07:18:46 GMT"
+      "source": "第一财经",
+      "title": "原“死了么”APP团队完成近1000万融资，估值2亿元",
+      "summary": "<p>12月31日，第一财经记者获悉，原“死了么”APP 团队已完成新一轮近1000万融资，目前公司估值2亿元。 创始人吕功琛告诉记者，下一轮将以 8000万美元（约为人民币5.3亿元）估值融资，计划将于明年年中正式启动。</p><p>2026年1月，“死了么”APP以极具冲击力的名字走红，引发社会对独居人群安全问题的关注和讨论。吕功琛当时透露，产品下载量较走红前增长了约300倍，随后开始接触投资机构。据了解，这款应用早期开发成本不足1500元，但产品名字也持续面临争议。</p><p>转机来自今年1月，杭州市上城区数据资源管理局主动联系吕功琛，希望探索产品在独居老人安全保障方面的应用。2月，团队在杭州注册成立月境未来（杭州）科技有限公司，吕功琛也开始全职创业。</p><p>5月，“死了么”APP更名为“在么在么” 落地杭州，从一款面向独居年轻人的C端工具，转向独居老人安全服务。</p><p>10月，“在么在么”公布收费标准，一键求救系统收费99元/年，安全网系统收费199元/年，主要探索由政府集中采购、独居老人免费使用的商业模式，彼时平台已积累约70万用户。</p><p>至此，这款年初",
+      "link": "https://www.yicai.com/news/103515579.html",
+      "published": "Thu, 31 Dec 2026 08:17:42 GMT"
     },
     {
-      "source": "华尔街见闻",
-      "title": "2027外需红利或走向尾声：内需该如何破局？",
-      "summary": "<p style=\"text-align: left;\">2026年中国经济延续出口强、内需弱的格局。外需端，尽管前11个月累计贸易顺差创下1.2万亿美元的历史新高，但出口边际放缓的信号明确。11月出口同比增速由10月的35.2%放缓至30.2%，高基数与AI价格红利见顶已现端倪；集成电路出口增速由137.1%降至122.1%，个人电脑出口增速由114.8%降至82.3%。</p><p style=\"text-align: left;\"><img alt=\"\" class=\"wscnph\" src=\"https://wpimg-wscn.awtmt.com/60758088-cd0f-4db9-a691-706cddde68db.png\" title=\"\" /></p><p style=\"text-align: justify;\">内需端，11月社零同比增0.5%，1-11月固定资产投资同比下降8.9%，降幅较前10个月进一步扩大，单月名义固定资产投资同比收缩17.3%；其中房地产投资深跌29.5%，基础设施投资同比下降21.5%，制造业投资亦录得10.5%的负增长。</p><p st",
-      "link": "https://wallstreetcn.com/member/articles/3789118",
-      "published": "Thu, 31 Dec 2026 07:18:21 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对",
-      "summary": "<p>外交部发言人毛宁主持例行记者会，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网汽车安全法案》，该法案将禁止中国汽车进入美国市场。外交部对此有何评论？\n毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。毛宁指出，这种保护主义措施，损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。（北京日报）</p><div style=\"color: #666; margin-bottom: 15px;\">风险提示及免责条款</div>\n          <div>\n            市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。\n          </div>",
-      "link": "https://wallstreetcn.com/articles/3789311",
-      "published": "Thu, 31 Dec 2026 07:17:37 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "全国人大常委会会议表决通过金融法。（新华社）",
-      "summary": "<p>全国人大常委会会议表决通过金融法。（新华社）</p><div style=\"color: #666; margin-bottom: 15px;\">风险提示及免责条款</div>\n          <div>\n            市场有风险，投资需谨慎。本文不构成个人投资建议，也未考虑到个别用户特殊的投资目标、财务状况或需要。用户应考虑本文中的任何意见、观点或结论是否符合其特定状况。据此投资，责任自负。\n          </div>",
-      "link": "https://wallstreetcn.com/articles/3789309",
-      "published": "Thu, 31 Dec 2026 07:08:17 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-      "summary": "<p style=\"text-align: left;\">地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。</p><p style=\"text-align: left;\">据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油上涨3.5%，至每桶87.28美元。</p><p style=\"text-align: left;\">美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5%，黄金、白银和铂金同步走高。</p><p style=\"text-align: left;\">股市情绪则偏谨慎。美联储进一步加息的前景，加上市场对科技板块的疑虑，令亚太股市在清淡的年末交易中小幅走低，标普500指数期货同步下跌。</p><blockquote><ul><li><p style=\"text-align: left;\">日本、韩国等多个区域市场因除夕休市。</p></li><li><p style=\"text-",
-      "link": "https://wallstreetcn.com/articles/3789302",
-      "published": "Thu, 31 Dec 2026 06:53:31 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "中国诚通谋划2027年重点任务，突出“科技+资本”特色，做强中型支柱企业",
-      "summary": "<p style=\"text-align: left;\">近日，中国诚通召开董事会战略研讨会和领导班子务虚研讨会，深入贯彻党的二十届五中全会和中央经济工作会议精神，认真落实中央企业负责人会议工作部署，聚焦充分发挥国有资本运营公司功能作用、助力做强做优做大国有企业和国有资本开展深入研讨，科学谋划高质量发展实践路径。集团董事会成员、领导班子成员分别出席会议并作交流发言。</p><p style=\"text-align: left;\">12月21日，集团董事会开展战略研讨，听取关于集团“十五五”发展规划（修订稿）和有关业务板块专项规划的情况汇报，研究进一步推动规划落实的思路举措。</p><h2 style=\"text-align: left;\"><strong>会议指出</strong></h2><p style=\"text-align: left;\">“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期，国有资本运营公司要进一步把准高质量发展正确政治方向，不断深化改革，奋力开拓进取，推动实现功能导向和价值导向的有机统一、服务国家战略和可持续发展的有机统一。</p><h2 st",
-      "link": "https://wallstreetcn.com/articles/3789306",
-      "published": "Thu, 31 Dec 2026 06:38:55 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "网络安全奇点爆发：从银企互联的网安事件，看AI对金融系统的冲击有多大？",
-      "summary": "<p style=\"text-align: left;\">中国公安部刑侦局微信公众号披露，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。上述事件引发了市场对银企直联业务乃至整个金融安全的关注。<br />一位华南地区银行人士表示，上述金融网络安全事件，并非金融机构自身系统被攻破，而是涉及与金融机构业务相连接的第三方服务机构，金融系统本身的安全性仍相对可靠，公众无需过度恐慌。 <br />银行已出手进一步加强网络安全建设，目前已有多家银行强化银企直联业务安全防控措施，亦有上市银行确定新设专门部门，研究AI形势下的网络安全问题。</p><p style=\"text-align: left;\">50 多家第三方支付机构的银企直连业务端口结算账户遭到入侵，个别企业账户被划走数百万元。据财新与多家支付机构证实，攻击者先进入企业的ERP、OA、司库等应用系统，再伪造转账指令完成划款——这是 9 月末全球 AI 攻击潮之后，中国大陆第一起\"AI 直接划走真金白银\"的案例。</p><p style=\"text-align: left;\">这不是一",
-      "link": "https://wallstreetcn.com/member/articles/3789026",
-      "published": "Thu, 31 Dec 2026 06:12:39 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "被“抢走”的东南亚算力 会让美国AI通胀更难受",
-      "summary": "<p>过去两年，东南亚悄悄长出了一门很大的生意。一些买不到美国顶级AI芯片的客户想出了一个办法：不买，租。他们在马来西亚柔佛、新加坡、印尼巴淡岛和泰国的数据中心里租用英伟达的GPU，按小时或按年付费，芯片留在当地机房，算力通过网络跨境使用。</p> <p>这门生意的规模远比很多人想象的大。美国智库进步研究所（Institute for Progress）10月的报告估计，到2026年底，受出口管制约束的客户可以远程租用的美国芯片算力约有100万张H100等效卡，大约四分之三放在东南亚。</p> <p>一篇引述业内访谈的分析称，东南亚专门为这类租户建的算力约有1.7吉瓦，大多是为单一租户定制、每块三五万张卡的大集群。据The Information援引英伟达内部人士，东南亚的数据中心大约贡献了英伟达芯片销售收入的10%到15%。</p> <p>直到今年秋天，这个市场还热得发烫。10月中旬，B300的按需租价连涨17天，创下历史新高；11月初，H100的租价中位数约为每卡每小时3.9美元，是一年前的两倍。</p> <p>但是现在一切都黄了。</p> <p>有人以为这些被美国“抢走”的东南亚",
-      "link": "https://wallstreetcn.com/member/articles/3789283",
-      "published": "Thu, 31 Dec 2026 06:12:22 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "恐惧AI，科技富豪们都在建地堡",
-      "summary": "<p>美国地堡建造商罗恩·哈伯德透露，一名SpaceX高管斥资500万美元建造地堡，还计划再建两座。</p>\n\n<p>他还称听说比尔·盖茨建了11座地堡，并谈及奥尔特曼的加固地下室。</p>\n\n<p>他认为，人工智能等因素带来的不确定性，正促使富豪提前避险。</p>",
-      "link": "https://wallstreetcn.com/charts/41960479",
-      "published": "Thu, 31 Dec 2026 06:02:35 GMT"
-    },
-    {
-      "source": "华尔街见闻",
-      "title": "A股三大股指早盘震荡走高，网络安全再爆发，恒指、恒科指齐跌，权重科网股多数走低",
-      "summary": "<p>12月31日，A股三大股指集体低开，盘初一度冲高，深成指快速翻红转涨，沪指盘中直线拉升翻红，创业板亦上涨，网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。AI硬件、芯片半导体等科技股卖压较大。</p>\n<p>港股低开低走，恒指、恒科指双双下跌，权重科网股多数调整，快手、腾讯、阿里跌幅居前。光模块、光通信、存储芯片等科技股仍然承压。AI大模型股继续走低，MINIMAX跌近6%。债市方面，国债期货集体下跌。商品方面，国内商品期货多数下跌，基本金属和贵金属跌幅居前。核心市场走势：</p>\n<blockquote>\n<p><strong>A股</strong>：截至发稿，沪指涨0.22%，深成指涨1.09%，创业板指涨0.73%。</p>\n<p><img class=\" wscnph\" src=\"https://wpimg-wscn.awtmt.com/71d48b5a-a151-4c03-9a63-ae921ccc8c57.png\" /></p>\n<p><strong>港股</st",
-      "link": "https://wallstreetcn.com/articles/3789286",
-      "published": "Thu, 31 Dec 2026 06:01:44 GMT"
+      "source": "第一财经",
+      "title": "晓数点｜2027年1月财经日历请查收！",
+      "summary": "<p align=\"center\"><img align=\"\" alt=\"\" border=\"0\" height=\"7260\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/93e8b9887057dbfadcad5515d6a390b6.jpg\" width=\"1350\" /></p>",
+      "link": "https://www.yicai.com/news/103515603.html",
+      "published": "Thu, 31 Dec 2026 08:14:00 GMT"
     },
     {
       "source": "第一财经",
@@ -593,95 +502,11 @@
       "published": "Thu, 31 Dec 2026 07:04:43 GMT"
     },
     {
-      "source": "第一财经",
-      "title": "多家手机厂商对中高端机型调价，降价幅度部分达千元",
-      "summary": "<p>全国统一实施的手机购新补贴退出后，手机厂商开始通过自主降价和渠道优惠承接换机需求。</p>\n\n<p>12月31日，记者在电商平台注意到，华为当日早间对Mate 90系列多款机型进行价格下调。其中，华为Mate 90、Mate 90 Pro价格均下调500元，Mate 90 Pro Max下调800元，Mate 90 Pro Max典藏版下调1000元。此前不在国补覆盖范围内的Mate 90 Pro和Mate 90 Pro Max，此次也纳入降价范围。</p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/192569840d0399cf0aea2ac9cec55ece.jpg\" style=\"width: 500px; height: 995px;\" /></p>\n\n<p>其他手机厂商也在年末调整了部分中高端手机产品的价格。</p>\n\n<p>记者从OPPO方面获悉，OPPO将在2027年1月1日对Find X10系列、Reno17系列等",
-      "link": "https://www.yicai.com/news/103515356.html",
-      "published": "Thu, 31 Dec 2026 06:40:51 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "“巨无霸”IPO再现、港股投入增加，投行人走过了怎样的2026年？",
-      "summary": "<p>程奇是一名“95后”，在一家头部券商工作了几年，他在今年年中告别了投行人身份，跳槽到一家私募机构。在他看来，自己聚焦的领域并非当下热门赛道，投行业务有周期性也仍有体现。</p><p>另一些投行人将目光投向港股。李然是一家大型券商的投行部负责人，今年，他明显感觉到港股IPO市场发生了变化。“今年有大型券商派出投行负责人驻港。现在是投行的一把手在北京、上海，二把手在香港，这代表公司把很多资源倾注到这个市场（香港）。”他说。</p><p>长期深耕香港市场的外资投行，今年则继续招兵买马。供职于某华尔街大行的凯文观察到，基石投资者对热门项目认购意愿强烈。他提到，上半年，部分外资行在亚太区增派人手。</p><p>投行人的切身体会，映射出2026年IPO市场的变化。这一年里，A股股权融资继续回暖，长鑫科技、宇树科技等明星项目登陆科创板；港股市场上，AI企业继续成为主角，智谱、MiniMax上市，“A to H”继续涌动，科技企业“先H后A”也有所升温。</p><p>一系列业务机遇当前，投行人也在直面挑战——下半年以来，A股和港股均出现震荡调整，A股IPO新增受理端降温，部分企业叫停赴港计划。2",
-      "link": "https://www.yicai.com/news/103515353.html",
-      "published": "Thu, 31 Dec 2026 06:39:21 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "晓数点丨2027年财经日历请查收！",
-      "summary": "<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/ae0e6fdcf5ff78bec909ea8663ed9c1c.jpg\" style=\"width: 800px; height: 1422px;\" /></p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/9f0b8c40ea9e4b1941e4d2a2c6a28002.jpg\" style=\"width: 800px; height: 1422px;\" /></p>\n\n<p style=\"text-align: center;\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/e11066e29608c9babf29844f080e5049.jpg\" style=\"wi",
-      "link": "https://www.yicai.com/news/103515365.html",
-      "published": "Thu, 31 Dec 2026 06:36:18 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "给金条办一场68天的“双11”，中国黄金看到了什么？",
-      "summary": "<p>短短三年，中国人买黄金的偏好，来了个大反转。</p>\n\n<p>《DT商业观察》梳理中国黄金协会近四年的消费数据发现，2023年前三季度，国内黄金首饰消费量约为金条及金币的2.5倍。到了2026年同期，情况恰好反了过来，金条及金币消费量约为黄金首饰的2.5倍。</p>\n\n<p>尤其是今年前三季度，与去年同期相比，国内黄金首饰消费量减少了约91.4吨，金条及金币消费量却增加了约92.5吨。一减一增，几乎打了个平手。</p>\n\n<p><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/b6696c8bde5c0f31ad8181c91dcf89eb.jpg\" style=\"width: 1601px; height: 1712px;\" /></p>\n\n<p>黄金还是那些黄金，黄金的生意却有些不一样了。</p>\n\n<p>一直以来，从古法金、硬足金到博物馆联名，黄金珠宝行业都在琢磨怎么让消费者愿意为一克黄金多花点钱。可到了投资金条的柜台前，消费者琢磨的却是，怎么花同样的钱，多买几克黄金。</p>\n\n<p>买一只金镯",
-      "link": "https://www.yicai.com/news/103515317.html",
-      "published": "Thu, 31 Dec 2026 06:19:28 GMT"
-    },
-    {
-      "source": "第一财经",
-      "title": "腾讯新年全员信：所有核心业务开启新一轮创业",
-      "summary": "<p>12月31日，腾讯发送内部信，回顾过去一年主要业务的发展情况，提出要让所有核心业务都开启新一轮创业。</p><p>腾讯总办称，过去一年核心业务在消费承压的环境下稳步增长，AI新业务则在艰难的创业中突围而出，在技术与产品上赢得关键性突破。具体而言，微信平台健康发展，视频号快速增长；游戏业务焕发长青产品的生命力；广告借助AI打开增量空间，收入涨超行业大盘；金融科技发展稳健；腾讯云在国内和海外市场提速。</p><p class=\"image-blot\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2026/12/6707d772a8aac9e524f629203ca70fa4.jpg\" /></p><p>腾讯总办特别提到AI新业务，称Hy进入国内第一梯队，Token（词元）调用量跃升至每天100T（T为万亿）以上；WorkBuddy打造AI To B办公新范式；微信生态的小微朝全民AI私人助理的目标迈进；元宝用户留存持续提升。但腾讯总办同时称，看到了自身进步的空间，过去成功的经验有时会限制对新事物的想象力，管理团队要思",
-      "link": "https://www.yicai.com/news/103515300.html",
-      "published": "Thu, 31 Dec 2026 06:13:40 GMT"
-    },
-    {
-      "source": "证券时报",
-      "title": "机器人牛股，午后“地天板”！OpenAI传来好消息 - 证券时报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9saTVZczRmTzlrQ3FCMENfSmQtSFJZdnlRSm9CNldsZjJvMmZPYmE4NXRKd1k5ak9Vb0N1ZURoeldfZDcydTZjZEdWR3B0Q3RCdmRLdTAtaXYtRW90?oc=5\" target=\"_blank\">机器人牛股，午后“地天板”！OpenAI传来好消息</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9saTVZczRmTzlrQ3FCMENfSmQtSFJZdnlRSm9CNldsZjJvMmZPYmE4NXRKd1k5ak9Vb0N1ZURoeldfZDcydTZjZEdWR3B0Q3RCdmRLdTAtaXYtRW90?oc=5",
-      "published": "Thu, 31 Dec 2026 06:45:00 GMT"
-    },
-    {
-      "source": "证券时报",
-      "title": "刚刚，A股全年成交561.76万亿元，破纪录！ - 证券时报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JeDRza3NHWi1ZSldEVTB6NElWRjEtM01jbzBrZGY4bXBhb1lBNC1rMk1ucTFZOG56STcyS0dYU3oyN3NWT0J0TDlYTXp5LWQ1YjdHVTQ0YVNtOGdJ?oc=5\" target=\"_blank\">刚刚，A股全年成交561.76万亿元，破纪录！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JeDRza3NHWi1ZSldEVTB6NElWRjEtM01jbzBrZGY4bXBhb1lBNC1rMk1ucTFZOG56STcyS0dYU3oyN3NWT0J0TDlYTXp5LWQ1YjdHVTQ0YVNtOGdJ?oc=5",
-      "published": "Thu, 31 Dec 2026 06:38:00 GMT"
-    },
-    {
-      "source": "证券时报",
-      "title": "A股上市股份行盈利分化，前四家净利润占比攀升！ - 证券时报",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYkF1SnRFMkhLdmllT19zak9zbDdRZlpoczk5VGRFVlpSTVZNV2V1VVItNjB0c2hEV0VpVmpOcjRyUEhyRDBKUDRYV3BEZHAtZWNnVnFSVVlBN1RW?oc=5\" target=\"_blank\">A股上市股份行盈利分化，前四家净利润占比攀升！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXYkF1SnRFMkhLdmllT19zak9zbDdRZlpoczk5VGRFVlpSTVZNV2V1VVItNjB0c2hEV0VpVmpOcjRyUEhyRDBKUDRYV3BEZHAtZWNnVnFSVVlBN1RW?oc=5",
-      "published": "Thu, 31 Dec 2026 06:38:00 GMT"
-    },
-    {
-      "source": "央行政策",
-      "title": "2027年我国货币政策展望与银行业应对策略 - 中国电子银行网",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vaGlLN3JHLUxyMDhrSmVIWjlIZ1NKYXAxOFlKYXJTTjQ2dGp4YkR3cWVSQndZaDBZMXVXbHZoWThIX1lLLW10a1hEM2VXbkdITTRDbDV1a3dMOEhVZ1E?oc=5\" target=\"_blank\">2027年我国货币政策展望与银行业应对策略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国电子银行网</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vaGlLN3JHLUxyMDhrSmVIWjlIZ1NKYXAxOFlKYXJTTjQ2dGp4YkR3cWVSQndZaDBZMXVXbHZoWThIX1lLLW10a1hEM2VXbkdITTRDbDV1a3dMOEhVZ1E?oc=5",
-      "published": "Thu, 31 Dec 2026 06:21:02 GMT"
-    },
-    {
       "source": "行业研报",
-      "title": "券商今日金股：4份研报力推一股（名单）_滚动新闻_财经 - 证券之星",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKYjVDVm9CV3RSbkJwdjdYSjRnZ09QbTY0emItZXB1b2MxZkVnbTNSREllUHJ3TGV4SXRNcXJuV1lzR2dFZ2dVT3BLaXZRVERraEpxQ2dmVUF2OGc4TFdCZA?oc=5\" target=\"_blank\">券商今日金股：4份研报力推一股（名单）_滚动新闻_财经</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKYjVDVm9CV3RSbkJwdjdYSjRnZ09QbTY0emItZXB1b2MxZkVnbTNSREllUHJ3TGV4SXRNcXJuV1lzR2dFZ2dVT3BLaXZRVERraEpxQ2dmVUF2OGc4TFdCZA?oc=5",
-      "published": "Thu, 31 Dec 2026 07:51:29 GMT"
-    },
-    {
-      "source": "行业研报",
-      "title": "中邮证券：给予捷成股份买入评级_券商研报_数据解析 - 证券之星",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGUU9EcVp0ZVRyTzJRQWVRMXVOczhzQ2xQcGVza0hfODZPWDBreVFrVWtDRG8zTHV1WHI0UGUtUVVqM0JVeHkxdkd1UXo1Uk1FNWlHd2ZBbjR2SlktSmJIREdR?oc=5\" target=\"_blank\">中邮证券：给予捷成股份买入评级_券商研报_数据解析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGUU9EcVp0ZVRyTzJRQWVRMXVOczhzQ2xQcGVza0hfODZPWDBreVFrVWtDRG8zTHV1WHI0UGUtUVVqM0JVeHkxdkd1UXo1Uk1FNWlHd2ZBbjR2SlktSmJIREdR?oc=5",
-      "published": "Thu, 31 Dec 2026 06:25:17 GMT"
-    },
-    {
-      "source": "行业研报",
-      "title": "【券商聚焦】广发证券给予燃气行业买入评级 关注顺价及分红主线-证券之星 - 证券之星",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SaWNHc21YejNjenV2N2FmdGpTVXduenVMeTNOSVRtZTJORUVNZU9nUEQ3dGtpMUpXd0UyblgxaWdsd01WNDhkSUpXaTZrVl9fMW4xazhyMUFFbDVQZkE?oc=5\" target=\"_blank\">【券商聚焦】广发证券给予燃气行业买入评级 关注顺价及分红主线-证券之星</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SaWNHc21YejNjenV2N2FmdGpTVXduenVMeTNOSVRtZTJORUVNZU9nUEQ3dGtpMUpXd0UyblgxaWdsd01WNDhkSUpXaTZrVl9fMW4xazhyMUFFbDVQZkE?oc=5",
-      "published": "Thu, 31 Dec 2026 06:10:54 GMT"
-    },
-    {
-      "source": "行业研报",
-      "title": "【券商聚焦】华创证券：长鑫存储移出美清单CPO玻璃基超透镜研发推进_滚动新闻_财经 - 证券之星",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbUlVMXM1ZXB3Z19hSUcxeVpnSUZENFBocDRZaTh0cHgxRnYxQ0xPSWdmTTNiUXFsOG11S1owY2dOLTBNWFRNU3d3YnNSMDh6blJlcjZTcTFhS2lPMm9Eeg?oc=5\" target=\"_blank\">【券商聚焦】华创证券：长鑫存储移出美清单CPO玻璃基超透镜研发推进_滚动新闻_财经</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbUlVMXM1ZXB3Z19hSUcxeVpnSUZENFBocDRZaTh0cHgxRnYxQ0xPSWdmTTNiUXFsOG11S1owY2dOLTBNWFRNU3d3YnNSMDh6blJlcjZTcTFhS2lPMm9Eeg?oc=5",
-      "published": "Thu, 31 Dec 2026 06:09:15 GMT"
+      "title": "券商今日金股：4份研报力推一股（名单） - https://m.capwhale.com/",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzRLWi04RG9nZC1EVzQwM05XMGVld0poQXFGNnVqbVZUQ3F2YU5zZTNxZWs1U3BNcnhHNWxBR19HdzdUamx4UzRkN1p5aTBQcXJzMjdlZEJmb0JhQjRBc0NVSzhPMnZYV185S01ocnVFSTdzLVF6dVBCa1lzOGE2cEMtWjM4OVdoc2p3Unh3NWI?oc=5\" target=\"_blank\">券商今日金股：4份研报力推一股（名单）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://m.capwhale.com/</font>",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzRLWi04RG9nZC1EVzQwM05XMGVld0poQXFGNnVqbVZUQ3F2YU5zZTNxZWs1U3BNcnhHNWxBR19HdzdUamx4UzRkN1p5aTBQcXJzMjdlZEJmb0JhQjRBc0NVSzhPMnZYV185S01ocnVFSTdzLVF6dVBCa1lzOGE2cEMtWjM4OVdoc2p3Unh3NWI?oc=5",
+      "published": "Thu, 31 Dec 2026 08:00:00 GMT"
     }
   ]
 }
