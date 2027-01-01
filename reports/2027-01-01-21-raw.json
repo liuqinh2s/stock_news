@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "hour": "21",
+  "total": 15,
+  "fetched_at": "2027-01-01T21:01:02.072595+08:00",
+  "news": [
+    {
+      "source": "东方财富",
+      "title": "中泰证券100亿元公募次级债提交注册 四家券商联合承销 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Tb1VKQldRRkVta3pHNjVFck1ucUZ4c3FTSDJTSjlqeUx3QUJhM2xJZ1hCM3BHbGdyRjktTUU5Q2FBZzJteVNvRUhBUWI5QkUxTUdwd3p4V1dwS3U0ZXA1Njh3Q2t2dw?oc=5\" target=\"_blank\">中泰证券100亿元公募次级债提交注册 四家券商联合承销</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Tb1VKQldRRkVta3pHNjVFck1ucUZ4c3FTSDJTSjlqeUx3QUJhM2xJZ1hCM3BHbGdyRjktTUU5Q2FBZzJteVNvRUhBUWI5QkUxTUdwd3p4V1dwS3U0ZXA1Njh3Q2t2dw?oc=5",
+      "published": "Fri, 01 Jan 2027 11:51:29 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
+      "summary": "土耳其最大城市伊斯坦布尔举行大规模集会，声援巴勒斯坦、呼吁关注加沙地带人道主义局势。活动组织方称约有67万人参加。集会地点位于伊斯坦布尔欧洲一侧的加拉塔大桥附近。当天清晨，参加者陆续在伊斯坦布尔多座历史悠久的清真寺周边集结，随后组成队伍向加拉塔大桥行进。在集会现场，民众挥舞土耳其国旗和巴勒斯坦国旗，高呼支持巴勒斯坦的口号，并通过横幅、标语及现场文艺表演表达对加沙民众的声援。据组织方消息，约67万人参加此次集会。多名土耳其部长级官员、民间组织代表和知名人士参加活动。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507870.shtml",
+      "published": "Fri, 01 Jan 2027 12:59:11 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "安全事件发生后 币安钱包暂停加密货币中继服务",
+      "summary": "币安钱包1月1日表示，在发生一起安全事件后，已暂停由第三方“Relay Protocol”所提供的服务。该安全事件导致Relay停止了所有受支持区块链上的运营。（财联社）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507848.shtml",
+      "published": "Fri, 01 Jan 2027 12:46:31 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
+      "summary": "沃尔沃汽车韩国公司1月1日表示，在其中一个计算机系统遭到黑客攻击后，公司正在调查客户个人信息可能泄露一事。该公司在发给客户的通知中称，此次泄露事件疑似发生于周三，当时一个经销商管理系统遭到了未经授权方入侵。据悉，受影响的个人信息包括姓名、电子邮箱地址、电话号码和出生日期。目前正在调查确认是否发生泄露以及评估受影响的范围。该公司表示：“对于此次事件给客户带来的困扰，我们深表歉意。我们将采取措施，确保此类事件不再发生。”（财联社）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507831.shtml",
+      "published": "Fri, 01 Jan 2027 12:33:40 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "马斯克： Grok 5 以 BF16 精度训练，推理采用 MXFP8",
+      "summary": "有网友发文表示，“我想知道Grok 5是否采用FP8（或更低精度）训练，是否存在失效神经元。”马斯克回应称，“以BF16精度训练，推理采用MXFP8。下一轮大规模训练将主要使用MXFP8，目标是推理大部分采用NVFP4。”（新浪财经）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507675.shtml",
+      "published": "Fri, 01 Jan 2027 11:49:50 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "summary": "伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507674.shtml",
+      "published": "Fri, 01 Jan 2027 11:48:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "伊朗否认向古巴提供无人机和进攻性武器",
+      "summary": "伊朗外交部发言人巴加埃接受采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。巴加埃表示，以色列向美国散布虚假信息，美方重复这些谎言，并以此作为袭击古巴的借口。这一借口毫无国际法依据，实质上是在为侵略行径和罪行辩护。巴加埃说，古巴长期遭受严厉制裁，古巴人民所追求的是自主决定本国政治和经济制度的权利。他还批评部分欧洲国家对美国袭击古巴的行为袖手旁观。（央视新闻）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507644.shtml",
+      "published": "Fri, 01 Jan 2027 11:27:52 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "2027年1月全国自然灾害风险形势发布",
+      "summary": "国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门近日召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。综合分析认为，1月份，东北、西北和内蒙古等部分地区阶段性雪灾风险高，华东、华中、西南、华南等部分地区阶段性低温雨雪冰冻灾害风险较高；广东、四川、云南局地森林火险等级高；华东、中南、西南、西北等部分地区地质灾害风险较高；西南部分地区可能出现阶段性干旱。（财联社）",
+      "link": "https://news.10jqka.com.cn/20270101/c683507595.shtml",
+      "published": "Fri, 01 Jan 2027 11:05:23 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "2026年A股收官！建行等多只红利股全年涨超30%上证50指数年跌超7% - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQenpUWFlDbFNMYXFEZDFhSmtmMUxEcWlmbXJZNUhvdFRRQkl1RTdiRjRMMW1icUx3c29rMXdmRnVINnJhVU8wTXlBUDBtQnEwSkxudkN0bVZIUjBzQnRyM0lvTjVsSjZlMXpWbU9nY1RkR204QmcxcERUR1hTTGtQU3NzTQ?oc=5\" target=\"_blank\">2026年A股收官！建行等多只红利股全年涨超30%上证50指数年跌超7%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenpUWFlDbFNMYXFEZDFhSmtmMUxEcWlmbXJZNUhvdFRRQkl1RTdiRjRMMW1icUx3c29rMXdmRnVINnJhVU8wTXlBUDBtQnEwSkxudkN0bVZIUjBzQnRyM0lvTjVsSjZlMXpWbU9nY1RkR204QmcxcERUR1hTTGtQU3NzTQ?oc=5",
+      "published": "Fri, 01 Jan 2027 11:13:00 GMT"
+    },
+    {
+      "source": "华尔街见闻",
+      "title": "特斯拉第三代擎天柱亮相，这双手太像真人！",
+      "summary": "<p>马斯克又搞突然袭击！</p>\n\n<p>就在跨年夜，特斯拉第三代人形机器人擎天柱首次公开亮相，能踢足球、能搬沙发、能分拣杂货，抓东西失败了，还能自己调整姿势重新尝试。</p>\n\n<p>特斯拉特别强调，整个过程完全自主，没有远程操控！</p>\n\n<p>但真正让科技圈惊叹的，是它那双高度接近人类的灵巧手。科技领域知名博主直接说，这是目前见过最像人手的机器人手。</p>\n\n<p>马斯克甚至放话，未来三到四年，擅长外科手术的擎天柱机器人，数量可能超过全球所有外科医生！</p>",
+      "link": "https://wallstreetcn.com/charts/41960484",
+      "published": "Fri, 01 Jan 2027 12:08:09 GMT"
+    },
+    {
+      "source": "第一财经",
+      "title": "第四次全国农业普查现场登记正式启动",
+      "summary": "<p>第四次全国农业普查现场登记于2027年1月1日正式启动。全国300多万名普查人员将使用手持移动终端，逐村、逐户、逐单位完成对2亿多农户和单位基础数据的采集。按照工作安排，今年5月将完成全部登记。</p><p>据新华社报道，中共中央政治局委员、国务院副总理刘国中1日上午到北京调研农业普查工作。他强调，现场登记是农业普查的关键环节，直接关系普查数据质量和工作成效。要严格执行普查方案，规范操作流程，耐心细致做好现场登记，严把数据质量关。</p><p>农业普查是一项重大国情国力调查，我国先后于1996年、2006年、2016年开展了三次全国农业普查，对科学制定“三农”政策、促进农业农村发展发挥了重要作用。</p><p>国家统计局表示，开展本次农业普查，全面摸清新时代我国“三农”家底，有利于精准掌握近10年农业发展新情况、乡村建设新面貌、农民生活新变化、农村改革新成效，进一步了解“三农”发展实情；有利于准确掌握强农惠农富农政策实施成效，全面找准农业农村发展短板，破解“三农”发展难题；有利于准确把握“三农”发展趋势，深化对农业农村发展规律的认识，为更好推进乡村全面振兴、加快农业农村现代化、建",
+      "link": "https://www.yicai.com/news/103516494.html",
+      "published": "Fri, 01 Jan 2027 12:11:50 GMT"
+    },
+    {
+      "source": "证券时报",
+      "title": "2026年A股市场画像：红利抬头、AI霸榜，总成交额创560万亿元天量 - 证券时报网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ0c0V3B0cjB4VEU4VU9RUHY5UWFRU3Z6alRzLXNBYm9LemhMamZJUWRnQW9tRC0wS0o1YXdOVUZWa0U5a2RnWDZZN1o2UDJPZTdFeHdLX21PazZDclE?oc=5\" target=\"_blank\">2026年A股市场画像：红利抬头、AI霸榜，总成交额创560万亿元天量</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券时报网</font>",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ0c0V3B0cjB4VEU4VU9RUHY5UWFRU3Z6alRzLXNBYm9LemhMamZJUWRnQW9tRC0wS0o1YXdOVUZWa0U5a2RnWDZZN1o2UDJPZTdFeHdLX21PazZDclE?oc=5",
+      "published": "Fri, 01 Jan 2027 12:20:00 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "澎湃早晚报｜晚安湃·英国“无烟一代”来了",
+      "summary": "",
+      "link": "https://m.thepaper.cn/papernews/morningEveningPaper?n=268520",
+      "published": "Fri, 01 Jan 2027 12:32:05 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "1415.23万人次！跨年夜广州地铁客流再破全国纪录",
+      "summary": "<p>跨年夜，广深两地地铁客流双双刷新纪录。</p><p>据微信公众号“广州地铁”消息，2026年12月31日，广州地铁线网总客运量达1415.23万人次，刷新广州以及全国地铁单日客运量历史纪录。此前，全国地铁最高客运量纪录也是由广州地铁创造，是2025年12月31日的1409.32万人次。</p><p>在站点客流方面，昨日广州地铁线网客运量最大的前三个车站分别为体育西路站49.8万人次、嘉禾望岗站45.9万人次、珠江新城站26.5万人次。此外，昨日广东城际客运量为33.23万人次，有轨电车客运量为3.07万人次。</p><p>消息称，为保障市民顺畅出行，2026年12月31日广州地铁全天最大上线657列车，以充沛的运力投入服务，满足市民跨年出行需求。当晚，广州地铁全线网延长运营服务时间1.5小时，其中一、二、三（含三北）、五、六、七、八、十一、十二、十三号线等核心线路再延长0.5小时，广佛线新城东往沥滘单方向再延长1小时，有效缓解跨年夜出行客流。</p><p>另据微博@深圳地铁 消息，2026年12月31日，深圳城市轨道交通（含有轨电车，下同）总客运量达到1359.74万人次，刷新单",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34833526",
+      "published": "Fri, 01 Jan 2027 12:29:25 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "婚介诈骗案公司股东、闪婚新娘获刑：女方假婚检致男方染HPV，为离婚不退彩礼故意制造矛盾",
+      "summary": "<p>红星新闻记者2026年12月30日从受害人处了解到，贵阳一婚介公司涉嫌诈骗案一审宣判。</p><p>法院一审认定，该团伙以“闪婚”为名，隐瞒女方真实结婚意愿、疾病及负债等情况，骗取多名被害人服务费72万余元。判决书显示，包括公司股东、工作人员，参与闪婚的新娘在内，共有5人一审获刑。其中两名主犯获刑超十年。</p><img alt=\"\" class=\"img_default\" height=\"1153\" src=\"https://imgpai.thepaper.cn/newpai/image/media/1798801869736_pWMcZk_1798801915238.webp?x-oss-process=image/resize,w_1024\" style=\"height: auto; display: block; margin: 0 auto;\" width=\"1061\" /><p class=\"image_desc\">贵阳一婚介公司涉诈骗案一审判决书（部分截图）</p><p></p><p></p><p>2024年10月到11月期间，红星新闻曾连续推出三篇系列报道，横跨湖",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34834267",
+      "published": "Fri, 01 Jan 2027 12:14:23 GMT"
+    }
+  ]
+}
