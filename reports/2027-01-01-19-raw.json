@@ -1,9 +1,16 @@
 {
   "date": "2027-01-01",
   "hour": "19",
-  "total": 12,
-  "fetched_at": "2027-01-01T19:01:11.302459+08:00",
+  "total": 20,
+  "fetched_at": "2027-01-01T19:57:23.705924+08:00",
   "news": [
+    {
+      "source": "新浪财经",
+      "title": "2027年1月金股：策略&多行业 - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNNE5aN2tZNVBZOHRpVEt1X2liMXJqRlVjc19TeUJIbGRQWno2NlZXblBZSHM2b0QxVHZSb0l5UVphbUNTaFk4WlVraGk4MzZWRENnT2QzTzB5UHJKSGoxaUZ1OThOa1lSNEZOc3VsOHp0VnZEZjJNYzd2R0hDTjJEd28xOVBaXzJPd0JXVElMbXM0azh4Uk9z?oc=5\" target=\"_blank\">2027年1月金股：策略&多行业</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNE5aN2tZNVBZOHRpVEt1X2liMXJqRlVjc19TeUJIbGRQWno2NlZXblBZSHM2b0QxVHZSb0l5UVphbUNTaFk4WlVraGk4MzZWRENnT2QzTzB5UHJKSGoxaUZ1OThOa1lSNEZOc3VsOHp0VnZEZjJNYzd2R0hDTjJEd28xOVBaXzJPd0JXVElMbXM0azh4Uk9z?oc=5",
+      "published": "Fri, 01 Jan 2027 11:53:09 GMT"
+    },
     {
       "source": "新浪财经",
       "title": "宏观月报：2026年全球投资十大主线 - 新浪网",
@@ -13,10 +20,66 @@
     },
     {
       "source": "东方财富",
-      "title": "三未信安：连续3个交易日收盘价涨幅偏离值累超30% - 东方财富",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE51M2tUOV9pSVFXZDhKMC11b0pCY0xPYUhER1JDRlltcVRWcmJCeDFyTUVVSVpjWGRKTjZEeC13ZDJJd3oyNW9PTkNwOTRVbndZTDlSZGdxMzRTcXYxN09jMTVFZ19EZw?oc=5\" target=\"_blank\">三未信安：连续3个交易日收盘价涨幅偏离值累超30%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51M2tUOV9pSVFXZDhKMC11b0pCY0xPYUhER1JDRlltcVRWcmJCeDFyTUVVSVpjWGRKTjZEeC13ZDJJd3oyNW9PTkNwOTRVbndZTDlSZGdxMzRTcXYxN09jMTVFZ19EZw?oc=5",
-      "published": "Fri, 01 Jan 2027 09:28:38 GMT"
+      "title": "中泰证券100亿元公募次级债提交注册 四家券商联合承销 - 东方财富",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Tb1VKQldRRkVta3pHNjVFck1ucUZ4c3FTSDJTSjlqeUx3QUJhM2xJZ1hCM3BHbGdyRjktTUU5Q2FBZzJteVNvRUhBUWI5QkUxTUdwd3p4V1dwS3U0ZXA1Njh3Q2t2dw?oc=5\" target=\"_blank\">中泰证券100亿元公募次级债提交注册 四家券商联合承销</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">东方财富</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Tb1VKQldRRkVta3pHNjVFck1ucUZ4c3FTSDJTSjlqeUx3QUJhM2xJZ1hCM3BHbGdyRjktTUU5Q2FBZzJteVNvRUhBUWI5QkUxTUdwd3p4V1dwS3U0ZXA1Njh3Q2t2dw?oc=5",
+      "published": "Fri, 01 Jan 2027 11:51:29 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "600198，筹划重大资产重组！股票不停牌 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMHZ1bnZKcjNSY3dEWEZhRjIyb29mUi1fTGFIa0U3MmdVMkZuWHRYR1lhbEtiTUNfTm16UFpTOGVpbXVGR20xandSeU9wSDVsNXFxLUF6MVBWbHdvLWJBWFdR?oc=5\" target=\"_blank\">600198，筹划重大资产重组！股票不停牌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMHZ1bnZKcjNSY3dEWEZhRjIyb29mUi1fTGFIa0U3MmdVMkZuWHRYR1lhbEtiTUNfTm16UFpTOGVpbXVGR20xandSeU9wSDVsNXFxLUF6MVBWbHdvLWJBWFdR?oc=5",
+      "published": "Fri, 01 Jan 2027 11:47:56 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "昀冢科技定增申请获上交所审核通过，尚需证监会注册 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HM2NVUmFPeDhNQUd6WlBhaUtTTHlIX2ctRjVoYXBEaFBDYW9tMENTc1F6RzROU0hMTGtENHRCdWY3bFhfaTBERE5lcklwU0VLeG92Z2JrOTI1OTJjU3c5X0dB?oc=5\" target=\"_blank\">昀冢科技定增申请获上交所审核通过，尚需证监会注册</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HM2NVUmFPeDhNQUd6WlBhaUtTTHlIX2ctRjVoYXBEaFBDYW9tMENTc1F6RzROU0hMTGtENHRCdWY3bFhfaTBERE5lcklwU0VLeG92Z2JrOTI1OTJjU3c5X0dB?oc=5",
+      "published": "Fri, 01 Jan 2027 10:02:49 GMT"
+    },
+    {
+      "source": "同花顺",
+      "title": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款 - 同花顺财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM2ljbGw0WjhUVktjVktXaF9ob2ZVUXZVZjJyZ2pOdkEyb0doVTJZM2YxTDlKLXdsZ3RkenZOSU1JT1FxX0IxUlQtdjBMam8wSWxaYjVWVnN5MEp4RUhJdDZn?oc=5\" target=\"_blank\">北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">同花顺财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mM2ljbGw0WjhUVktjVktXaF9ob2ZVUXZVZjJyZ2pOdkEyb0doVTJZM2YxTDlKLXdsZ3RkenZOSU1JT1FxX0IxUlQtdjBMam8wSWxaYjVWVnN5MEp4RUhJdDZn?oc=5",
+      "published": "Fri, 01 Jan 2027 10:00:08 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "summary": "【伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸】财联社1月1日电，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。 (央视新闻)",
+      "link": "https://www.cls.cn/detail/2579266",
+      "published": "Fri, 01 Jan 2027 11:43:52 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
+      "summary": "【泽连斯基：2026年乌方接回3738名被扣押人员】财联社1月1日电，乌克兰总统泽连斯基在其官方社交平台发布消息称，2026年，通过被扣押人员交换行动，乌克兰方面共接回了3738名乌克兰人。谈及停火安排，泽连斯基表示，乌克兰希望能够首次实现三次为期48小时的停火，如实现，这将是冲突开始以来第一次迎来总计六天的停火。 (央视新闻)",
+      "link": "https://www.cls.cn/detail/2579264",
+      "published": "Fri, 01 Jan 2027 11:34:17 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社1月1日电，印度自1月1日起将柴油出口暴利税从每升0.5卢比下调至零。",
+      "summary": "财联社1月1日电，印度自1月1日起将柴油出口暴利税从每升0.5卢比下调至零。",
+      "link": "https://www.cls.cn/detail/2579261",
+      "published": "Fri, 01 Jan 2027 11:16:51 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗否认向古巴提供无人机和进攻性武器",
+      "summary": "【伊朗否认向古巴提供无人机和进攻性武器】财联社1月1日电，伊朗外交部发言人巴加埃接受采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。巴加埃表示，以色列向美国散布虚假信息，美方重复这些谎言，并以此作为袭击古巴的借口。这一借口毫无国际法依据，实质上是在为侵略行径和罪行辩护。巴加埃说，古巴长期遭受严厉制裁，古巴人民所追求的是自主决定本国政治和经济制度的权利。他还批评部分欧洲国家对美国袭击古巴的行为袖手旁观。 (央视新闻)",
+      "link": "https://www.cls.cn/detail/2579260",
+      "published": "Fri, 01 Jan 2027 11:10:18 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "2027年1月全国自然灾害风险形势发布",
+      "summary": "【2027年1月全国自然灾害风险形势发布】财联社1月1日电，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门近日召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。综合分析认为，1月份，东北、西北和内蒙古等部分地区阶段性雪灾风险高，华东、华中、西南、华南等部分地区阶段性低温雨雪冰冻灾害风险较高；广东、四川、云南局地森林火险等级高；华东、中南、西南、西北等部分地区地质灾害风险较高；西南部分地区可能出现阶段性干旱。",
+      "link": "https://www.cls.cn/detail/2579256",
+      "published": "Fri, 01 Jan 2027 11:00:14 GMT"
     },
     {
       "source": "财联社",
@@ -47,32 +110,25 @@
       "published": "Fri, 01 Jan 2027 10:10:05 GMT"
     },
     {
-      "source": "财联社",
-      "title": "2026年吉利汽车集团销量超312万辆，再创三大历史新高，2027年年度销量目标350万辆，向Al科技型企业转变",
-      "summary": "【2026年吉利汽车集团销量超312万辆，再创三大历史新高，2027年年度销量目标350万辆，向Al科技型企业转变】财联社1月1日电，吉利汽车集团公布最新销量数据：2026年全年，吉利汽车集团累计销量3120533辆，同比增长3%，创历史新高。新能源产品销量（含吉利、领克、极氪）1959603辆，同比增长16%，创历史新高，新能源销量占比63%；吉利中国星i-HEV智擎混动车型年内累计销量超11万辆。\n\n全球化市场布局以及本地化产业建设快速铺开，海外出口销量超百万。2026年海外出口销量1080242辆，同比增长157%，创历史新高，超额完成年度目标。其中，新能源产品出口销量700937辆，同比激增464%，新能源出口销量占比65%。\n\n2027年，吉利汽车集团将全年销量目标定为350万辆。吉利将依托AI生态技术体系，从智能制造型企业进一步向AI科技型企业转变，向吉利AI科技2030迈进。",
-      "link": "https://www.cls.cn/detail/2579240",
-      "published": "Fri, 01 Jan 2027 09:51:04 GMT"
+      "source": "第一财经",
+      "title": "一图读懂｜2027全球央行路径全景图",
+      "summary": "<p class=\"image-blot\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/ios/yicai/7DDC24C5-6332-463E-AA04-F05427BF4CA8.jpg\" /></p>",
+      "link": "https://www.yicai.com/news/103516482.html",
+      "published": "Fri, 01 Jan 2027 10:38:21 GMT"
     },
     {
-      "source": "财联社",
-      "title": "伊朗将举行地区国家外长会议",
-      "summary": "【伊朗将举行地区国家外长会议】财联社1月1日电，伊朗外交部发言人巴加埃1月1日说，伊朗将于近日在首都德黑兰举行地区国家外长会议，旨在推动地区内部对话、增进互信，共同应对威胁和挑战。巴加埃说，巴基斯坦、土耳其、埃及、沙特阿拉伯和卡塔尔五国外长预计将出席此次会议。巴加埃表示，会议将重点讨论地区安全问题以及如何加强地区国家间的互信与合作，以推动建立由地区国家自主构建的安全机制。与会各方还计划在会议期间举行双边会谈。 (央视新闻)",
-      "link": "https://www.cls.cn/detail/2579238",
-      "published": "Fri, 01 Jan 2027 09:39:37 GMT"
+      "source": "第一财经",
+      "title": "李斌发布全员信",
+      "summary": "<p>2027年1月1日，蔚来汽车创始人、董事长李斌发全员信，称中国汽车产业已经进入到一个全新的阶段。</p>\n\n<p>李斌认为，刚刚出台的2027年“两新”政策，进一步利好纯电车型的销量增长，他预计2027年Q4纯电在新车的渗透率有机会突破三分之二。随着对换电体系优势的理解深入，换电技术路线也成为越来越多汽车企业的共识。他还提到，市场正在逐步验证蔚来坚持可换电的纯电技术路线的合理性，但也要清醒看到，2027年的竞争将更加残酷，蔚来将面对全方面的产品竞争、品牌竞争和体系竞争。</p>\n\n<p>产品方面，蔚来全新ET5T和第三代ES6将在2027年上市，乐道将在二季度推出全新战略产品，定位智能双舱中大型SUV，firefly萤火虫将继续推出多个限量特别版。</p>\n\n<p>李斌还提到，2027年是体系能力建设与全员经营组织变革深化落地的关键之年，也是为未来三到五年持续增长打好基础的关键之年。蔚来将继续围绕智能电动汽车12全栈技术进行坚决投入，新车型的开发要确保技术与体验领先，蔚来世界模型NWM和Nomi Intelligence都将继续进行大的版本研发与更新，下一代芯片、下一代电驱的研发",
+      "link": "https://www.yicai.com/news/103516481.html",
+      "published": "Fri, 01 Jan 2027 10:19:42 GMT"
     },
     {
-      "source": "财联社",
-      "title": "财联社1月1日电，比亚迪品牌及公关处总经理李云飞称，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
-      "summary": "财联社1月1日电，比亚迪品牌及公关处总经理李云飞称，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
-      "link": "https://www.cls.cn/detail/2579236",
-      "published": "Fri, 01 Jan 2027 09:26:52 GMT"
-    },
-    {
-      "source": "财联社",
-      "title": "财联社1月1日电，俄罗斯国防部称，俄罗斯军队严格遵守了在乌克兰实施的停火协议，乌克兰方面已违反停火协议4007次。",
-      "summary": "财联社1月1日电，俄罗斯国防部称，俄罗斯军队严格遵守了在乌克兰实施的停火协议，乌克兰方面已违反停火协议4007次。",
-      "link": "https://www.cls.cn/detail/2579235",
-      "published": "Fri, 01 Jan 2027 09:23:01 GMT"
+      "source": "第一财经",
+      "title": "赏乐、观剧、登高，上海大歌剧院领衔元旦演出",
+      "summary": "<p>岁末年初，多场不同类型的演出在上海各大剧场陆续开演，歌剧、交响、音乐剧，为市民提供丰富的文化选择。</p><p>1月1日，“艺聚大歌 扇启新元”元旦迎新特别活动在上海大歌剧院启幕。这是上海演艺集团组建后首个跨年迎新季“‘剧’在上海，共此新年”的重磅活动，活动设置“登高、探馆、偶遇、华章”四个环节，结合大歌剧院独特的建筑空间，将传统迎新习俗与演艺内容融合。</p><p>清晨，观众沿双螺旋楼梯拾级而上，俯瞰浦江两岸与世博片区的城市景观，打卡新年主题装置。剧院内部三大演艺空间向公众开放，“声融东西·歌剧无界”艺术展同步展出，公共大厅安排了海派木偶巡游。</p><p class=\"image-blot\"><img alt=\"\" src=\"https://imgcdn.yicai.com/uppics/images/2027/01/8c3320eee2149e9492cc32a579bb2347.jpg\" /></p><p>当天，“艺聚大歌 扇启新元”2027上海元旦音乐会在剧院公共大厅奏响。指挥家张诚杰执棒，上海交响乐团、上海歌剧院、上海爱乐乐团、上海芭蕾舞团、上海民族乐团、上海木偶剧团",
+      "link": "https://www.yicai.com/news/103516479.html",
+      "published": "Fri, 01 Jan 2027 09:57:29 GMT"
     },
     {
       "source": "澎湃新闻财经",
