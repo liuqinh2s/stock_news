@@ -1,8 +1,8 @@
 {
   "date": "2027-01-02",
   "hour": "03",
-  "total": 7,
-  "fetched_at": "2027-01-02T03:00:58.904232+08:00",
+  "total": 8,
+  "fetched_at": "2027-01-02T03:20:49.222381+08:00",
   "news": [
     {
       "source": "财联社",
@@ -33,13 +33,6 @@
       "published": "Fri, 01 Jan 2027 17:55:59 GMT"
     },
     {
-      "source": "财联社",
-      "title": "联黎部队在任务期限结束后开始分阶段撤离",
-      "summary": "【联黎部队在任务期限结束后开始分阶段撤离】财联社1月2日电，当地时间1月1日，联合国驻黎巴嫩临时部队（联黎部队）宣布，在2026年12月31日任务期限届满后，已开始安全有序地撤离，预计撤离进程将于2027年底完成。联黎部队在一份声明中表示，撤离将分阶段进行，人员、设备和设施将按照联合国程序撤出或转移。",
-      "link": "https://www.cls.cn/detail/2579288",
-      "published": "Fri, 01 Jan 2027 17:06:55 GMT"
-    },
-    {
       "source": "华尔街见闻",
       "title": "Meta租用谷歌TPU，替掉了多少英伟达订单？",
       "summary": "<p>Meta大举租用谷歌AI芯片，正在给英伟达的AI芯片霸权带来新的竞争压力。但这是否意味着英伟达已经丢失了Meta的订单？</p>\n<p>目前公开信息尚不足以得出这一结论。Meta已同意租用谷歌与黑石支持的合资企业Crux AI明年大部分TPU算力，另有与谷歌云的算力租赁安排正在推进。相关交易规模可能达到数百亿美元，显示Meta正加快AI算力供应多元化。</p>\n<p>但关键问题在于：这些新增TPU算力究竟用于训练下一代大模型，还是承担现有模型的推理任务？更重要的是，Meta是否因此取消或推迟了原本计划采购的英伟达GPU？</p>\n<p>目前能够确认的是，Meta已经在生产环境中使用谷歌TPU执行推理任务，同时仍在推进与英伟达覆盖数百万颗Blackwell和Rubin GPU的多年期合作。公开信息尚未显示Meta因租用TPU而削减英伟达订单。</p>\n<p>换言之，谷歌正在争夺英伟达客户的新增算力预算，但供应商多元化不等于英伟达原有订单流失。要判断替代规模，必须进一步核实新增算力的用途，以及英伟达订单是否发生实际变化。</p>\n<h2>Meta锁定Crux AI大部分算力，另有谷歌",
@@ -52,6 +45,20 @@
       "summary": "<p>中国移动启动平头哥八卡服务器资格预审，1375台订单不仅考验整机厂的芯片适配能力，也将检验其从硬件组装到机房交付的全链条能力。</p>\n<p>此前公布的配置表显示，两档显存对应四种风冷、液冷及卡间互联组合，部分带宽要求甚至出现反差；交付文件还明确了液冷接口改装、现场调试的责任归属。与此同时，过往服务器销售记录在技术评分草案中最高占18分，可能拉开厂商竞争差距。</p>\n<p>据中国移动采购与招标网，2026年12月30日，中国移动启动2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审，拟采购1375台搭载平头哥PPU 1.5加速卡的八卡服务器。其中，96GB显存版本1000台、144GB版本375台，合计对应1.1万张加速卡。资格预审申请截止时间为2027年1月11日9时。</p>\n<p>财新12月31日报道称，此次采购将使阿里、百度等自研AI芯片争夺运营商订单的竞争进一步升温。</p>\n<h2>两档显存，实际对应四种整机配置</h2>\n<p>中国移动11月26日公布的《人工智能计算设备配置模型》征求意见稿显示，单机型I3包含四种八卡服务器组合：</p>",
       "link": "https://wallstreetcn.com/articles/3789379",
       "published": "Fri, 01 Jan 2027 17:23:21 GMT"
+    },
+    {
+      "source": "澎湃新闻财经",
+      "title": "广西来宾警方：致一人死亡后潜逃的嫌犯韦某声已投案",
+      "summary": "<p></p><p class=\"\">1月1日晚，来宾市公安局兴宾分局发布警情通报：</p><img alt=\"\" class=\"ait_item_box img_default\" height=\"2051\" src=\"https://imgpai.thepaper.cn/newpai/image/20270102/4ce8df55-ec06-4851-836b-0fec3a1edf9f.jpg\" style=\"height: auto; display: block; margin: 0 auto;\" width=\"1080\" />",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34836458",
+      "published": "Fri, 01 Jan 2027 17:59:41 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "房地股震荡下挫，深深房A等多股跌停 - 雪球",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWZqZUFSZDlqRUZBNnQwRUZTY2YyNndpMFhGMmF6emNzVWY1ajJHRFdUVmhNRlY0UWxaM0c0MkxhLVpLMmhBcVNpeWE4S01vOUh0MXlHNWFhU3BNbmh6aDVGZHhJYnRVTnhqR1c0Q0Z2eUxSNjU0ejJPQUQwOHdGSjVvaWhTOFBlVklUdGZMLUhDSGtLQ3d3X3NkZVJOWVFN?oc=5\" target=\"_blank\">房地股震荡下挫，深深房A等多股跌停</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">雪球</font>",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWZqZUFSZDlqRUZBNnQwRUZTY2YyNndpMFhGMmF6emNzVWY1ajJHRFdUVmhNRlY0UWxaM0c0MkxhLVpLMmhBcVNpeWE4S01vOUh0MXlHNWFhU3BNbmh6aDVGZHhJYnRVTnhqR1c0Q0Z2eUxSNjU0ejJPQUQwOHdGSjVvaWhTOFBlVklUdGZMLUhDSGtLQ3d3X3NkZVJOWVFN?oc=5",
+      "published": "Fri, 01 Jan 2027 19:17:10 GMT"
     }
   ]
 }
