@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "hour": "10",
+  "total": 22,
+  "fetched_at": "2027-01-02T10:01:01.808169+08:00",
+  "news": [
+    {
+      "source": "新浪财经",
+      "title": "A股-研报详情 - 新浪网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHFTX1FtTDRuUnF2TDFXVURReDA4ZTM4OTR6Nm1XaDFyY0dZU2M5MXFibF92TWo2enpxNEMxQVNqekMxbU1TcjZTcHhTeEdOWF9jZlJtMWlZcEFaVGtwX1JmLWJ0N3F4YTZpeFkyU1FsLUhSWms3WFZlNGxYSmRqWEM3a0lfZmtQcldnYWJMSllETDlRUWhJ?oc=5\" target=\"_blank\">A股-研报详情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHFTX1FtTDRuUnF2TDFXVURReDA4ZTM4OTR6Nm1XaDFyY0dZU2M5MXFibF92TWo2enpxNEMxQVNqekMxbU1TcjZTcHhTeEdOWF9jZlJtMWlZcEFaVGtwX1JmLWJ0N3F4YTZpeFkyU1FsLUhSWms3WFZlNGxYSmRqWEM3a0lfZmtQcldnYWJMSllETDlRUWhJ?oc=5",
+      "published": "Sat, 02 Jan 2027 01:27:14 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗敦促地区邻国切勿向美以提供任何形式的协助",
+      "summary": "【伊朗敦促地区邻国切勿向美以提供任何形式的协助】财联社1月2日电，伊朗外交部2日发表声明，敦促地区邻国切勿向美以提供任何形式的协助，并阻止美以利用它们的领土或设施对伊朗采取敌对行动。",
+      "link": "https://www.cls.cn/detail/2579383",
+      "published": "Sat, 02 Jan 2027 01:55:45 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "沙特称拦截5枚伊朗弹道导弹",
+      "summary": "【沙特称拦截5枚伊朗弹道导弹】财联社1月2日电，沙特阿拉伯国防部2日凌晨说，沙特拦截并摧毁5枚伊朗射向沙特海尔季市的弹道导弹。",
+      "link": "https://www.cls.cn/detail/2579382",
+      "published": "Sat, 02 Jan 2027 01:54:45 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "特朗普：对伊朗的袭击远未结束",
+      "summary": "【特朗普：对伊朗的袭击远未结束】财联社1月2日电，据报道，美国总统特朗普表示，对伊朗的袭击远未结束，击败伊朗比达成协议更容易。美军今晚出动B-1轰炸机袭击伊朗；如有需要，B-2轰炸机也已做好出动准备。并表示，美国极有可能在事态结束前打击镐山。",
+      "link": "https://www.cls.cn/detail/2579381",
+      "published": "Sat, 02 Jan 2027 01:52:36 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "阿联酋防空系统再次监测到针对该国的导弹威胁",
+      "summary": "【阿联酋防空系统再次监测到针对该国的导弹威胁】财联社1月2日电，阿联酋防空系统当地时间1月2日凌晨再次监测到针对该国的导弹威胁。",
+      "link": "https://www.cls.cn/detail/2579380",
+      "published": "Sat, 02 Jan 2027 01:50:01 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗无人机袭击美军基地",
+      "summary": "【伊朗无人机袭击美军基地】财联社1月2日电，伊朗军队当地时间1月2日凌晨发表公告称，针对该地区美军基地的无人机行动已于稍早前展开。公告称，鉴于美以对伊朗领土的公然侵略，伊朗军队已于此前发起了无人机行动。此次行动动用了自杀式攻击无人机，目标直指美国在该地区的军事基地。 (CCTV国际时讯)",
+      "link": "https://www.cls.cn/detail/2579379",
+      "published": "Sat, 02 Jan 2027 01:49:19 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社1月2日电，据科威特通讯社报道，科威特2日凌晨拉响防空警报。",
+      "summary": "财联社1月2日电，据科威特通讯社报道，科威特2日凌晨拉响防空警报。",
+      "link": "https://www.cls.cn/detail/2579378",
+      "published": "Sat, 02 Jan 2027 01:41:47 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+      "summary": "【美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估】财联社1月2日电，美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生重大安全事件后，必须在72小时内向州政府报告，同时还需公开模型安全框架，并定期开展灾难性风险评估。",
+      "link": "https://www.cls.cn/detail/2579377",
+      "published": "Sat, 02 Jan 2027 01:39:58 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社1月2日电，科威特称正在应对伊朗导弹袭击。",
+      "summary": "财联社1月2日电，科威特称正在应对伊朗导弹袭击。",
+      "link": "https://www.cls.cn/detail/2579376",
+      "published": "Sat, 02 Jan 2027 01:36:43 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "以色列媒体称美军打击伊朗镐山",
+      "summary": "【以色列媒体称美军打击伊朗镐山】财联社1月2日电，以色列媒体2日称，美军打击了伊朗镐山。镐山位于伊朗中部伊斯法罕省纳坦兹核设施附近，被认为是伊朗最坚固的地下核设施之一。特朗普此前已多次威胁要对镐山地下核设施发动打击。",
+      "link": "https://www.cls.cn/detail/2579375",
+      "published": "Sat, 02 Jan 2027 01:33:25 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁",
+      "summary": "【伊朗媒体：美以袭击造成伊朗多处重要桥梁被毁】财联社1月2日电，据伊朗媒体2日凌晨报道，该国多处重要桥梁在美以袭击中被毁，西北部主要高速公路被切断。",
+      "link": "https://www.cls.cn/detail/2579374",
+      "published": "Sat, 02 Jan 2027 01:29:40 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+      "summary": "【特朗普宣称打击伊朗“十分成功” 将召开新闻发布会】财联社1月2日电，美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时（北京时间今晚22点）就对伊朗“十分成功的”打击召开新闻发布会。美军参谋长联席会议主席凯恩、美国国防部长赫格塞思、中央情报局局长约翰·拉特克利夫以及国家情报总监杰伊·克莱顿将出席。",
+      "link": "https://www.cls.cn/detail/2579373",
+      "published": "Sat, 02 Jan 2027 01:25:03 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+      "summary": "【厦门港刷新单航次最大批量新能源汽车海运出口纪录】财联社1月2日电，滚装船“安吉吉盛”轮装载6663辆汽车1月1日晚从厦门港启程出口欧洲，其中新能源汽车达6619辆，刷新厦门口岸单航次最大批量新能源汽车海运出口纪录，迎来新年“开门红”。",
+      "link": "https://www.cls.cn/detail/2579372",
+      "published": "Sat, 02 Jan 2027 01:24:08 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "美媒称美军对伊朗使用“炸弹之母”",
+      "summary": "【美媒称美军对伊朗使用“炸弹之母”】财联社1月2日电，美国媒体1日援引美军官员的话报道，美军在对伊朗军事行动中使用了被称为“炸弹之母”的GBU-43炸弹，这是美军十年来首次使用该炸弹。上一次是2017年在阿富汗，针对极端组织“伊斯兰国”的一处地下设施。炸弹是从一架美军C-130飞机上投放到伊朗伊斯兰革命卫队基地的。 (新华社)",
+      "link": "https://www.cls.cn/detail/2579371",
+      "published": "Sat, 02 Jan 2027 01:22:11 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "以外长拉皮德称美以打击伊朗旨在阻止其拥核 以色列不寻求将此次行动扩大到其他战线",
+      "summary": "【以外长拉皮德称美以打击伊朗旨在阻止其拥核 以色列不寻求将此次行动扩大到其他战线】财联社1月2日电，以色列外交部长拉皮德当地时间2日凌晨发表声明说，美国和以色列当天对伊朗发动打击，旨在阻止伊朗获得核武器和非常规武器。拉皮德说，外交努力因伊朗政权拒绝妥协而失败，此次行动目标集中且明确。拉皮德还表示，以色列不寻求将此次行动扩大到其他战线，但将对任何挑衅作出有力回应。 (央视新闻)",
+      "link": "https://www.cls.cn/detail/2579370",
+      "published": "Sat, 02 Jan 2027 01:20:46 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "财联社1月2日电，以色列媒体2日称，以军已对伊朗发动五轮军事打击。",
+      "summary": "财联社1月2日电，以色列媒体2日称，以军已对伊朗发动五轮军事打击。",
+      "link": "https://www.cls.cn/detail/2579369",
+      "published": "Sat, 02 Jan 2027 01:15:07 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "长三角铁路今日预计发送248万人次 计划增开旅客列车137列",
+      "summary": "【长三角铁路今日预计发送248万人次 计划增开旅客列车137列】财联社1月2日电，据中国铁路上海局集团有限公司消息，2027年元旦假期首日（1月1日），长三角铁路发送旅客367.9万人次，整体平稳有序。2日，长三角铁路预计发送旅客248万人次，在启用高峰线运行图的基础上，精准灵活加大对重点时段和热门方向的运力投放，计划增开旅客列车137列，组织动车组列车重联283列、加挂车辆29列，全力满足旅客出行需要。",
+      "link": "https://www.cls.cn/detail/2579368",
+      "published": "Sat, 02 Jan 2027 01:12:55 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
+      "summary": "【青海海南州兴海县4.2级地震 暂未接到人员伤亡报告】财联社1月2日电，据中国地震台网正式测定，1月2日5时47分，青海省海南藏族自治州兴海县发生4.2级地震，震源深度10公里，震中位于北纬35.35度、东经99.51度。\n\n据兴海县减灾委员会消息，地震发生后，当地应急、交通、通信、电力、住建、教育等部门对学校、住房、道路、工贸、矿山等开展排查。目前，兴海县供水、供电、道路交通、通信网络等运行正常，未接到人员伤亡报告，社会秩序平稳。",
+      "link": "https://www.cls.cn/detail/2579367",
+      "published": "Sat, 02 Jan 2027 01:10:36 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+      "summary": "【美提醒公民“切勿前往”沙特、卡塔尔和阿联酋】财联社1月2日电，美国国务院1月1日在美国与以色列再次对伊朗发动打击后升级旅行警告，建议美国公民不要前往沙特阿拉伯、卡塔尔和阿联酋。据美国媒体报道，针对这三个国家的旅行建议当天均被上调至最高的第4级，即“切勿前往”。",
+      "link": "https://www.cls.cn/detail/2579366",
+      "published": "Sat, 02 Jan 2027 00:59:49 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "伊朗向以色列发射超30枚弹道导弹",
+      "summary": "【伊朗向以色列发射超30枚弹道导弹】财联社1月2日电，据《以色列时报》援引以军方消息报道，伊朗本轮以较短间隔向以色列发射了30枚以上弹道导弹。目前尚无导弹袭击造成直接人员伤亡或重大损失的报告。 (CCTV国际时讯)",
+      "link": "https://www.cls.cn/detail/2579365",
+      "published": "Sat, 02 Jan 2027 00:59:15 GMT"
+    },
+    {
+      "source": "财联社",
+      "title": "中国驻伊朗使领馆提醒中国公民立即避险",
+      "summary": "【中国驻伊朗使领馆提醒中国公民立即避险】财联社1月2日电，当地时间1月2日，伊朗再次遭受军事打击，伊当地安全形势极为严峻复杂。中国驻伊朗使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。如遇紧急情况，请及时向当地警方报警，并与驻伊朗使领馆联系。<br /><img src=\"https://image.cls.cn/images/20270102/O1XmT8FjG9_1132x1659.png\" />",
+      "link": "https://www.cls.cn/detail/2579364",
+      "published": "Sat, 02 Jan 2027 00:57:19 GMT"
+    },
+    {
+      "source": "央行政策",
+      "title": "2026年政策利率、LPR保持稳定，2027年调整空间几何 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERXJ6Z2hERF9xanpvSWw5a0VqVUJVN2oyZUUzTzRqT2puZ1dKRXFzV3hPYlJHeTBzNmFXNzUtM05NLThsM0xRYmVnOTJFR2RCX2hYd3BPUGpNd3dFTWM1MA?oc=5\" target=\"_blank\">2026年政策利率、LPR保持稳定，2027年调整空间几何</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERXJ6Z2hERF9xanpvSWw5a0VqVUJVN2oyZUUzTzRqT2puZ1dKRXFzV3hPYlJHeTBzNmFXNzUtM05NLThsM0xRYmVnOTJFR2RCX2hYd3BPUGpNd3dFTWM1MA?oc=5",
+      "published": "Sat, 02 Jan 2027 00:57:12 GMT"
+    }
+  ]
+}
